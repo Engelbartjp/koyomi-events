@@ -2,7 +2,7 @@
   "meta": {
     "name": "KOYOMI 暦",
     "schema_version": 1,
-    "updated": "2026-12-13T16:00:00+01:00",
+    "updated": "2026-12-13T19:00:00+01:00",
     "updated_by": "weekly agent",
     "next_update": "2026-12-21",
     "note": {
@@ -905,6 +905,44 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "djg-bayern-nomikai-2026-27",
+      "title": {
+        "ja": "独日協会バイエルン 飲み会（定例スタムティッシュ）",
+        "de": "Nomikai: DJG-Stammtisch in München"
+      },
+      "summary": {
+        "ja": "独日協会バイエルンの気軽な月例飲み会。予約不要、アマリエン通りの寿司店SAMで。",
+        "de": "Monatlicher offener Stammtisch der Deutsch-Japanischen Gesellschaft in Bayern im Restaurant SAM, ohne Anmeldung."
+      },
+      "start": "2026-12-16",
+      "end": "2027-02-24",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "18:00〜（12/16, 1/20, 2/24）",
+        "de": "18 Uhr (16.12., 20.1., 24.2.)"
+      },
+      "city": "München",
+      "district": "Maxvorstadt",
+      "venue": "SAM (Sushi and Meat)",
+      "address": "Amalienstraße 25, 80333 München",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "無料（飲食は各自）",
+        "de": "frei (Verzehr selbst)"
+      },
+      "url": "https://djg-muenchen.de/collections/veranstaltungen",
+      "source": "djg-muenchen.de",
+      "organizer": "Deutsch-Japanische Gesellschaft in Bayern e.V.",
+      "sources": [
+        "https://djg-muenchen.de/products/nomikai-djg-stammtisch-dezember-2026",
+        "https://djg-muenchen.de/products/nomikai-djg-stammtisch-januar-2027",
+        "https://djg-muenchen.de/products/nomikai-djg-stammtisch-februar-2027"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "djg-frankfurt-jazzy-shakuhachi-2026",
       "title": {
         "ja": "フランクフルト独日協会クリスマスコンサート「ジャジー尺八」",
@@ -1206,15 +1244,15 @@
         "de": "Sake- und Japan-Spirituosen-Tastings bei Ginza Berlin"
       },
       "summary": {
-        "ja": "ヴィルマースドルフの日本酒専門店アトリエ・ギンザで、日本酒、クラフトジン、柚子酒、ウイスキーなどのテーマ別試飲会。ドイツ語で開催。",
-        "de": "Geführte Tastings im Atelier des Sake-Händlers Ginza Berlin: Sake (18.12., 22.1., 12.3.), Rundreise durch Japans Präfekturen (8.1., 19.2.), Japanese Craft Gin (15.1., 18.2.), Yuzu (5.2.) und Japanese Whisky (20.3.). Auf Deutsch."
+        "ja": "ヴィルマースドルフの日本酒専門店ギンザ・ベルリンのアトリエで、テーマ別のガイド付き試飲会。日本酒（12/18、1/22、3/12）、県巡り（1/8、2/19）、ジャパニーズ・クラフトジン（1/15、2/18）、柚子（2/5、柚子酒・柚子リキュール・柚子梅酒など6種）、ジャパニーズウイスキー（3/20）。ドイツ語で開催。",
+        "de": "Geführte Themen-Tastings im Atelier des Sake-Händlers Ginza Berlin: Sake (18.12., 22.1., 12.3.), Spirituelle Rundreise durch Japans Präfekturen (8.1., 19.2.), Japanese Craft Gin (15.1., 18.2.), Yuzu mit Yuzu-Sake, Yuzu-Likören und Yuzu-Umeshu (5.2.) und Japanese Whisky mit Lucas-Andreas Werner (20.3.). Jeweils sechs Proben, auf Deutsch."
       },
       "start": "2026-12-18",
       "end": "2027-03-20",
       "date_status": "confirmed",
       "time": {
-        "ja": "18:30〜20:30（ウイスキーは17:30〜）",
-        "de": "18:30 bis 20:30 Uhr (Whisky 17:30 Uhr)"
+        "ja": "18:30〜20:30（3/20のウイスキーは17:30〜19:30）",
+        "de": "18:30 bis 20:30 Uhr (Whisky am 20.3. 17:30 bis 19:30 Uhr)"
       },
       "city": "Berlin",
       "district": "Wilmersdorf",
@@ -1234,11 +1272,18 @@
         "Sake",
         "Tasting",
         "Whisky",
-        "Gin"
+        "Gin",
+        "Yuzu"
       ],
       "sources": [
         "https://en.ginza-berlin.com/collections/tastings/products/18-12-2026-sake-tasting",
+        "https://en.ginza-berlin.com/collections/tastings/products/08-01-2027-spirituelle-rundreise-durch-japans-prafekturen",
         "https://en.ginza-berlin.com/collections/tastings/products/15-01-2027-japanese-craft-gin-tasting",
+        "https://en.ginza-berlin.com/collections/tastings/products/22-01-2027-sake-tasting",
+        "https://en.ginza-berlin.com/collections/tastings/products/05-02-2027-yuzu-tasting-yuzu-sake-yuzu-likore-co",
+        "https://en.ginza-berlin.com/collections/tastings/products/18-02-2026-japanese-craft-gin-tasting",
+        "https://en.ginza-berlin.com/collections/tastings/products/19-02-2026-spirituelle-rundreise-durch-japans-prafekturen",
+        "https://en.ginza-berlin.com/collections/tastings/products/12-03-2027-sake-tasting",
         "https://en.ginza-berlin.com/collections/tastings/products/19-03-2027-japanese-whisky-tasting",
         "https://www.visitberlin.de/en/event/japanese-craft-gin-tasting",
         "https://www.visitberlin.de/en/event/sake-tasting"
@@ -1863,6 +1908,34 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "lilly-lulay-artificial-archives-muenchen",
+      "title": {
+        "ja": "リリー・ルライ「Artificial Archives」手彩色写真からAI生成画像へ",
+        "de": "Lilly Lulay: Artificial Archives. Von handkolorierten Fotografien zu KI-generierten Bildern"
+      },
+      "summary": {
+        "ja": "1860年代以降に日本で作られた手彩色の写真アルバム（ミュンヘン市立博物館所蔵）を出発点に、欧州の日本イメージとAI画像の関係を探る展示。",
+        "de": "Ausgangspunkt sind handkolorierte Studiofotografien aus Japan ab den 1860er Jahren aus der Sammlung des Münchner Stadtmuseums; Lulay verfolgt, wie diese Japanbilder bis in KI-Trainingsdaten fortwirken."
+      },
+      "start": "2027-01-08",
+      "end": "2027-02-07",
+      "date_status": "confirmed",
+      "city": "München",
+      "district": "Altstadt-Lehel",
+      "venue": "Haus der Kunst, Nordgalerie",
+      "address": "Prinzregentenstraße 1, 80538 München",
+      "category": "art",
+      "scale": "small",
+      "japan": 2,
+      "url": "https://www.hausderkunst.de/eintauchen/lilly-lulay",
+      "source": "hausderkunst.de",
+      "organizer": "Haus der Kunst mit dem Münchner Stadtmuseum (Kuratorin Dr. Kathrin Schönegg)",
+      "sources": [
+        "https://www.hausderkunst.de/veranstaltungen/kuratorische-einblicke-ausstellung-lilly-lulay-332996"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "animc-chemnitz-2027",
       "title": {
         "ja": "AniMC 2027（ケムニッツ）",
@@ -2082,6 +2155,39 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "japanische-filmreihe-muenchen-2027",
+      "title": {
+        "ja": "日本映画シリーズ2027（ミュンヘン）",
+        "de": "Japanische Filmreihe 2027 in München"
+      },
+      "summary": {
+        "ja": "独日協会バイエルンとミュンヘン市立図書館による毎月恒例の日本映画上映会。『万引き家族』『乱』『かぐや姫の物語』『国宝』『おくりびと』など13作品を金曜夜に上映。",
+        "de": "Monatliche Reihe der DJG in Bayern und der Münchner Stadtbibliothek mit 13 japanischen Filmen, darunter Shoplifters, Ran, Die Legende der Prinzessin Kaguya, Kokuho und Nokan, jeweils freitags."
+      },
+      "start": "2027-01-15",
+      "end": "2027-11-12",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "毎回金曜19:00〜（1/15, 1/29, 2/12, 2/26, 3/12, 4/16, 4/30, 6/11, 7/16, 9/24, 10/8, 10/22, 11/12）",
+        "de": "jeweils Freitag 19 Uhr (15.1., 29.1., 12.2., 26.2., 12.3., 16.4., 30.4., 11.6., 16.7., 24.9., 8.10., 22.10., 12.11.)"
+      },
+      "city": "München",
+      "district": "Sendling",
+      "venue": "Gasteig HP8, Saal Projektor",
+      "address": "Hans-Preißinger-Straße 8, 81379 München",
+      "category": "film",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.muenchenticket.de/event/japanische-filmreihe-2027-40587",
+      "source": "muenchenticket.de",
+      "organizer": "Deutsch-Japanische Gesellschaft in Bayern e.V. mit der Münchner Stadtbibliothek",
+      "sources": [
+        "https://djg-muenchen.de/pages/kino-japanische-filmreihe",
+        "https://www.muenchenticket.de/event/japanische-filmreihe-2027-40587/454247"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "anime-rap-revolution-berlin-2027",
       "title": {
         "ja": "アニメ・ラップ・レボリューション Vol. I（ベルリン）",
@@ -2179,6 +2285,80 @@
       ],
       "sources": [
         "https://www.stuttgart.de/en/veranstaltungskalender/veranstaltungen/cmt-2027-46817"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "kotaro-fukuma-bremen-2027",
+      "title": {
+        "ja": "福間洸太朗ピアノ・リサイタル「opus 22」（ブレーメン、ゼンデザール）",
+        "de": "Auf schwarzen und weißen Tasten III: Kotaro Fukuma, opus 22"
+      },
+      "summary": {
+        "ja": "ピアニスト福間洸太朗が、作品番号22を持つベートーヴェン、シューマン、メトネル、ヒナステラのソナタを弾く。シリーズ最終回。",
+        "de": "Der japanische Pianist Kotaro Fukuma spielt vier Sonaten mit der Opuszahl 22 von Beethoven, Schumann, Medtner und Ginastera; Finale der Reihe Auf schwarzen und weißen Tasten III."
+      },
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:30〜",
+        "de": "19:30 Uhr"
+      },
+      "city": "Bremen",
+      "district": "Schwachhausen",
+      "venue": "Sendesaal Bremen",
+      "address": "Bürgermeister-Spitta-Allee 45, 28329 Bremen",
+      "category": "stage",
+      "scale": "small",
+      "japan": 2,
+      "url": "https://sendesaal-bremen.de/konzerte/swt3-kotaro-fukuma/",
+      "source": "sendesaal-bremen.de",
+      "tags": [
+        "Klavier",
+        "Klassik"
+      ],
+      "sources": [
+        "https://sendesaal-bremen.de/programm/",
+        "https://www.mvp.de/bremen/veranstaltungen/swt3-kotaro-fukuma/"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "open-berlin-youth-cup-2027",
+      "title": {
+        "ja": "オープン・ベルリン・ユースカップ 2027（剣道）",
+        "de": "Open Berlin Youth Cup 2027 (Kendo)"
+      },
+      "summary": {
+        "ja": "ベルリン剣道連盟主催の青少年オープン剣道大会。7〜21歳の年齢別7部門（防具なし部門あり）。翌17日はベルリン少年指導者キョウ・ガルヴェによる稽古会。",
+        "de": "Offenes Kendo-Jugendturnier des Berliner Kendoverbands in sieben Altersklassen von 7 bis 21 Jahren, auch ohne Rüstung. Am 17.1. Training mit Landesjugendtrainer Kyo Garve für die Teilnehmenden."
+      },
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "10:30頃開始（開場9:00）",
+        "de": "Beginn etwa 10:30 Uhr (Einlass 9 Uhr)"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Sporthalle der Jahnsportanlage",
+      "address": "Columbiadamm 192, 10965 Berlin",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://dkenb.de/events/event/open-berlin-youth-cup-2027/",
+      "source": "dkenb.de",
+      "organizer": "Berliner Kendoverband",
+      "tags": [
+        "Kendo",
+        "Turnier",
+        "Jugend"
+      ],
+      "sources": [
+        "https://dkenb.de/wp-content/uploads/2026/10/Ausschreibung-Open-Berlin-Youth-Cup-de.pdf",
+        "https://dkenb.de/wp-content/uploads/2026/10/Ausschreibung-Open-Berlin-Youth-Cup-en.pdf"
       ],
       "last_checked": "2026-12-13"
     },
@@ -2490,6 +2670,74 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "musik-von-studio-ghibli-kunstpalast-2027",
+      "title": {
+        "ja": "スタジオジブリの音楽 コンサート（デュッセルドルフ、クンストパラスト）",
+        "de": "Musik von Studio Ghibli: Konzert im Robert-Schumann-Saal"
+      },
+      "summary": {
+        "ja": "宮崎駿作品を彩る久石譲の音楽を、ギヨーム・マッソンと石井まりえがデュオで演奏。NRWフォーラムの展覧会「ASIA POP」関連企画。",
+        "de": "Musik von Joe Hisaishi aus den Filmen Hayao Miyazakis, gespielt von Guillaume Masson und Marie Ishii. Begleitprogramm zur Ausstellung ASIA POP; verschoben vom 12.09.2026."
+      },
+      "start": "2027-01-22",
+      "end": "2027-01-22",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜",
+        "de": "19 Uhr"
+      },
+      "city": "Düsseldorf",
+      "district": "Pempelfort",
+      "venue": "Robert-Schumann-Saal im Kunstpalast",
+      "address": "Ehrenhof 4-5, 40479 Düsseldorf",
+      "category": "pop",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.visitduesseldorf.de/en/calendar-of-events/the-music-of-studio-ghibli-df17b2f052",
+      "source": "visitduesseldorf.de",
+      "parent": "asia-pop-nrw-forum",
+      "tags": [
+        "Ghibli",
+        "Joe Hisaishi",
+        "Anime-Konzert"
+      ],
+      "sources": [
+        "https://www.nrw-forum.de/ausstellungen/asia-pop"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "chisaii-hamburg-2027",
+      "title": {
+        "ja": "チサイ・アニメ・ファンミーティング 2027（ハンブルク）",
+        "de": "Chisaii Anime Fantreffen Hamburg 2027"
+      },
+      "summary": {
+        "ja": "ハンブルク・アイデルシュテットで続くアニメファンの交流会。2027年は1/23、3/20、5/22、7/17、9/11、11/20。",
+        "de": "Langjähriges Anime-Fantreffen im Haus der Jugend Eidelstedt; Termine 2027: 23.01., 20.03., 22.05., 17.07., 11.09. und 20.11."
+      },
+      "start": "2027-01-23",
+      "end": "2027-11-20",
+      "date_status": "confirmed",
+      "city": "Hamburg",
+      "district": "Eidelstedt",
+      "venue": "Haus der Jugend Eidelstedt (Acker pool Co.)",
+      "address": "Baumacker 8a, 22523 Hamburg",
+      "category": "pop",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "15ユーロ",
+        "de": "15 €"
+      },
+      "url": "https://www.chisaii.de?section=infos",
+      "source": "chisaii.de",
+      "sources": [
+        "https://www.chisaii.de?section=location"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "eko-teezeremonie-2027-01",
       "title": {
         "ja": "椅子式の茶会（恵光ハウス）",
@@ -2562,6 +2810,80 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "sound-of-epic-anime-muenchen-2027",
+      "title": {
+        "ja": "ザ・サウンド・オブ・エピック・アニメ（ミュンヘン）",
+        "de": "The Sound of Epic Anime (München)"
+      },
+      "summary": {
+        "ja": "ミュンヘン交響楽団が『鬼滅の刃』『NARUTO』『ONE PIECE』『進撃の巨人』、ジブリ作品などの名曲を演奏するオーケストラ公演。",
+        "de": "Die Münchner Symphoniker unter John Jesensky spielen Musik aus Demon Slayer, Naruto, One Piece, Attack on Titan, Ghibli-Filmen, Dragon Ball und Evangelion; Moderation Nino Kerl (ninotakutv)."
+      },
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:30〜",
+        "de": "19:30 Uhr"
+      },
+      "city": "München",
+      "district": "Sendling",
+      "venue": "Isarphilharmonie (Gasteig HP8)",
+      "address": "Hans-Preißinger-Straße 8, 81379 München",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 1,
+      "price": {
+        "ja": "66.10ユーロ〜",
+        "de": "ab 66,10 €"
+      },
+      "url": "https://www.gasteig.de/en/events/the-sound-of-epic-anime-2/",
+      "source": "gasteig.de",
+      "organizer": "MünchenEvent",
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "chakai-boki-an-2027",
+      "title": {
+        "ja": "茶会：フンボルト・フォーラムの茶室「忘機庵」（2027年）",
+        "de": "Chakai: Japanische Teezusammenkunft im Teehaus Bōki-an (2027)"
+      },
+      "summary": {
+        "ja": "茶道裏千家淡交会ベルリンのメンバーが、フンボルト・フォーラムの茶室「忘機庵」で薄茶と和菓子をふるまう約45分の茶会。毎月日曜開催、各回6名まで。",
+        "de": "Mitglieder des Chadō Urasenke Teeweg-Vereins Berlin unter Teemeisterin Nobuko Sōchō Sugai-Baumgarten bereiten im Teehaus Bōki-an Usucha aus Uji und eine japanische Süßigkeit zu. Etwa 45 Minuten, höchstens 6 Personen, monatlich sonntags."
+      },
+      "start": "2027-01-24",
+      "end": "2027-04-11",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "1月24日・2月14日・3月14日 各13:00／14:00／15:00、4月11日 13:00〜",
+        "de": "24.1., 14.2., 14.3. jeweils 13, 14 und 15 Uhr; 11.4. 13 Uhr (weitere Termine 2027)"
+      },
+      "city": "Berlin",
+      "district": "Mitte",
+      "venue": "Humboldt Forum, Teehaus Bōki-an (3. OG, Galerie Kunst aus Japan)",
+      "address": "Schloßplatz, 10178 Berlin",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "22ユーロ（常設展一日券込み）",
+        "de": "22 € (inkl. Tagesticket Ethnologische Sammlungen und Asiatische Kunst)"
+      },
+      "url": "https://www.berlin.de/tickets/bildung-vortraege/chakai-japanische-teezusammenkunft-im-teehaus-bki-an-nehmen-sie-an-einer-traditionellen-japanischen-teezeremonie-mit-verkostung-teil-bcbd0074-6609-4388-b4e2-9e1e85d7cf0d/",
+      "source": "berlin.de",
+      "organizer": "Chadō Urasenke Teeweg-Verein Berlin e.V. im Humboldt Forum",
+      "tags": [
+        "Teezeremonie",
+        "Urasenke",
+        "Humboldt Forum"
+      ],
+      "sources": [
+        "https://www.humboldtforum.org/de/programm/termin/workshop/chakai-japanische-teezusammenkunft-im-teehaus-boki-an-161570/"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "sleeping-flower-arsenal-2027",
       "title": {
         "ja": "小口詩子『Sleeping Flower』上映（女性映像作家特集）",
@@ -2616,6 +2938,44 @@
       "organizer": "Filmkunstkinos Düsseldorf",
       "sources": [
         "https://mein-mmo.de/en/anime-in-cinema-2027-all-movies-coming-to-germany,1540033/"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "yuko-araki-ctm-2027",
+      "title": {
+        "ja": "荒木優子 ライブ（CTMフェスティバル2027「Otherworlding」、ベルグハイン）",
+        "de": "Yuko Araki live bei CTM 2027: Otherworlding (Berghain)"
+      },
+      "summary": {
+        "ja": "東京を拠点に自作モジュラーシステムでノイズから美を引き出すYuko Arakiが、CTM2027の一夜にベルグハインで出演。Kuntari & Rully Shabara、Microplasticsと共演。",
+        "de": "Die in Tokio ansässige Musikerin Yuko Araki spielt mit selbstgebauten Modularsystemen live im Berghain, gemeinsam mit Kuntari & Rully Shabara und Microplastics; Abend des CTM Festivals 2027."
+      },
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00開場、21:00開演",
+        "de": "Einlass 20 Uhr, Beginn 21 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Friedrichshain",
+      "venue": "Berghain",
+      "address": "Am Wriezener Bahnhof, 10243 Berlin",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 1,
+      "price": {
+        "ja": "32ユーロ",
+        "de": "32 €"
+      },
+      "url": "https://www.berghain.berlin/en/event/82221/",
+      "source": "berghain.berlin",
+      "organizer": "CTM Festival",
+      "tags": [
+        "CTM",
+        "Elektronik",
+        "Noise"
       ],
       "last_checked": "2026-12-13"
     },
@@ -2830,6 +3190,75 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "raku-x-wols-muenchen-2027",
+      "title": {
+        "ja": "楽×ヴォルス「具体的なものは二次的である」",
+        "de": "Raku X Wols: Les choses concrètes sont secondaires"
+      },
+      "summary": {
+        "ja": "ミュンヘン州立版画素描館の企画展。ヴォルスのエッチングと十五代樂吉左衞門（樂直入）の楽茶碗を対話させる。",
+        "de": "Die Staatliche Graphische Sammlung stellt Radierungen von Wols den Raku-Teeschalen des Kyotoer Keramikers Raku Jikinyū gegenüber."
+      },
+      "start": "2027-01-29",
+      "end": "2027-05-23",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "火〜日10:00〜18:00（木は20:00まで）、月休",
+        "de": "Di bis So 10 bis 18 Uhr, Do bis 20 Uhr, Mo geschlossen"
+      },
+      "city": "München",
+      "district": "Maxvorstadt",
+      "venue": "Pinakothek der Moderne (Staatliche Graphische Sammlung München)",
+      "address": "Barer Straße 40, 80333 München",
+      "category": "art",
+      "scale": "medium",
+      "japan": 2,
+      "url": "https://www.pinakothek-der-moderne.de/en/exhibitions/raku-x-wols/",
+      "source": "pinakothek-der-moderne.de",
+      "organizer": "Staatliche Graphische Sammlung München",
+      "sources": [
+        "https://pinakothek-der-moderne.de/en/upcoming-exhibitions",
+        "https://www.in-muenchen.de/events/raku-x-wols-les-choses-concretes-sont-secondaires.html"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "mio-okido-memoria-urbis-2027",
+      "title": {
+        "ja": "大木戸澪「memoria urbis（都市の記憶）」展（シュパンダウ要塞ZAK）",
+        "de": "Mio Okido: memoria urbis"
+      },
+      "summary": {
+        "ja": "新潟出身のアーティスト、大木戸澪によるマルチメディア空間インスタレーション。ベルリンの記念碑や歴代の地図を壁紙模様やメダイヨンの肖像に変え、都市と権力の関係を日本的な視点から問う。",
+        "de": "Multimediale Rauminstallation der in Niigata geborenen Künstlerin Mio Okido über Machtverhältnisse, Denkmäler und Stadtraum in Berlin: Statuen als Tapetenmuster und Miniaturporträts in Medaillons, dazu historische Stadtpläne."
+      },
+      "start": "2027-01-30",
+      "end": "2027-04-25",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "オープニング：1月29日（金）19:00〜",
+        "de": "Eröffnung Fr 29.1.2027, 19 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Spandau",
+      "venue": "Zitadelle Spandau, ZAK Zentrum für Aktuelle Kunst (Projektraum)",
+      "address": "Am Juliusturm 64, 13599 Berlin",
+      "category": "art",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "4.50ユーロ（割引2.50ユーロ、毎月第1日曜は無料）",
+        "de": "4,50 €, ermäßigt 2,50 €, am ersten Sonntag im Monat frei"
+      },
+      "url": "https://www.berlin.de/en/tickets/exhibitions/mio-okido-memoria-urbis-d4b32f6b-5f18-4d7e-987f-744dfe83beda/",
+      "source": "berlin.de",
+      "organizer": "ZAK Zentrum für Aktuelle Kunst, Zitadelle Spandau",
+      "sources": [
+        "https://www.visitberlin.de/en/calendar/nojs/2296958/2027/1"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "mono-berlin-2027",
       "title": {
         "ja": "MONO「Snowdrop European Tour 2027」ベルリン公演",
@@ -2985,7 +3414,11 @@
       "japan": 3,
       "url": "https://www.monoofjapan.com/tour.php",
       "source": "monoofjapan.com",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-13",
+      "time": {
+        "ja": "20:30〜",
+        "de": "20:30 Uhr"
+      }
     },
     {
       "id": "okada-volksbuehne-2027",
@@ -3125,6 +3558,44 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "divine-kaseki-eda-dock11-2027",
+      "title": {
+        "ja": "笠井ゆう子＆江田恵「DIVINE」（ドック11）",
+        "de": "Yuko Kaseki und Megumi Eda: DIVINE"
+      },
+      "summary": {
+        "ja": "舞踏家の笠井ゆう子とダンサー江田恵による新作。バレエ《ジゼル》と歌舞伎の怨霊お岩を手がかりに、裏切られ沈黙を強いられた女性たちの物語を描く。音楽は山田玲子。",
+        "de": "Die Butoh-Tänzerin Yuko Kaseki und die Tänzerin Megumi Eda verbinden Giselle aus dem klassischen Ballett mit dem Rachegeist Oiwa aus dem Kabuki zu einem Stück über verratene und zum Schweigen gebrachte Frauen. Musik: Reiko Yamada."
+      },
+      "start": "2027-02-04",
+      "end": "2027-02-07",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "2月4日 19:30〜（ほか3公演）",
+        "de": "Do 4.2. 19:30 Uhr, weitere Vorstellungen bis So 7.2."
+      },
+      "city": "Berlin",
+      "district": "Prenzlauer Berg",
+      "venue": "Dock 11",
+      "address": "Kastanienallee 79, 10435 Berlin",
+      "category": "stage",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "18.02ユーロ〜",
+        "de": "ab 18,02 €"
+      },
+      "url": "https://www.berlin.de/en/tickets/dance/divine/2027-02-04-divine-7c04be07-4f16-4908-9311-458fbbfd5189/",
+      "source": "berlin.de",
+      "organizer": "Yuko Kaseki und Megumi Eda",
+      "tags": [
+        "Butoh",
+        "Tanz",
+        "Kabuki"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "sim-berlin-2027",
       "title": {
         "ja": "SiM「HOOMAN AFTER ALL WORLD TOUR」ベルリン公演",
@@ -3163,6 +3634,148 @@
       "sources": [
         "https://www.kerrang.com/sim-announce-new-album-hooman-after-all-and-drop-hanabie-collab-blindeyes-mah-yukina-uk-eu-headline-tour",
         "https://www.regioactive.de/sim/tour-termine-tickets"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "rei-nakamura-eclat-stuttgart-2027",
+      "title": {
+        "ja": "中村玲（ピアノ）×SWR交響楽団：ECLAT音楽祭 オーケストラ演奏会",
+        "de": "ECLAT 2027: SWR JetztMusik Orchesterkonzert mit Rei Nakamura (Klavier)"
+      },
+      "summary": {
+        "ja": "シュトゥットガルトの現代音楽祭ECLATで、ピアニスト中村玲がバス・ヴィーガース指揮SWR交響楽団とクラウス・ラングの新作ピアノ協奏曲を世界初演。チューゲルセン、ズベルの作品も。",
+        "de": "Beim Stuttgarter Festival für Neue Musik ECLAT spielt die japanische Pianistin Rei Nakamura die Uraufführung des neuen Klavierkonzerts von Klaus Lang mit dem SWR Symphonieorchester unter Bas Wiegers; dazu Werke von Kristine Tjøgersen und Agata Zubel."
+      },
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00〜",
+        "de": "20 Uhr"
+      },
+      "city": "Stuttgart",
+      "district": "Feuerbach",
+      "venue": "Theaterhaus Stuttgart, Saal T1",
+      "address": "Siemensstraße 11, 70469 Stuttgart",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 2,
+      "url": "https://www.eclat.org/programm/",
+      "source": "eclat.org",
+      "organizer": "ECLAT Festival Neue Musik Stuttgart mit dem SWR",
+      "tags": [
+        "Neue Musik",
+        "Uraufführung",
+        "Rei Nakamura"
+      ],
+      "sources": [
+        "https://ebravo.jp/archives/216711"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "sachiko-furuhata-berlin-2027",
+      "title": {
+        "ja": "古畑祥子 ピアノ・リサイタル「ショパン・ピアノ」（ベルリン）",
+        "de": "Sachiko Furuhata: Klavierabend Chopin Piano"
+      },
+      "summary": {
+        "ja": "ピアニスト古畑祥子がフィルハーモニー室内楽ホールでリサイタル。ショパンのノクターンや練習曲、ムソルグスキー《展覧会の絵》を弾く。",
+        "de": "Die japanische Pianistin Sachiko Furuhata spielt im Kammermusiksaal Nocturnes und Etüden von Chopin, das Andante spianato und Mussorgskis Bilder einer Ausstellung."
+      },
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00〜",
+        "de": "20 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Tiergarten",
+      "venue": "Kammermusiksaal der Philharmonie",
+      "address": "Herbert-von-Karajan-Straße 1, 10785 Berlin",
+      "category": "stage",
+      "scale": "small",
+      "japan": 2,
+      "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57433/",
+      "source": "berliner-philharmoniker.de",
+      "organizer": "SF Music Promotion",
+      "sources": [
+        "https://www.visitberlin.de/de/node/2291772"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "marske-japan-multivision-luebeck-2027",
+      "title": {
+        "ja": "マルチビジョン・ショー「日本 日出ずる国へ」（リューベック）",
+        "de": "Japan: Im Land der aufgehenden Sonne, Multivisionsshow von Roland Marske (Lübeck)"
+      },
+      "summary": {
+        "ja": "ベルリンの写真家ローランド・マルスケが、日本の文化、おもてなし、食、日常を写真と語りで紹介。",
+        "de": "Der Berliner Journalist und Fotograf Roland Marske zeigt Kultur, Gastfreundschaft, Küche und Alltag Japans, von vollen U-Bahnen bis zu komplizierten Toiletten."
+      },
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "18:00〜",
+        "de": "18 Uhr"
+      },
+      "city": "Lübeck",
+      "venue": "Kolosseum zu Lübeck",
+      "address": "Kronsforder Allee 25, 23560 Lübeck",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/japan-im-land-der-aufgehenden-sonne-1/",
+      "source": "hamburg-tourism.de",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Fotografie"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "rei-nakamura-elbphilharmonie-visions-2027",
+      "title": {
+        "ja": "中村玲（ピアノ）×SWR交響楽団：エルプフィルハーモニー「ヴィジョンズ」音楽祭",
+        "de": "SWR Symphonieorchester mit Rei Nakamura bei Elbphilharmonie Visions"
+      },
+      "summary": {
+        "ja": "現代音楽祭「エルプフィルハーモニー・ヴィジョンズ」で、中村玲がSWR交響楽団とクラウス・ラングの新作ピアノ協奏曲を演奏。ズベル《Outside the Realm of Time》はホログラムのソリストと共演。",
+        "de": "Beim Festival Elbphilharmonie Visions spielt Rei Nakamura mit dem SWR Symphonieorchester unter Bas Wiegers das neue Klavierkonzert von Klaus Lang; dazu Agata Zubels Outside the Realm of Time für Hologramm-Solistin und Orchester."
+      },
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00〜",
+        "de": "20 Uhr"
+      },
+      "city": "Hamburg",
+      "district": "HafenCity",
+      "venue": "Elbphilharmonie, Großer Saal",
+      "address": "Platz der Deutschen Einheit 4, 20457 Hamburg",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 2,
+      "price": {
+        "ja": "14〜55ユーロ",
+        "de": "14 bis 55 €"
+      },
+      "url": "https://www.elbphilharmonie.de/en/whats-on/swr-symphonieorchester-rei-nakamura-bas-wiegers/28172",
+      "source": "elbphilharmonie.de",
+      "organizer": "HamburgMusik und NDR",
+      "tags": [
+        "Neue Musik",
+        "Rei Nakamura",
+        "Elbphilharmonie Visions"
+      ],
+      "sources": [
+        "https://ebravo.jp/archives/216711"
       ],
       "last_checked": "2026-12-13"
     },
@@ -3305,6 +3918,49 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "hayato-sumino-ndr-elbphilharmonie-2027",
+      "title": {
+        "ja": "角野隼斗×NDRエルプフィルハーモニー管弦楽団（アラン・ギルバート指揮）",
+        "de": "Hayato Sumino mit dem NDR Elbphilharmonie Orchester unter Alan Gilbert"
+      },
+      "summary": {
+        "ja": "角野隼斗がギルバート指揮NDRエルプフィルとガーシュウィン《ラプソディ・イン・ブルー》（ジャズバンド版）を共演。11日はドヴォルザーク《新世界より》、12日はブラームス交響曲第4番と組み合わせる2公演。",
+        "de": "Der japanische Pianist Hayato Sumino spielt Gershwins Rhapsody in Blue (Fassung für Klavier und Jazzband) mit dem NDR Elbphilharmonie Orchester unter Alan Gilbert. Am 11.2. mit Beethovens Egmont-Ouvertüre und Dvořáks Neunter, am 12.2. mit Brahms' Akademischer Festouvertüre und Vierter Sinfonie."
+      },
+      "start": "2027-02-11",
+      "end": "2027-02-12",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "各日20:00〜（19:00からドイツ語による事前解説）",
+        "de": "jeweils 20 Uhr (Einführung 19 Uhr)"
+      },
+      "city": "Hamburg",
+      "district": "HafenCity",
+      "venue": "Elbphilharmonie, Großer Saal",
+      "address": "Platz der Deutschen Einheit 4, 20457 Hamburg",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 2,
+      "price": {
+        "ja": "15〜98ユーロ（完売、当日券が出る場合あり）",
+        "de": "15 bis 98 € (ausverkauft, Restkarten gelegentlich an der Abendkasse)"
+      },
+      "url": "https://www.elbphilharmonie.de/en/whats-on/ndr-elbphilharmonie-orchestra-hayato-sumino-alan-gilbert/27845",
+      "source": "elbphilharmonie.de",
+      "organizer": "NDR Elbphilharmonie Orchester",
+      "tags": [
+        "Klavier",
+        "Hayato Sumino",
+        "Cateen"
+      ],
+      "sources": [
+        "https://www.elbphilharmonie.de/en/whats-on/ndr-elbphilharmonie-orchestra-hayato-sumino-alan-gilbert/27846",
+        "https://ebravo.jp/archives/216711"
+      ],
+      "status": "sold_out",
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "biofach-2027-japan-pavilion",
       "title": {
         "ja": "BIOFACH 2027 ジャパンパビリオン（ジェトロ）",
@@ -3416,6 +4072,44 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "jki-odori-2027",
+      "title": {
+        "ja": "文化講座「踊り」（ケルン日本文化会館）",
+        "de": "Kulturkurs Odori: Japanische Tänze im Japanischen Kulturinstitut Köln"
+      },
+      "summary": {
+        "ja": "日本舞踊、盆踊り、よさこいをクイズと映像で紹介し、手作りの鳴子で一緒に踊る講座。年齢・経験不問。",
+        "de": "Einführung in Nihon Buyo, Bon Odori und Yosakoi mit Quiz und Videoclips; danach basteln alle Naruko-Klappern und tanzen damit. Für alle Altersstufen, ohne Vorkenntnisse."
+      },
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "14:00〜16:00",
+        "de": "14 bis 16 Uhr"
+      },
+      "city": "Köln",
+      "district": "Neustadt-Süd",
+      "venue": "Japanisches Kulturinstitut Köln",
+      "address": "Universitätsstraße 98, 50674 Köln",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "大人10ユーロ、子ども（6〜12歳）6ユーロ（要予約）",
+        "de": "10 €, Kinder (6 bis 12 Jahre) 6 €, Anmeldung über Guestoo"
+      },
+      "url": "https://co.jpf.go.jp/veranstaltungen/kalender/odori-2027/",
+      "source": "co.jpf.go.jp",
+      "organizer": "Japanisches Kulturinstitut Köln (The Japan Foundation)",
+      "tags": [
+        "Tanz",
+        "Workshop",
+        "Familie"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "kyohei-sorita-duesseldorf-2027",
       "title": {
         "ja": "反田恭平 ピアノ・リサイタル（デュッセルドルフ）",
@@ -3448,6 +4142,75 @@
       "organizer": "Konzert Theater Kontor Heinersdorff",
       "sources": [
         "https://kyoheisorita.com/concert/3085/"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "coda-nilo-muenchen-2027",
+      "title": {
+        "ja": "Coda（小田和奏）× NILO アコースティック・シティポップ＆アニソン・ナイト（ミュンヘン）",
+        "de": "Kazuso Oda alias Coda feat. NILO: Acoustic City Pop & Anime Songs"
+      },
+      "summary": {
+        "ja": "『ジョジョの奇妙な冒険』OP「BLOODY STREAM」で知られるCodaが、ミュンヘン在住のシンガーソングライターNILOとシティポップやアニソンをアコースティックで披露。中欧ツアー2027のミュンヘン公演。",
+        "de": "Der japanische Sänger Coda (Kazuso Oda), bekannt durch den JoJo-Titelsong BLOODY STREAM, spielt mit der in München lebenden japanischen Singer-Songwriterin NILO City Pop und Anime-Songs akustisch; Münchner Station der Central Europe City Tour 2027."
+      },
+      "start": "2027-02-23",
+      "end": "2027-02-23",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜22:00",
+        "de": "19 bis 22 Uhr"
+      },
+      "city": "München",
+      "venue": "Einstein Kultur",
+      "address": "81675 München",
+      "category": "pop",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.tickettailor.com/events/officenilo/2500794",
+      "source": "tickettailor.com",
+      "organizer": "OfficeNILO",
+      "tags": [
+        "City Pop",
+        "Anime-Songs",
+        "Akustik"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "lesung-sanner-hannover-2027",
+      "title": {
+        "ja": "アンナ・カタリーナ・ザンナー朗読会「俳句の芸術」（ハノーファー）",
+        "de": "Lesung mit Anna Katharina Sanner: Die Kunst der Haikus"
+      },
+      "summary": {
+        "ja": "『日本で忍者になる方法』の著者が日本での体験談と自作の詩を朗読。観客参加の詩作セッションと軽食付き。",
+        "de": "Die Autorin von Wie man in Japan Ninja wird liest lehrreiche Geschichten aus Japan und eigene Lyrik; mit dichterischer Jam-Session, Essen und Signierstunde."
+      },
+      "start": "2027-02-23",
+      "end": "2027-02-23",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜21:00（開場18:30）",
+        "de": "19 bis 21 Uhr, Einlass 18:30 Uhr"
+      },
+      "city": "Hannover",
+      "district": "List",
+      "venue": "Veranstaltungsraum Edgar",
+      "address": "Voßstraße 20, 30161 Hannover",
+      "category": "community",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "29.99ユーロ（軽食・飲み物込み）、割引14.99ユーロ",
+        "de": "29,99 € inkl. Snacks und Getränke, ermäßigt 14,99 €"
+      },
+      "url": "https://www.hannover.de/Veranstaltungskalender/Lesungen-Vortr%C3%A4ge/Lesung-mit-Anna-Katharina-Sanner-Die-Kunst-der-Haikus",
+      "source": "hannover.de",
+      "tags": [
+        "Lesung",
+        "Haiku"
       ],
       "last_checked": "2026-12-13"
     },
@@ -3523,6 +4286,43 @@
       "organizer": "Stuttgartkonzert",
       "sources": [
         "https://kyoheisorita.com/concert/3147/"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "chanoyu-humboldt-forum-2027",
+      "title": {
+        "ja": "茶の湯：日本の茶道を見学（フンボルト・フォーラム、2027年）",
+        "de": "Chanoyu: Der Japanische Teeweg (Humboldt Forum, 2027)"
+      },
+      "summary": {
+        "ja": "アジア美術館の日本美術展示室（318室）で茶会の様子を見学できるプログラム。約45分、常設展チケットで参加無料。",
+        "de": "Einblick in eine traditionelle japanische Teezusammenkunft in Raum 318 des Museums für Asiatische Kunst; zum Zuschauen beim Museumsbesuch, etwa 45 Minuten, frei mit Museumsticket."
+      },
+      "start": "2027-02-28",
+      "end": "2027-05-23",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "2月28日・4月25日・5月23日 各13:00〜／15:00〜（約45分）",
+        "de": "28.2., 25.4. und 23.5., jeweils 13 und 15 Uhr (je 45 Minuten)"
+      },
+      "city": "Berlin",
+      "district": "Mitte",
+      "venue": "Humboldt Forum, Raum 318 (Museum für Asiatische Kunst)",
+      "address": "Schloßplatz, 10178 Berlin",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "無料（常設展チケット9ユーロ、割引4.50ユーロが必要）",
+        "de": "frei mit Ticket für die Dauerausstellungen (9 €, ermäßigt 4,50 €)"
+      },
+      "url": "https://www.berlin.de/tickets/vermischtes/chanoyu-der-japanische-teeweg-erhalten-sie-einblicke-in-traditionelle-japanische-teezusammenkuenfte-7f481ff8-cb4f-4809-ba7b-232cbd821d9c/",
+      "source": "berlin.de",
+      "organizer": "Humboldt Forum / Museum für Asiatische Kunst",
+      "tags": [
+        "Teezeremonie",
+        "Humboldt Forum"
       ],
       "last_checked": "2026-12-13"
     },
@@ -3647,6 +4447,188 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "waseda-symphony-koeln-2027",
+      "title": {
+        "ja": "早稲田大学交響楽団と林英哲・風雲の会 ドイツ公演（ケルン）",
+        "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Köln)"
+      },
+      "summary": {
+        "ja": "ワセオケが寺岡清高の指揮でヨーロッパツアー。林英哲と英哲風雲の会が太鼓で共演するヨスト『七人の侍』、ホルスト『惑星』ほか。",
+        "de": "Das Studierendenorchester der Waseda-Universität unter Kiyotaka Teraoka auf Europatournee: Christian Josts Sieben Samurai für Taiko und Orchester mit Eitetsu Hayashi, dazu Holsts Planeten."
+      },
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "18:00〜",
+        "de": "18 Uhr (Einlass 17 Uhr)"
+      },
+      "city": "Köln",
+      "district": "Altstadt-Nord",
+      "venue": "Kölner Philharmonie",
+      "address": "Bischofsgartenstraße 1, 50667 Köln",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "price": {
+        "ja": "12〜46ユーロ",
+        "de": "12 bis 46 € inkl. Gebühren"
+      },
+      "url": "https://www.koelner-philharmonie.de/en/events/sieben-samurai/9137",
+      "source": "koelner-philharmonie.de",
+      "organizer": "KölnMusik",
+      "tags": [
+        "Taiko",
+        "Orchester",
+        "Tournee"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "waseda-symphony-muenchen-2027",
+      "title": {
+        "ja": "早稲田大学交響楽団と林英哲・風雲の会 ドイツ公演（ミュンヘン）",
+        "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (München)"
+      },
+      "summary": {
+        "ja": "ワセオケが寺岡清高の指揮でヨーロッパツアー。林英哲と英哲風雲の会が太鼓で共演するヨスト『七人の侍』、ホルスト『惑星』ほか。",
+        "de": "Das Studierendenorchester der Waseda-Universität unter Kiyotaka Teraoka auf Europatournee: Christian Josts Sieben Samurai für Taiko und Orchester mit Eitetsu Hayashi, dazu Holsts Planeten."
+      },
+      "start": "2027-03-08",
+      "end": "2027-03-08",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:30〜",
+        "de": "19:30 Uhr"
+      },
+      "city": "München",
+      "district": "Sendling",
+      "venue": "Isarphilharmonie (Gasteig HP8)",
+      "address": "Hans-Preißinger-Straße 8, 81379 München",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "price": {
+        "ja": "38ユーロ〜",
+        "de": "ab 38 €"
+      },
+      "url": "https://www.gasteig.de/en/events/waseda-symphony-orchestra-tokyo/",
+      "source": "gasteig.de",
+      "organizer": "MünchenMusik",
+      "tags": [
+        "Taiko",
+        "Orchester",
+        "Tournee"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "jupiter-muenchen-2027",
+      "title": {
+        "ja": "Jupiter ヨーロッパツアー「Pantheon Tour」ミュンヘン公演",
+        "de": "Jupiter: Pantheon Tour 2027 in München"
+      },
+      "summary": {
+        "ja": "ヴィジュアル系パワーメタルバンドJupiterがヨーロッパツアーでミュンヘンのクランハレに出演。",
+        "de": "Die japanische Visual-Kei-Power-Metal-Band Jupiter spielt auf ihrer Pantheon Tour in der Kranhalle des Feierwerk."
+      },
+      "start": "2027-03-09",
+      "end": "2027-03-09",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "開場18:00、開演19:00",
+        "de": "Einlass 18 Uhr, Beginn 19 Uhr"
+      },
+      "city": "München",
+      "district": "Sendling-Westpark",
+      "venue": "Feierwerk, Kranhalle",
+      "address": "Hansastraße 39, 81373 München",
+      "category": "pop",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "62ユーロ（VIP 90ユーロは完売）",
+        "de": "62 € (VIP 90 € ausverkauft)"
+      },
+      "url": "https://pretix.eu/vkbeats/jupiter-2/",
+      "source": "pretix.eu (vkbeats)",
+      "organizer": "vkbeats",
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "waseda-symphony-berlin-2027",
+      "title": {
+        "ja": "早稲田大学交響楽団と林英哲・風雲の会 ドイツ公演（ベルリン）",
+        "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Berlin)"
+      },
+      "summary": {
+        "ja": "ワセオケが寺岡清高の指揮でヨーロッパツアー。林英哲と英哲風雲の会が太鼓で共演するヨスト『七人の侍』、ホルスト『惑星』ほか。",
+        "de": "Das Studierendenorchester der Waseda-Universität unter Kiyotaka Teraoka auf Europatournee: Christian Josts Sieben Samurai für Taiko und Orchester mit Eitetsu Hayashi, dazu Holsts Planeten."
+      },
+      "start": "2027-03-09",
+      "end": "2027-03-09",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00〜",
+        "de": "20 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Tiergarten",
+      "venue": "Philharmonie Berlin, Großer Saal",
+      "address": "Herbert-von-Karajan-Straße 1, 10785 Berlin",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "price": {
+        "ja": "19.30ユーロ〜",
+        "de": "ab 19,30 €"
+      },
+      "url": "https://www.berlin.de/en/tickets/classical-music/waseda-symphony-orchestra-tokyo-7c1f41aa-e1c2-436f-b8c0-377bf4d642b6/",
+      "source": "berlin.de",
+      "tags": [
+        "Taiko",
+        "Orchester",
+        "Tournee"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "animesy-berlin-2027",
+      "title": {
+        "ja": "The Animesy コンサート：ベスト・アニソン（ベルリン・フィルハーモニー）",
+        "de": "The Animesy im Konzert: Die besten Anime-Songs"
+      },
+      "summary": {
+        "ja": "人気アニメの主題歌や劇伴をライブで届けるアニソン・コンサート。会場はベルリン・フィルハーモニー。",
+        "de": "Konzertabend mit bekannten Anime-Songs und Anime-Musik, live gespielt von The Animesy in der Philharmonie Berlin."
+      },
+      "start": "2027-03-10",
+      "end": "2027-03-10",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜",
+        "de": "19 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Tiergarten",
+      "venue": "Philharmonie Berlin",
+      "address": "Herbert-von-Karajan-Straße 1, 10785 Berlin",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 2,
+      "price": {
+        "ja": "22.85ユーロ〜",
+        "de": "ab 22,85 €"
+      },
+      "url": "https://www.berlin.de/tickets/konzerte/the-animesy/2027-03-10-the-animesy-im-konzert-die-besten-anime-songs-30dc501b-dcef-4606-994a-5d26d4d87bf6/",
+      "source": "berlin.de",
+      "tags": [
+        "Anime",
+        "Anime-Konzert"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "bach-in-space-mona-asuka-2027",
       "title": {
         "ja": "モナ・アスカ「Bach in Space」（コンツェルトハウス）",
@@ -3672,6 +4654,82 @@
       "japan": 1,
       "url": "https://www.konzerthaus.de/de/programm/bach-in-space/13436",
       "source": "konzerthaus.de",
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "groitzsch-shogi-open-2027",
+      "title": {
+        "ja": "グロイチュ将棋オープン2027",
+        "de": "Groitzsch Shogi Open 2027"
+      },
+      "summary": {
+        "ja": "ライプツィヒ近郊グロイチュで開かれる将棋のオープン大会（スイス式5回戦）。土曜には子ども大会も。",
+        "de": "Offenes Shogi-Turnier (Schweizer System, fünf Runden, 30 Min. plus 30 Sek. Byoyomi) um die Groitzsch Shogi Trophy; am Samstag zusätzlich das Kinderturnier Groitzsch Shogi Kids."
+      },
+      "start": "2027-03-13",
+      "end": "2027-03-14",
+      "date_status": "tentative",
+      "time": {
+        "ja": "13日13:30受付、14日13:00表彰式",
+        "de": "Sa ab 13:30 Uhr (Anmeldung), So Siegerehrung 13 Uhr"
+      },
+      "city": "Groitzsch",
+      "venue": "Maximilian's Restaurant im Sportzentrum",
+      "address": "Schletterstraße 21, 04539 Groitzsch",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "参加費10ユーロ",
+        "de": "Startgeld 10 €"
+      },
+      "url": "https://shogideutschland.de/Turniere/Groitzsch_2027AEN.html",
+      "source": "shogideutschland.de",
+      "organizer": "Shogi Groitzsch (Edi Werner)",
+      "tags": [
+        "Shogi",
+        "Turnier"
+      ],
+      "sources": [
+        "https://fesashogi.eu/calendar"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "jki-japanisch-fuer-die-reise-2027",
+      "title": {
+        "ja": "テーマ講座「旅行のための日本語」（ケルン日本文化会館）",
+        "de": "Themenkurs Japanisch für die Reise im Japanischen Kulturinstitut Köln"
+      },
+      "summary": {
+        "ja": "レストランでの注文やアレルギーの伝え方、買い物で使えるフレーズとマナーを学ぶ単発講座。",
+        "de": "Einmaliger Crashkurs mit praktischen Sätzen für Restaurant und Einkauf in Japan, dazu Tipps zu Etikette und zum Weiterlernen."
+      },
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "14:00〜16:00",
+        "de": "14 bis 16 Uhr"
+      },
+      "city": "Köln",
+      "district": "Neustadt-Süd",
+      "venue": "Japanisches Kulturinstitut Köln",
+      "address": "Universitätsstraße 98, 50674 Köln",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "10ユーロ（要予約）",
+        "de": "10 €, Anmeldung über Guestoo"
+      },
+      "url": "https://co.jpf.go.jp/veranstaltungen/kalender/japanisch-fuer-die-reise-2027/",
+      "source": "co.jpf.go.jp",
+      "organizer": "Japanisches Kulturinstitut Köln (The Japan Foundation)",
+      "tags": [
+        "Sprache",
+        "Japanisch lernen"
+      ],
       "last_checked": "2026-12-13"
     },
     {
@@ -4115,6 +5173,74 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "djg-dresden-ikebana-workshop-2027-04",
+      "title": {
+        "ja": "ドレスデン独日協会 生け花ワークショップ（春）",
+        "de": "Ikebana-Workshop der DJG Dresden (Frühjahr)"
+      },
+      "summary": {
+        "ja": "華道家伝流師範・草月流教授資格をもつ講師による5時間の生け花入門。花材費込み、定員7名。",
+        "de": "Fünfstündige Einführung in Ikebana mit Anna Klukowska-Kahlenberg (Kaden-Ryu, Sogetsu), mit Vorführung des Kaden Otemae und drei eigenen Arrangements; höchstens 7 Teilnehmende."
+      },
+      "start": "2027-04-10",
+      "end": "2027-04-10",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "10:00〜15:00",
+        "de": "10 bis 15 Uhr"
+      },
+      "city": "Dresden",
+      "district": "Strehlen",
+      "venue": "Frauenbildungshaus",
+      "address": "Oskarstraße 1, 01219 Dresden",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "80ユーロ（会員65ユーロ、花材費込み）",
+        "de": "80 € (Mitglieder 65 €, inkl. Pflanzenmaterial)"
+      },
+      "url": "https://djg-dresden.de/event/ikebana-workshop-6/",
+      "source": "djg-dresden.de",
+      "organizer": "Deutsch-Japanische Gesellschaft Dresden e.V.",
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "hagane-berlin-2027",
+      "title": {
+        "ja": "HAGANE ヨーロッパツアー「Through The Night」ベルリン公演",
+        "de": "HAGANE: Through The Night European Tour (Berlin)"
+      },
+      "summary": {
+        "ja": "日本の女性スピードメタルバンドHAGANEがヨーロッパツアーでベルリンのLidoに登場。",
+        "de": "Die japanische Speed-Metal-Band HAGANE spielt auf ihrer Europatour im Berliner Lido; Meet and Greet als Zusatzticket."
+      },
+      "start": "2027-04-13",
+      "end": "2027-04-13",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00〜",
+        "de": "20 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Kreuzberg",
+      "venue": "Lido",
+      "address": "Cuvrystraße 7, 10997 Berlin",
+      "category": "pop",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.berlin.de/en/tickets/rock-pop/hagane-through-the-night-european-tour-part-1-1e743abc-908c-41ee-8dd8-cf7353ae2413/",
+      "source": "berlin.de",
+      "tags": [
+        "Metal",
+        "J-Rock"
+      ],
+      "sources": [
+        "https://www.regioactive.de/konzert/hagane-berlin-lido-2027-04-13-8qCTngHG6D"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "hikaru-kanki-boulez-2027",
       "title": {
         "ja": "エマ・ニコロフスカ＆神吉駿：Ki i te 日本・ユーゲントシュティール・ジャズ",
@@ -4212,6 +5338,43 @@
       "japan": 3,
       "url": "https://www.berlin.de/tourismus/insidertipps/5263242-2339440-kirschblueten-in-berlin.html",
       "source": "berlin.de",
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "uchida-dudamel-berliner-philharmoniker-2027",
+      "title": {
+        "ja": "内田光子＆ドゥダメル指揮 ベルリン・フィル：ベートーヴェン ピアノ協奏曲第2番",
+        "de": "Gustavo Dudamel und Mitsuko Uchida mit den Berliner Philharmonikern"
+      },
+      "summary": {
+        "ja": "内田光子がドゥダメル指揮ベルリン・フィルとベートーヴェンのピアノ協奏曲第2番を共演。後半はブルックナー交響曲第4番「ロマンティック」。",
+        "de": "Mitsuko Uchida spielt mit den Berliner Philharmonikern unter Gustavo Dudamel Beethovens Zweites Klavierkonzert; nach der Pause Bruckners Vierte Sinfonie."
+      },
+      "start": "2027-04-22",
+      "end": "2027-04-24",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "22日・23日 20:00〜、24日 19:00〜（各45分前に解説）",
+        "de": "22. und 23.4. 20 Uhr, 24.4. 19 Uhr (Einführung jeweils 45 Minuten vorher)"
+      },
+      "city": "Berlin",
+      "district": "Tiergarten",
+      "venue": "Philharmonie Berlin, Großer Saal",
+      "address": "Herbert-von-Karajan-Straße 1, 10785 Berlin",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 2,
+      "price": {
+        "ja": "50〜161ユーロ",
+        "de": "50 bis 161 €"
+      },
+      "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57147/",
+      "source": "berliner-philharmoniker.de",
+      "organizer": "Berliner Philharmoniker",
+      "tags": [
+        "Mitsuko Uchida",
+        "Klassik"
+      ],
       "last_checked": "2026-12-13"
     },
     {
@@ -4445,6 +5608,39 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "berliner-symphoniker-sumino-takemitsu-2027",
+      "title": {
+        "ja": "ベルリン交響楽団「アルファ＆オメガ」：武満徹《弦楽のためのレクイエム》とベートーヴェン《皇帝》（ピアノ：ミライ・スミノ）",
+        "de": "Berliner Symphoniker: Alpha & Omega mit Takemitsus Requiem und Mirai Sumino (Klavier)"
+      },
+      "summary": {
+        "ja": "シェレンベルガー指揮ベルリン交響楽団が武満徹《弦楽のためのレクイエム》で開幕。ミライ・スミノがベートーヴェン《皇帝》を独奏、後半は交響曲第7番。",
+        "de": "Die Berliner Symphoniker unter Hansjörg Schellenberger eröffnen mit Tōru Takemitsus Requiem für Streicher; Mirai Sumino ist Solistin in Beethovens Fünftem Klavierkonzert, dazu Beethovens Siebte."
+      },
+      "start": "2027-05-16",
+      "end": "2027-05-16",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "15:30〜",
+        "de": "15:30 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Tiergarten",
+      "venue": "Philharmonie Berlin, Großer Saal",
+      "address": "Herbert-von-Karajan-Straße 1, 10785 Berlin",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 2,
+      "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57389/",
+      "source": "berliner-philharmoniker.de",
+      "organizer": "Berolina Orchester e.V. / Berliner Symphoniker",
+      "tags": [
+        "Takemitsu",
+        "Klassik"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "mao-fujita-elbphilharmonie-2027",
       "title": {
         "ja": "藤田真央 × フランス放送フィルハーモニー管弦楽団（エルプフィルハーモニー）",
@@ -4525,6 +5721,34 @@
       "sources": [
         "https://kazukiyamada.com/schedule/"
       ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "attack-on-titan-symphony-berlin-2027",
+      "title": {
+        "ja": "進撃の巨人 Symphony from Paradis 公式オーケストラコンサート（ベルリン）",
+        "de": "Attack on Titan: Symphony from Paradis, The Official Orchestra Concert (Berlin)"
+      },
+      "summary": {
+        "ja": "『進撃の巨人』初の公式オーケストラ公演がベルリンに。澤野弘之と山本康太の音楽を大編成オーケストラと合唱、映像で。",
+        "de": "Erstes offiziell lizenziertes Orchesterkonzert zur Anime-Serie in Berlin: über 100 Musiker und Chor spielen die Musik von Hiroyuki Sawano und Kohta Yamamoto zu Projektionen aus der Serie."
+      },
+      "start": "2027-05-26",
+      "end": "2027-05-27",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "各日19:30〜",
+        "de": "jeweils 19:30 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Kreuzberg",
+      "venue": "Tempodrom",
+      "address": "Möckernstraße 10, 10963 Berlin",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.visitberlin.de/de/event/attack-titan-symphony-paradis-official-orchestra-concert",
+      "source": "visitberlin.de",
       "last_checked": "2026-12-13"
     },
     {
@@ -4853,6 +6077,29 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "kroenchen-con-2027",
+      "title": {
+        "ja": "クレーンヒェン・コン 2027（ジーゲン）",
+        "de": "Krönchen Convention 2027 (Siegen)"
+      },
+      "summary": {
+        "ja": "ジーゲン最大のゲーム・ポップカルチャー見本市。アニメ・マンガ、コスプレ、TCGなど。",
+        "de": "Siegens größte Spiele- und Popkulturmesse mit Anime und Manga, Comics, Cosplay, Tabletop, Trading Cards und Gaming."
+      },
+      "start": "2027-07-24",
+      "end": "2027-07-25",
+      "date_status": "confirmed",
+      "city": "Siegen",
+      "venue": "Siegerlandhalle",
+      "address": "Koblenzer Straße 151, 57072 Siegen",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 1,
+      "url": "https://www.kroenchen-con.de/",
+      "source": "kroenchen-con.de",
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "animagic-2027",
       "title": {
         "ja": "AnimagiC 2027（マンハイム）",
@@ -4875,6 +6122,41 @@
       "sources": [
         "https://anihk.com/en/events/region/de",
         "https://www.messen.de/de/1563/branche/anime-und-manga?page=2"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
+      "id": "hikari-2027",
+      "title": {
+        "ja": "夏ひかり ジャパン・フェスティバル・ベルリン 2027",
+        "de": "NATSU HIKARI Japan Festival Berlin 2027"
+      },
+      "summary": {
+        "ja": "ヴィルヘルム・スタジオで2日間の日本祭り。武道や音楽のステージ、屋台、日本マーケット、声優・酒・折り紙・茶道などのワークショップ。",
+        "de": "Zweitägiges Japan-Festival in den Wilhelm Studios mit Bühne (Kampfkunst, Musik), Streetfood, Japan-Markt und Workshops von Synchronsprechen über Sake-Tasting und Origami bis Teezeremonie; dazu ein Secret Concert."
+      },
+      "start": "2027-08-07",
+      "end": "2027-08-08",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "各日9:00〜22:00",
+        "de": "jeweils 9 bis 22 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Reinickendorf",
+      "venue": "Wilhelm Studios Berlin",
+      "address": "Kopenhagener Straße 60-68, 13407 Berlin",
+      "category": "culture",
+      "scale": "medium",
+      "japan": 3,
+      "price": {
+        "ja": "1日券30ユーロ、2日券55ユーロ、子ども20ユーロ、VIP75ユーロ",
+        "de": "Tageskarte 30 €, Wochenende 55 €, Kinder (4 bis 14) 20 €, VIP 75 €"
+      },
+      "url": "https://www.dreamlight-labs.com/en/festival/hikari-japan-festival",
+      "source": "dreamlight-labs.com",
+      "sources": [
+        "https://www.berlin.de/en/events/10311718-2842498-hikari-japan-festival.en.html"
       ],
       "last_checked": "2026-12-13"
     },
@@ -4984,6 +6266,38 @@
       "last_checked": "2026-12-13"
     },
     {
+      "id": "zelda-40th-concert-frankfurt-2027",
+      "title": {
+        "ja": "ゼルダの伝説 40周年記念コンサート（フランクフルト）",
+        "de": "The Legend of Zelda 40th Anniversary Concert (Frankfurt)"
+      },
+      "summary": {
+        "ja": "任天堂公式の『ゼルダの伝説』40周年ワールドツアーがhr交響楽団とアルテ・オーパーに。ドイツ唯一の開催地。",
+        "de": "Nintendos offizielle Konzerttournee zum 40. Jubiläum von The Legend of Zelda mit dem hr-Sinfonieorchester, einziger deutscher Spielort; drei Vorstellungen."
+      },
+      "start": "2027-09-10",
+      "end": "2027-09-11",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9/10 20:00〜、9/11 15:30〜と20:00〜",
+        "de": "10.09. 20 Uhr, 11.09. 15:30 und 20 Uhr"
+      },
+      "city": "Frankfurt am Main",
+      "district": "Innenstadt",
+      "venue": "Alte Oper Frankfurt",
+      "address": "Opernplatz 1, 60313 Frankfurt am Main",
+      "category": "pop",
+      "scale": "major",
+      "japan": 3,
+      "url": "https://zelda.gameconcerts.com/",
+      "source": "zelda.gameconcerts.com",
+      "organizer": "hr-Sinfonieorchester",
+      "sources": [
+        "https://www.hr-sinfonieorchester.de/konzerte/konzerte-26-27/the-legend-of-zelda-40th-anniversary-concert,the-legend-of-zelda-40th-anniversary-concert-100.html"
+      ],
+      "last_checked": "2026-12-13"
+    },
+    {
       "id": "mex-2027",
       "title": {
         "ja": "MEX マンガ＆エンターテインメント・エキスポ2027",
@@ -5025,22 +6339,6 @@
       "japan": 3,
       "expected": "2027-02",
       "url": "https://www.visitberlin.de/de/event/24-japanmarkt-berlin"
-    },
-    {
-      "id": "hikari-2027",
-      "title": {
-        "ja": "HIKARI Japan Festival 2027",
-        "de": "HIKARI Japan Festival 2027"
-      },
-      "hint": {
-        "ja": "2026年8月にベルリンで初開催（Wilhelm Studios）。次回は未発表。",
-        "de": "2026 erstmals im August in Berlin (Wilhelm Studios). Nächste Ausgabe noch nicht angekündigt."
-      },
-      "city": "Berlin",
-      "category": "culture",
-      "japan": 3,
-      "expected": "2027-08",
-      "url": "https://www.visitberlin.de/de/event/hikari-japan-festival"
     },
     {
       "id": "mangafest-2027",
@@ -5347,22 +6645,6 @@
       "url": "https://badlangensalza.de/storage/sites/2/2024/10/Japanischer_Garten-Flyer_web-092024.pdf"
     },
     {
-      "id": "japanische-filmreihe-muenchen-2027",
-      "title": {
-        "ja": "ミュンヘン日本映画シリーズ 2027（ガスタイクHP8）",
-        "de": "Japanische Filmreihe 2027 in München"
-      },
-      "hint": {
-        "ja": "バイエルン独日協会と市立図書館の月例上映（金曜19時）。1月15日『万引き家族』から12月10日『おおかみこどもの雨と雪』まで。主催者側の確認待ち。",
-        "de": "DJG in Bayern und Münchner Stadtbibliothek, freitags 19 Uhr im Projektor (Gasteig HP8), 15.01. Shoplifters bis 10.12. Ame & Yuki, darunter Kokuho am 22.10. Termine bisher nur über in-muenchen.de belegt."
-      },
-      "city": "München",
-      "category": "film",
-      "japan": 3,
-      "expected": "2027-01",
-      "url": "https://www.in-muenchen.de/events/japanische-filmreihe-2027.html"
-    },
-    {
       "id": "polaris-hamburg-2027",
       "title": {
         "ja": "POLARIS 2027（ハンブルク）",
@@ -5475,20 +6757,324 @@
       "url": "https://www.yumekai.de/"
     },
     {
-      "id": "open-berlin-youth-cup-2027",
+      "id": "laser-photonics-japan-2027",
       "title": {
-        "ja": "オープン・ベルリン・ユースカップ 2027（剣道）",
-        "de": "Open Berlin Youth Cup 2027 (Kendo)"
+        "ja": "レーザー・ワールド・オブ・フォトニクス 2027 ジャパンパビリオン",
+        "de": "Japan-Pavillon auf der LASER World of PHOTONICS 2027"
       },
       "hint": {
-        "ja": "2027年1月16日（土）ベルリンで開催。会場は要項で発表予定。",
-        "de": "Samstag, 16. Januar 2027 in Berlin, die Halle steht noch nicht fest."
+        "ja": "2025年は出展者ポータルに「Japan Pavilion」の共同出展あり。2027年は6月22〜25日にメッセ・ミュンヘンで開催予定、日本パビリオンは未発表。",
+        "de": "2025 gab es laut Ausstellerportal den Gemeinschaftsstand Japan Pavilion. Die Messe läuft vom 22. bis 25.6.2027 in der Messe München, ein Japan-Pavillon 2027 ist noch nicht angekündigt."
+      },
+      "city": "München",
+      "category": "business",
+      "japan": 3,
+      "expected": "2027-06",
+      "url": "https://exhibitors.world-of-photonics.com/exhibitor-portal/2025/list-of-exhibitors/listing/japan-pavilion/"
+    },
+    {
+      "id": "bcb-japan-pavilion-2027",
+      "title": {
+        "ja": "バー・コンベント・ベルリン 2027 ジャパンパビリオン（日本酒・焼酎）",
+        "de": "Japan-Pavillon auf dem Bar Convent Berlin 2027 (Sake und Shochu)"
+      },
+      "hint": {
+        "ja": "2026年は国税庁がジャパンパビリオンを出展し15社・団体が参加。ジェトロによると2027年の会期は10月4〜5日、出展は未発表。",
+        "de": "2026 betrieb das japanische Nationale Steueramt (NTA) einen Japan-Pavillon mit 15 Ausstellern. Laut JETRO findet der BCB 2027 am 4. und 5.10.2027 statt, ein Japan-Auftritt ist noch nicht angekündigt."
       },
       "city": "Berlin",
+      "category": "business",
+      "japan": 3,
+      "expected": "2027-10",
+      "url": "https://www.jetro.go.jp/biznews/2026/11/9a88349f3fc3cf11.html"
+    },
+    {
+      "id": "kai-ko-2027",
+      "title": {
+        "ja": "KAI KÔ 日独経済ダイアログ 2027（オッフェンバッハ）",
+        "de": "KAI KÔ: Deutsch-Japanischer Wirtschaftsdialog 2027 (Offenbach)"
+      },
+      "hint": {
+        "ja": "IHKオッフェンバッハの日独経済対話。2026年は8月中旬に約130人が参加。2027年は未発表。",
+        "de": "Deutsch-japanischer Wirtschaftsdialog der IHK Offenbach am Main; 2026 Mitte August mit rund 130 Teilnehmenden. 2027 noch nicht angekündigt, Turnus unklar (frühere Ausgabe 2019)."
+      },
+      "city": "Offenbach am Main",
+      "category": "business",
+      "japan": 3,
+      "expected": "2027-08",
+      "url": "https://www.frankfurt-main.ihk.de/international/laender-und-maerkte/laenderliste-a-z/international-auslandsmaerkte-laenderkontakte-g-k-gb/japan-5272424"
+    },
+    {
+      "id": "jki-natsumatsuri-2027",
+      "title": {
+        "ja": "ケルン日本文化会館 夏祭り2027",
+        "de": "Natsumatsuri 2027: Sommerfest des Japanischen Kulturinstituts Köln"
+      },
+      "hint": {
+        "ja": "毎年夏に開催（2024〜2026年）。2027年の日程は未発表。",
+        "de": "Jährliches Sommerfest (Ausgaben 2024, 2025, 2026 belegt über rausgegangen.de); Termin 2027 auf co.jpf.go.jp noch nicht veröffentlicht."
+      },
+      "city": "Köln",
       "category": "culture",
       "japan": 3,
-      "expected": "2027-01",
-      "url": "https://dkenb.de/events/event/open-berlin-youth-cup-2027/"
+      "expected": "2027",
+      "url": "https://co.jpf.go.jp/veranstaltungen/kalender/"
+    },
+    {
+      "id": "tadaima-con-2027",
+      "title": {
+        "ja": "タダイマ・コン2027（ドルトムント）",
+        "de": "Tadaima Con 2027: Manga- und Anime-Convention im FZW Dortmund"
+      },
+      "hint": {
+        "ja": "ドルトムント市青少年局主催の漫画・アニメイベント。2026年は11月29日開催。",
+        "de": "Convention des Jugendamts der Stadt Dortmund im FZW (2026: 29.11., 12 bis 18 Uhr, 5 €); Ausgabe 2027 noch ohne Termin."
+      },
+      "city": "Dortmund",
+      "category": "pop",
+      "japan": 3,
+      "expected": "2027-11",
+      "url": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_148983.html"
+    },
+    {
+      "id": "kendo-dem-2027",
+      "title": {
+        "ja": "ドイツ剣道選手権2027（フランクフルト）",
+        "de": "Deutsche Kendo-Meisterschaften 2027 (DEM und DMM) in Frankfurt"
+      },
+      "hint": {
+        "ja": "3月20〜21日にフランクフルトで開催予定。会場は未発表。",
+        "de": "Laut DKenB am 20. und 21. März 2027 in Frankfurt; Halle, Zeiten und Zuschauerinfo folgen."
+      },
+      "city": "Frankfurt am Main",
+      "category": "culture",
+      "japan": 3,
+      "expected": "2027-03",
+      "url": "https://dkenb.de/events/event/dem-und-dmm-2027-in-frankfurt/"
+    },
+    {
+      "id": "japantag-frankfurt-2027",
+      "title": {
+        "ja": "フランクフルト日本デー2027",
+        "de": "Japantag Frankfurt 2027"
+      },
+      "hint": {
+        "ja": "独日協会フランクフルト主催。2026年は10月4日にザールバウ・ボルンハイムで開催。2027年の日程は未発表。",
+        "de": "Veranstalter DJG Frankfurt; 2026 am 04.10. im Saalbau Bornheim. Termin 2027 noch nicht veröffentlicht."
+      },
+      "city": "Frankfurt am Main",
+      "category": "culture",
+      "japan": 3,
+      "expected": "2027-10",
+      "url": "https://japantag.djg-frankfurt.de/"
+    },
+    {
+      "id": "tengu-cup-frankfurt-2027",
+      "title": {
+        "ja": "第29回フランクフルト天狗杯（剣道大会）",
+        "de": "29. Frankfurter Tengu Cup 2027 (Kendo)"
+      },
+      "hint": {
+        "ja": "カタナ・フランクフルト剣道クラブ主催。2026年は6月6〜7日にフランクフルト・カルバッハで開催。",
+        "de": "Kendo-Turnier von Katana Frankfurt Kendo e.V.; 2026 am 06./07.06. im Sport- und Freizeitzentrum Frankfurt-Kalbach. Ausschreibung 2027 noch nicht veröffentlicht."
+      },
+      "city": "Frankfurt am Main",
+      "category": "culture",
+      "japan": 2,
+      "expected": "2027-06",
+      "url": "https://dkenb.de/wp-content/uploads/2026/04/Tengu-Cup-2026-D.pdf"
+    },
+    {
+      "id": "bierseidel-go-muenchen-2027",
+      "title": {
+        "ja": "ミュンヘン「ビアザイデル」囲碁大会2027",
+        "de": "31. Münchner Bierseidel-Go-Turnier 2027"
+      },
+      "hint": {
+        "ja": "2026年は10月3〜4日にモーザッハで第30回を開催。2027年の日程は未発表。",
+        "de": "Die 30. Ausgabe fand am 03./04.10.2026 in München-Moosach statt; Termin 2027 noch offen."
+      },
+      "city": "München",
+      "category": "culture",
+      "japan": 1,
+      "expected": "2027-10",
+      "url": "https://www.schorsch.com/go/bierseidel/"
+    },
+    {
+      "id": "loewen-shogi-cup-muenchen-2027",
+      "title": {
+        "ja": "第3回レーヴェン将棋カップ（ミュンヘン）",
+        "de": "3. Löwen-Shogi Cup München 2027"
+      },
+      "hint": {
+        "ja": "第2回は2026年12月5〜6日にEineWeltHausで開催。",
+        "de": "Die 2. Ausgabe fand am 05./06.12.2026 im EineWeltHaus (Schwanthalerstraße 80) statt; Folgeausgabe vermutlich Dezember 2027."
+      },
+      "city": "München",
+      "category": "culture",
+      "japan": 2,
+      "expected": "2027-12",
+      "url": "https://fesashogi.eu/calendar"
+    },
+    {
+      "id": "saitama-stand-nuernberg-2027",
+      "title": {
+        "ja": "ニュルンベルク姉妹都市マーケットのさいたま市ブース2027",
+        "de": "Saitama-Stand am Markt der Partnerstädte Nürnberg 2027"
+      },
+      "hint": {
+        "ja": "毎年クリスマス時期に姉妹都市さいたま市がうどん、抹茶、日本酒、羊羹などを販売。2026年は11月27日〜12月10日。",
+        "de": "Die Partnerstadt Saitama verkauft jedes Jahr am Markt der Partnerstädte Udon, Matcha, Sake und Yokan; 2026 vom 27.11. bis 10.12."
+      },
+      "city": "Nürnberg",
+      "category": "market",
+      "japan": 3,
+      "expected": "2027-11",
+      "url": "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte_saitama.html"
+    },
+    {
+      "id": "japanisches-fruehlingsfest-augsburg-2027",
+      "title": {
+        "ja": "アウクスブルク植物園 日本の春祭り2027",
+        "de": "Großes Japanisches Frühlingsfest im Botanischen Garten Augsburg 2027"
+      },
+      "hint": {
+        "ja": "植物園と独日協会アウクスブルク・シュヴァーベンの共催。2026年は5月10日。2027年の年間プログラムは未発表。",
+        "de": "Botanischer Garten Augsburg mit der DJG in Augsburg und Schwaben; 2026 am 10.05. Jahresprogramm 2027 noch nicht veröffentlicht (2026er erschien im Januar)."
+      },
+      "city": "Augsburg",
+      "category": "culture",
+      "japan": 3,
+      "expected": "2027-05",
+      "url": "https://www.augsburg.de/fileadmin/user_upload/freizeit/ausflugsziele/botanischer_garten/download/260116_Jahresprogramm_2026_web.pdf"
+    },
+    {
+      "id": "hanami-rostock-2027",
+      "title": {
+        "ja": "ロストック独日協会 花見祭り 2027（IGAパーク）",
+        "de": "Hanami 2027: Kirschblütenfest der DJG Rostock im IGA Park"
+      },
+      "hint": {
+        "ja": "IGAパークの日本パビリオンで毎年開かれる花見祭り。武道演武、囲碁、盆栽、太鼓、コスプレ、和菓子など。2026年は5月3日12時〜17時、入場無料。",
+        "de": "Jährliches Kirschblütenfest der DJG Mecklenburg-Vorpommern am Japanischen Pavillon im IGA Park mit Kampfkunst, Go, Bonsai, Taiko, Cosplay und japanischen Süßigkeiten; 2026 am 03.05., 12 bis 17 Uhr, Eintritt frei."
+      },
+      "city": "Rostock",
+      "category": "culture",
+      "japan": 3,
+      "expected": "2027-05",
+      "url": "https://www.visit-mv.com/event-search/e-hanami-festival"
+    },
+    {
+      "id": "contaku-2027",
+      "title": {
+        "ja": "コンタク 2027（マクデブルク）",
+        "de": "Contaku 2027 (Magdeburg)"
+      },
+      "hint": {
+        "ja": "マクデブルクのファン主催アニメ・マンガ・コスプレ大会。2026年は8月22〜23日にAMO文化会館で第22回を開催。",
+        "de": "Von Fans organisierte Anime-, Manga- und Cosplay-Convention im AMO Kulturhaus; 2026 die 22. Ausgabe am 22. und 23.08. Offizielle Website nicht gefunden, nur Presse (Volksstimme)."
+      },
+      "city": "Magdeburg",
+      "category": "pop",
+      "japan": 3,
+      "expected": "2027-08",
+      "url": "https://www.volksstimme.de/lokal/magdeburg/anime-event-geht-in-die-nachste-runde-diese-highlights-plant-die-contaku-2026-in-magdeburg-4296448"
+    },
+    {
+      "id": "gamescom-japan-pavilion-2027",
+      "title": {
+        "ja": "gamescom 2027 ジャパン・パビリオン（JETRO・VIPO）",
+        "de": "Japan-Pavillon von JETRO und VIPO auf der gamescom 2027"
+      },
+      "hint": {
+        "ja": "2025年はJETROとVIPOがインディーエリアにジャパン・パビリオンを出展。gamescom 2027は8月下旬予定。",
+        "de": "2025 betrieben JETRO und VIPO einen Japan-Pavillon im Indie-Bereich; gamescom 2027 voraussichtlich Ende August (laut Promo-Material 23. bis 29.08.2027)."
+      },
+      "city": "Köln",
+      "category": "business",
+      "japan": 3,
+      "expected": "2027-08",
+      "url": "https://www.jetro.go.jp/biznews/2025/09/d127422c75d323de.html"
+    },
+    {
+      "id": "kaidan-con-2027",
+      "title": {
+        "ja": "KAIDAN Con 2027（マインツ）",
+        "de": "KAIDAN Con 2027 (Mainz)"
+      },
+      "hint": {
+        "ja": "日本の怪談・妖怪をテーマにしたハロウィン時期のコンベンション。会場はHALLE 45、18歳以上。",
+        "de": "Convention rund um Halloween zu japanischen Geistergeschichten, Yokai, J-Horror und Japan-Mode in der HALLE 45; ab 18. messen.de schätzt November 2027."
+      },
+      "city": "Mainz",
+      "category": "pop",
+      "japan": 3,
+      "expected": "2027-11",
+      "url": "https://www.messen.de/de/23870/mainz/kaidan-con/info"
+    },
+    {
+      "id": "despairsray-europe-2027",
+      "title": {
+        "ja": "D'espairsRay ワールドツアー「REVENANT」ドイツ公演",
+        "de": "D'espairsRay: REVENANT World Tour (Berlin und Köln)"
+      },
+      "hint": {
+        "ja": "3月11日ベルリンHole44、3月13日ケルンClub Voltaとの報道あり。公式チケットページで要確認。",
+        "de": "Laut JRock News 11.3.2027 Berlin Hole44 und 13.3.2027 Köln Club Volta; offizieller Beleg fehlt noch."
+      },
+      "city": "Berlin",
+      "category": "pop",
+      "japan": 3,
+      "expected": "2027-03",
+      "url": "https://jrocknews.com/2026/07/despairsray-tours-europe-in-march-2027-as-part-of-revenant-world-tour.html"
+    },
+    {
+      "id": "kokoro-cinema-lippstadt-2027",
+      "title": {
+        "ja": "第4回日本映画祭「Kokoro Cinema」リップシュタット",
+        "de": "4. Japanische Filmreihe Kokoro Cinema Lippstadt"
+      },
+      "hint": {
+        "ja": "独日協会Yawaraリップシュタット主催、入場無料。2026年は2月末から3月上旬に開催。",
+        "de": "Deutsch-Japanischer Verein Yawara Lippstadt, Eintritt frei; 2026 vom 27.2. bis 8.3. in der Conrad-Hansen-Musikschule. Ausgabe 2027 noch nicht angekündigt."
+      },
+      "city": "Lippstadt",
+      "category": "film",
+      "japan": 3,
+      "expected": "2027-02",
+      "url": "https://www.dus.emb-japan.go.jp/files/100975355.pdf"
+    },
+    {
+      "id": "japandult-muenchen-2027",
+      "title": {
+        "ja": "ジャパンダルト2027（ミュンヘン）",
+        "de": "JAPANDULT München 2027"
+      },
+      "hint": {
+        "ja": "JAPAN EVENTS主催の日本文化・デザインイベント。会場はアルテ・コングレスハレ、夏祭りと冬のマーケットを開催。2025年7月20日に第21回。",
+        "de": "Japanisches Design- und Kulturfest von JAPAN EVENTS in der Alten Kongresshalle, als Sommerfest und Wintermarkt; 21. Ausgabe am 20.07.2025. Termin 2027 noch nicht gefunden."
+      },
+      "city": "München",
+      "category": "market",
+      "japan": 3,
+      "expected": "2027-07",
+      "url": "https://rausgegangen.de/en/organizations/wwwjapaneventsshop/"
+    },
+    {
+      "id": "japanmarkt-leipzig-2027",
+      "title": {
+        "ja": "ジャパンマルクト・ライプツィヒ2027",
+        "de": "Japanmarkt Leipzig 2027"
+      },
+      "hint": {
+        "ja": "JAPAN EVENTS主催の日本の夏祭り。第1回は2025年6月15日、WERK 2で開催。",
+        "de": "Japanisches Sommerfest von JAPAN EVENTS; 1. Ausgabe am 15.06.2025 im WERK 2 Kulturfabrik, eine 2. Ausgabe ist auf rausgegangen gelistet (Seite nicht abrufbar)."
+      },
+      "city": "Leipzig",
+      "category": "market",
+      "japan": 3,
+      "expected": "2027-06",
+      "url": "https://int.rausgegangen.de/en/events/1-japanmarkt-leipzig-0"
     }
   ],
   "permanent": [
@@ -5603,6 +7189,20 @@
       "address": "Kurpromenade 15, 99947 Bad Langensalza",
       "district": "Kurpark",
       "url": "https://badlangensalza.de/storage/sites/2/2024/10/Japanischer_Garten-Flyer_web-092024.pdf"
+    },
+    {
+      "id": "teehaus-kanshoan-muenchen",
+      "title": {
+        "ja": "ミュンヘン日本茶室「寛松庵」",
+        "de": "Japanisches Teehaus Kanshoan im Englischen Garten"
+      },
+      "summary": {
+        "ja": "英国庭園内、ハウス・デア・クンスト裏の茶室。4〜10月の月1回週末に裏千家による茶道デモンストレーション（13〜16時の毎正時、大人10ユーロ）。",
+        "de": "Teehaus im Englischen Garten hinter dem Haus der Kunst; von April bis Oktober an je einem Wochenende im Monat Teezeremonie-Vorführungen (Einlass 13, 14, 15 und 16 Uhr, 10 €, Kinder 5 €, ohne Reservierung)."
+      },
+      "address": "Englischer Garten (hinter dem Haus der Kunst), 80538 München",
+      "district": "Altstadt-Lehel",
+      "url": "https://www.urasenke-muenchen.de/"
     }
   ]
 }

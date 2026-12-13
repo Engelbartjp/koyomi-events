@@ -110,6 +110,12 @@ JSON-Datei mit Kandidaten und eine Liste der geprüften Quellen mit Status. Du f
 zusammen, entfernst Dubletten und schreibst die Daten. Ohne Teilagenten arbeitest Du die
 Blöcke nacheinander ab, vollständig.
 
+**Suchbudget:** Ein Lauf hat höchstens 200 Websuchen, geteilt über alle Teilagenten. Verteile
+es vorab fest (zum Beispiel A 40, B 15, C 25, D 40, E 20, F 25, G 20, H 15) und nenne jedem
+Teilagenten sein Kontingent. Kalender von Veranstaltern, Spielorten, Konsulaten und Portalen
+werden direkt abgerufen (WebFetch), nicht gesucht; Suchbegriffe mit ODER bündeln. Bleibt am
+Ende Budget übrig, geht es an den Block mit den meisten offenen Punkten.
+
 **Block A Berlin.** Höchste Priorität, jede Woche die volle Suchmatrix (alle vier
 Themenpakete). Kleine Formate ausdrücklich suchen: Läden, Studios, Bars, Galerien,
 Projekträume, Kinos, Teeschulen, Vereine. Potsdam und Brandenburg gehören in diesen Block.
