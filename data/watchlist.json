@@ -1,0 +1,586 @@
+{
+ "about": "Stammliste für den KOYOMI-Agenten. Jeder Eintrag muss in jedem Lauf aufgelöst sein. status: event:<id> (nächste Ausgabe im Kalender), radar:<id> (erwartet, noch ohne Datum), none:<Begründung mit Datum> (geprüft, nichts in Deutschland, z. B. Künstler ohne Deutschland-Termine oder Messe ohne Japan-Auftritt), open (noch nicht geprüft). kind social ist für Instagram- und Facebook-Konten von Veranstaltern.",
+ "items": [
+  {
+   "id": "japan-tag-duesseldorf",
+   "name": "Japan-Tag Düsseldorf/NRW",
+   "kind": "festival",
+   "city": "Düsseldorf",
+   "typical": "Mai",
+   "status": "event:japan-tag-duesseldorf-2027",
+   "last_checked": null
+  },
+  {
+   "id": "wirtschaftstag-japan",
+   "name": "Wirtschaftstag Japan Düsseldorf",
+   "kind": "konferenz",
+   "city": "Düsseldorf",
+   "typical": "Mai/Juni",
+   "status": "radar:wirtschaftstag-japan-2027",
+   "last_checked": null
+  },
+  {
+   "id": "nippon-connection",
+   "name": "Nippon Connection Filmfestival",
+   "kind": "festival",
+   "city": "Frankfurt am Main",
+   "typical": "Juni",
+   "status": "event:nippon-connection-2027",
+   "last_checked": null
+  },
+  {
+   "id": "dokomi",
+   "name": "DoKomi",
+   "kind": "convention",
+   "city": "Düsseldorf",
+   "typical": "Juli",
+   "status": "event:dokomi-2027",
+   "last_checked": null
+  },
+  {
+   "id": "connichi",
+   "name": "Connichi",
+   "kind": "convention",
+   "city": "Wiesbaden",
+   "typical": "September",
+   "status": "event:connichi-2027",
+   "last_checked": null
+  },
+  {
+   "id": "mcc",
+   "name": "Manga-Comic-Con Leipzig",
+   "kind": "convention",
+   "city": "Leipzig",
+   "typical": "März",
+   "status": "event:mcc-leipzig-2027",
+   "last_checked": null
+  },
+  {
+   "id": "animagic",
+   "name": "AnimagiC",
+   "kind": "convention",
+   "city": "Mannheim",
+   "typical": "Juli/August",
+   "status": "radar:animagic-2027",
+   "last_checked": null
+  },
+  {
+   "id": "anime-messe-babelsberg",
+   "name": "Anime Messe Babelsberg",
+   "kind": "convention",
+   "city": "Potsdam",
+   "typical": "Juli",
+   "status": "radar:anime-messe-babelsberg-2027",
+   "last_checked": null
+  },
+  {
+   "id": "nipponcon",
+   "name": "NipponCon",
+   "kind": "convention",
+   "city": "Bremen",
+   "typical": "August",
+   "status": "radar:nipponcon-bremen-2027",
+   "last_checked": null
+  },
+  {
+   "id": "mangafest",
+   "name": "Mangafest Europa-Center",
+   "kind": "convention",
+   "city": "Berlin",
+   "typical": "offen",
+   "status": "radar:mangafest-2027",
+   "last_checked": null
+  },
+  {
+   "id": "mex",
+   "name": "MEX Manga & Entertainment Expo",
+   "kind": "convention",
+   "city": "Berlin",
+   "typical": "Oktober",
+   "status": "radar:mex-2027",
+   "last_checked": null
+  },
+  {
+   "id": "hikari",
+   "name": "HIKARI Japan Festival",
+   "kind": "festival",
+   "city": "Berlin",
+   "typical": "August",
+   "status": "radar:hikari-2027",
+   "last_checked": null
+  },
+  {
+   "id": "japanmarkt-berlin",
+   "name": "Japanmarkt Berlin (mehrere Ausgaben pro Jahr)",
+   "kind": "markt",
+   "city": "Berlin",
+   "typical": "mehrmals jährlich",
+   "status": "radar:japanmarkt-2027",
+   "last_checked": null
+  },
+  {
+   "id": "japanfest-muenchen",
+   "name": "Japanfest München im Englischen Garten",
+   "kind": "festival",
+   "city": "München",
+   "typical": "Juli (dritter Sonntag)",
+   "status": "radar:japanfest-muenchen-2027",
+   "last_checked": null
+  },
+  {
+   "id": "jlpt",
+   "name": "JLPT Japanisch-Sprachtest",
+   "kind": "sonstiges",
+   "city": "Berlin",
+   "typical": "Juli und Dezember",
+   "status": "radar:jlpt-2027",
+   "last_checked": null
+  },
+  {
+   "id": "hanami-gaerten-der-welt",
+   "name": "Kirschblüte Gärten der Welt",
+   "kind": "natur",
+   "city": "Berlin",
+   "typical": "April",
+   "status": "event:hanami-gaerten-der-welt-2027",
+   "last_checked": null
+  },
+  {
+   "id": "teltow-sakura",
+   "name": "Kirschblüten am Mauerweg Teltow/Lichterfelde",
+   "kind": "natur",
+   "city": "Berlin",
+   "typical": "April",
+   "status": "event:teltow-sakura-2027",
+   "last_checked": null
+  },
+  {
+   "id": "berlinale-japan",
+   "name": "Japanische Filme auf der Berlinale",
+   "kind": "festival",
+   "city": "Berlin",
+   "typical": "Februar",
+   "status": "event:berlinale-2027",
+   "last_checked": null
+  },
+  {
+   "id": "itb",
+   "name": "ITB Berlin",
+   "kind": "messe",
+   "city": "Berlin",
+   "typical": "März",
+   "status": "event:itb-2027",
+   "last_checked": null
+  },
+  {
+   "id": "prowein-sake",
+   "name": "ProWein mit Sake-Bereich",
+   "kind": "messe",
+   "city": "Düsseldorf",
+   "typical": "März",
+   "status": "event:prowein-2027",
+   "last_checked": null
+  },
+  {
+   "id": "hannover-messe",
+   "name": "Hannover Messe (Japan-Aussteller)",
+   "kind": "messe",
+   "city": "Hannover",
+   "typical": "April",
+   "status": "event:hannover-messe-2027",
+   "last_checked": null
+  },
+  {
+   "id": "main-matsuri",
+   "name": "Main Matsuri Offenbach",
+   "kind": "festival",
+   "city": "Offenbach am Main",
+   "typical": "August",
+   "status": "open",
+   "note": "2026: 14. bis 16. August, Büsing-Park (Quelle japan.travel/de)",
+   "last_checked": null
+  },
+  {
+   "id": "natsumatsuri-jki",
+   "name": "Natsumatsuri, Sommerfest des Japanischen Kulturinstituts",
+   "kind": "festival",
+   "city": "Köln",
+   "typical": "Sommer",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "japan-tag-aachen",
+   "name": "Japan-Tag Aachen",
+   "kind": "festival",
+   "city": "Aachen",
+   "typical": "Juni",
+   "status": "open",
+   "note": "2026: 27. Juni (Flyer Generalkonsulat Düsseldorf)",
+   "last_checked": null
+  },
+  {
+   "id": "kirschbluetenfest-hamburg",
+   "name": "Kirschblütenfest der japanischen Gemeinde Hamburg mit Feuerwerk",
+   "kind": "festival",
+   "city": "Hamburg",
+   "typical": "Mai",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "kyoto-tag-koeln",
+   "name": "Kölner Kyoto-Tag",
+   "kind": "festival",
+   "city": "Köln",
+   "typical": "unregelmäßig",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "polaris",
+   "name": "Polaris Convention",
+   "kind": "convention",
+   "city": "Hamburg",
+   "typical": "Herbst",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "japan-filmfest-hamburg",
+   "name": "Japan-Filmfest Hamburg",
+   "kind": "festival",
+   "city": "Hamburg",
+   "typical": "offen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "lange-nacht-museen-tee",
+   "name": "Teezeremonie Urasenke zur Langen Nacht der Museen",
+   "kind": "reihe",
+   "city": "Berlin",
+   "typical": "August",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "jdzb-tag-offene-tuer",
+   "name": "Tag der offenen Tür JDZB",
+   "kind": "reihe",
+   "city": "Berlin",
+   "typical": "Sommer",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "japan-events-dom",
+   "name": "JAPAN EVENTS Konzertabende (Französischer Dom u. a.)",
+   "kind": "reihe",
+   "city": "Berlin",
+   "typical": "mehrmals jährlich",
+   "status": "open",
+   "note": "Gesehen auf visitberlin.de: 28.12.2026 Französischer Dom",
+   "last_checked": null
+  },
+  {
+   "id": "jnto-itb",
+   "name": "Japan-Stand der JNTO auf der ITB mit Mitausstellern (JTB, JAL, ANA, JR u. a.)",
+   "kind": "messeauftritt",
+   "city": "Berlin",
+   "typical": "März",
+   "status": "open",
+   "note": "parent: itb-2027",
+   "last_checked": null
+  },
+  {
+   "id": "fruit-logistica-japan",
+   "name": "Japan-Pavillon Fruit Logistica",
+   "kind": "messeauftritt",
+   "city": "Berlin",
+   "typical": "Februar",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "gruene-woche-japan",
+   "name": "Japan-Auftritt Grüne Woche (prüfen, ob vorhanden)",
+   "kind": "messeauftritt",
+   "city": "Berlin",
+   "typical": "Januar",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "ifa-japan",
+   "name": "Japanische Aussteller IFA",
+   "kind": "messeauftritt",
+   "city": "Berlin",
+   "typical": "September",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "innotrans-japan",
+   "name": "Japanische Bahnindustrie InnoTrans",
+   "kind": "messeauftritt",
+   "city": "Berlin",
+   "typical": "September (gerade Jahre)",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "hannover-messe-japan",
+   "name": "Japan-Pavillon Hannover Messe",
+   "kind": "messeauftritt",
+   "city": "Hannover",
+   "typical": "April",
+   "status": "open",
+   "note": "parent: hannover-messe-2027",
+   "last_checked": null
+  },
+  {
+   "id": "medica-japan",
+   "name": "Japan-Pavillon MEDICA",
+   "kind": "messeauftritt",
+   "city": "Düsseldorf",
+   "typical": "November",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "anuga-japan",
+   "name": "Japan-Pavillon Anuga",
+   "kind": "messeauftritt",
+   "city": "Köln",
+   "typical": "Oktober (ungerade Jahre)",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "ism-japan",
+   "name": "Japanische Süßwaren ISM",
+   "kind": "messeauftritt",
+   "city": "Köln",
+   "typical": "Februar",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "ambiente-japan",
+   "name": "Japanisches Kunsthandwerk Ambiente",
+   "kind": "messeauftritt",
+   "city": "Frankfurt am Main",
+   "typical": "Februar",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "buchmesse-japan",
+   "name": "Japan auf der Frankfurter Buchmesse",
+   "kind": "messeauftritt",
+   "city": "Frankfurt am Main",
+   "typical": "Oktober",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "gamescom-japan",
+   "name": "Japanische Publisher gamescom",
+   "kind": "messeauftritt",
+   "city": "Köln",
+   "typical": "August",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "biofach-japan",
+   "name": "Japan auf der BIOFACH (Tee, Matcha)",
+   "kind": "messeauftritt",
+   "city": "Nürnberg",
+   "typical": "Februar",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-kokubu-the-drums-of-japan",
+   "name": "KOKUBU The Drums of Japan",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-sim",
+   "name": "SiM",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-babymetal",
+   "name": "BABYMETAL",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-one-ok-rock",
+   "name": "ONE OK ROCK",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-crossfaith",
+   "name": "Crossfaith",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-band-maid",
+   "name": "BAND-MAID",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-lovebites",
+   "name": "LOVEBITES",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-hanabie",
+   "name": "Hanabie.",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-atarashii-gakko",
+   "name": "ATARASHII GAKKO!",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-yoasobi",
+   "name": "YOASOBI",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-ado",
+   "name": "Ado",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-fujii-kaze",
+   "name": "Fujii Kaze",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-hiromi",
+   "name": "Hiromi",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-joe-hisaishi",
+   "name": "Joe Hisaishi",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-kodo",
+   "name": "Kodo",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-drum-tao",
+   "name": "DRUM TAO",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-yamato-the-drummers-of-japan",
+   "name": "YAMATO The Drummers of Japan",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-man-with-a-mission",
+   "name": "MAN WITH A MISSION",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-ryoji-ikeda",
+   "name": "Ryoji Ikeda",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  },
+  {
+   "id": "artist-chiharu-shiota",
+   "name": "Chiharu Shiota",
+   "kind": "artist",
+   "city": "",
+   "typical": "Tourankündigungen",
+   "status": "open",
+   "last_checked": null
+  }
+ ]
+}

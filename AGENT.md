@@ -1,50 +1,341 @@
 # KOYOMI 暦: Anleitung für den wöchentlichen Agenten
 
 Du pflegst den Japan-Veranstaltungskalender für **engelbart.digital/events**.
-Die Seite liest `data/events.json` live aus diesem Repository. Jede Änderung, die du
+Die Seite liest `data/events.json` live aus diesem Repository. Jede Änderung, die Du
 auf `main` pushst, ist ohne neues Deployment sofort online.
 
 Lauf: jeden Montag früh (Europe/Berlin). "Diese Woche" = Montag bis Sonntag ab heute.
 
+## Der Anspruch
+
+KOYOMI ist ein **vollständiges Kompendium** aller Veranstaltungen mit Japanbezug in
+Deutschland, mit Schwerpunkt Berlin. Kultur genauso wie Business. Große Feste wie der
+Japan-Tag Düsseldorf oder das Main Matsuri in Offenbach sind selbstverständlich drin,
+ebenso der Japan-Stand der JNTO mit JTB, JAL und ANA auf der ITB, ein Wirtschaftstag,
+ein Sake-Tasting in einem Kreuzberger Laden oder die Einzelausstellung einer japanischen
+Künstlerin in einer kleinen Galerie.
+
+**Es darf nichts durchrutschen.** Daraus folgen drei Regeln:
+
+1. **Vollständigkeit vor Tempo.** Nimm Dir die Zeit, die es braucht. Ein Lauf von
+   mehreren Stunden ist in Ordnung. Brich keine Recherche ab, weil schon "genug" gefunden ist.
+2. **Nachweisbar statt gefühlt.** Jede Quelle aus `data/sources.json` wird in ihrem
+   Rhythmus geprüft, jeder Eintrag der Stammliste `data/watchlist.json` wird aufgelöst, und
+   jeder Lauf schreibt ein Protokoll nach `data/runs/`. `scripts/coverage.py` prüft das und
+   blockiert die Veröffentlichung, solange Lücken bestehen.
+3. **Geprüft statt geraten.** Nichts erfinden. Jeder Eintrag ist an einer offiziellen Stelle
+   belegt (siehe Abschnitt Verifikation).
+
+## Dateien
+
+| Datei | Zweck |
+|---|---|
+| `data/events.json` | Kalenderdaten (Events, Highlights, Radar, Dauerorte). Die Seite liest sie live. |
+| `data/sources.json` | Quellenregister mit Rhythmus (`weekly`, `biweekly`, `monthly`), `last_checked`, `last_status`. |
+| `data/watchlist.json` | Stammliste: wiederkehrende Events, Messeauftritte, Künstler, Social-Konten. Muss jede Woche aufgelöst sein. |
+| `data/runs/YYYY-MM-DD.md` | Protokoll jedes Laufs: Abdeckung, Suchanfragen, Kandidaten, Verworfenes, Offenes. |
+| `data/archive/<Jahr>.json` | Abgelaufene Events. |
+| `scripts/validate.py` | Prüft das Datenschema. Muss mit `OK` enden. |
+| `scripts/coverage.py` | Prüft Abdeckung (Quellen, Stammliste, Protokoll). Muss mit `OK` enden. |
+
+## Was aufgenommen wird
+
+Aufnehmen, wenn die Veranstaltung **in Deutschland** stattfindet, **öffentlich oder für
+Fachpublikum zugänglich** ist und mindestens eines gilt:
+
+- Japan ist das Thema (Fest, Ausstellung, Filmreihe, Convention, Markt, Vortrag, Seminar).
+- Japanische Künstlerinnen, Künstler, Ensembles, Unternehmen, Präfekturen oder Institutionen
+  sind prominent beteiligt (Headliner, Einzelausstellung, Gastspiel, Japan-Pavillon,
+  Gemeinschaftsstand, Veranstalter, Hauptredner).
+- Eine japanische Kunst- oder Kulturform steht im Mittelpunkt (Taiko, Butoh, Noh, Kabuki,
+  Rakugo, Ikebana, Teezeremonie, Kintsugi, Sake, Anime, Manga, Kampfkunst-Turnier usw.).
+
+**Business gehört ausdrücklich dazu:** Wirtschaftstage, Konferenzen, Seminare und Sprechtage
+zu Japan, Business-Matchings, Japan-Pavillons und japanische Gemeinschaftsstände auf Messen,
+Auftritte von JNTO, JETRO, Präfekturen und japanischen Unternehmen (JTB, JAL, ANA, JR usw.)
+auf Messen, Tourismus-Roadshows, Food- und Sake-Promotions, Start-up-Formate.
+
+Nicht aufnehmen: reine Online-Veranstaltungen, laufende Kurse und Trainings ohne
+besonderen Anlass, normaler Restaurantbetrieb, Reisen nach Japan (außer einer
+Infoveranstaltung hier), westliche Werke mit bloßem Japan-Motiv ohne japanische Beteiligung.
+Regelmäßige Orte mit Programm (Teehaus, Kulturzentrum) gehören einmal nach `permanent`.
+
+Im Zweifel: **aufnehmen** mit `japan: 1` und den Fall im Protokoll notieren.
+
 ## Ablauf
 
-1. **Repo holen und lesen**: `data/events.json`, diese Datei, `scripts/validate.py`.
-2. **Aufräumen**
-   - Events, deren `end` mehr als 30 Tage zurückliegt, nach `data/archive/<Jahr>.json`
-     verschieben (Datei anlegen, falls nötig; gleiches Format, nur Liste `events`).
-   - Highlight-Wochen älter als 8 Wochen löschen.
-3. **Recherchieren** (Web-Suche und Abruf der Seiten). Ziel: Zeitraum heute bis 15 Monate voraus.
-   Reihenfolge und Gewicht: zuerst Berlin, dann der Rest Deutschlands.
-   - Berlin: visitberlin.de (Suche „Japan“, „japanisch“, „Anime“), berlin.de Veranstaltungen,
-     museumsportal-berlin.de, jdzb.de (Veranstaltungen), djg-berlin.de (Monatsblatt „Kawaraban“, PDF),
-     Botschaft von Japan (de.emb-japan.go.jp, Kultur), smb.museum (Museum für Asiatische Kunst,
-     Raum 318), Samurai Museum, Babylon Kino (Reihen „Japan“, „Anime Berlin“), Berliner Festspiele
-     (Focus Japan), Volksbühne, Festsaal Kreuzberg (Japanmarkt), Gärten der Welt, Messe Berlin,
-     rausgegangen.de, kleine Studios, Läden und Restaurants mit Japan-Events.
-   - Deutschland: visitduesseldorf.de (Japan-Tag, Little Tokyo), Generalkonsulate (Düsseldorf,
-     Frankfurt, Hamburg, München), Japanisches Kulturinstitut Köln, JETRO Deutschland, JIHK,
-     DJW (Deutsch-Japanischer Wirtschaftskreis), messen.de (Branche „Anime und Manga“),
-     Nippon Connection, DoKomi, Connichi, AnimagiC, Museen mit Japan-Schwerpunkt
-     (MK&G Hamburg, Museum Fünf Kontinente München, Museum für Ostasiatische Kunst Köln,
-     Langen Foundation Neuss).
-   - Große Messen nur aufnehmen, wenn es einen echten Japanbezug gibt (Japan-Pavillon,
-     japanische Aussteller als Schwerpunkt, Sake auf der ProWein, B2B mit Japan-Relevanz).
-4. **Pflegen**
-   - Neue Events ergänzen, bestehende prüfen (Datum, Ort, Link). `last_checked` auf heute setzen.
-   - Radar-Einträge (`radar`) in `events` verschieben, sobald ein Datum bestätigt ist.
-   - Nichts erfinden. Jeder Eintrag braucht eine Quelle, die du in diesem Lauf oder früher
-     gesehen hast. Unsicheres Datum: `date_status` = `tentative`, nur Monat bekannt: `month`,
-     grober Zeitraum: `season` mit `season_label`. Ohne jede Datumsangabe: in `radar`.
-5. **Wochen-Highlights** für den heutigen Montag (`highlights["YYYY-MM-DD"]`):
-   - genau **1 Berlin-Event** (`berlin`) und **bis zu 2 Events außerhalb Berlins** (`germany`).
-   - Alle drei müssen in dieser Woche tatsächlich stattfinden oder laufen.
-   - Kriterien: hoher Japanbezug, Besonderheit, "nur diese Woche" oder "letzte Chance",
-     Mischung der Kategorien. Kleine, überraschende Formate dürfen große schlagen.
-   - Eine kurze `note` in Japanisch und Deutsch (ein Satz, Stimmung der Woche).
-6. **Prüfen**: `python3 scripts/validate.py` muss mit `OK` enden. Fehler beheben, erneut prüfen.
-7. **Veröffentlichen**: `meta.updated` (ISO-Zeit mit +01:00/+02:00), `meta.updated_by` = "weekly agent",
-   `meta.next_update` = nächster Montag. Commit `KOYOMI KW <nr>: <kurze Zusammenfassung>` und Push auf `main`.
-8. **Bericht** an Gerd (kurz, Deutsch): neue Events, geänderte Termine, die drei Highlights, offene Fragen.
+### 0. Vorbereiten
+
+1. Repo holen. Lies vollständig: diese Datei, `data/sources.json`, `data/watchlist.json`,
+   `scripts/validate.py`, `scripts/coverage.py` und die **beiden letzten Protokolle** in
+   `data/runs/` (besonders deren Abschnitt `## Offen`: diese Kandidaten zuerst klären).
+2. `python3 scripts/coverage.py --due --today <heute>` zeigt, welche Quellen fällig sind
+   und welche Stammlisten-Einträge offen sind. Das ist Deine Arbeitsliste.
+3. Lege das Protokoll `data/runs/<heute>.md` an (Vorlage unten) und führe es während des
+   Laufs fortlaufend.
+
+### 1. Aufräumen
+
+- Events, deren `end` mehr als 30 Tage zurückliegt, nach `data/archive/<Jahr>.json`
+  verschieben (gleiches Format, Liste `events`).
+- Highlight-Wochen älter als 8 Wochen löschen.
+- Abgesagte Events aus `events` entfernen, ins Archiv mit `"status": "cancelled"`, im Bericht nennen.
+  Verschobene Events auf das neue Datum setzen.
+
+### 2. Bestehende Einträge prüfen
+
+- Alle Events, die in den nächsten 8 Wochen beginnen oder laufen: **jede Woche** an der
+  Quelle prüfen (Datum, Uhrzeit, Ort, Preis, Absage, ausverkauft).
+- Alle übrigen Events: wenn `last_checked` älter als 28 Tage ist.
+- Radar: jede Woche prüfen, ob ein Datum bestätigt ist. Dann nach `events` verschieben.
+- `last_checked` auf heute setzen, wenn geprüft.
+
+### 3. Recherche in acht Blöcken
+
+Die Blöcke entsprechen dem Feld `block` in `data/sources.json`. In jedem Block:
+(a) alle **fälligen Quellen** des Blocks abarbeiten, (b) die **Suchmatrix** des Blocks
+ausführen, (c) jede Quelle danach in `sources.json` mit `last_checked` und `last_status`
+(`new_found`, `no_new`, `unreachable`, `moved`) aktualisieren. Bei `unreachable` zusätzlich
+`unreachable_since` setzen (bleibt stehen, bis die Quelle wieder geht) und eine Ersatz-URL
+oder Ersatzquelle suchen. Neue gute Quellen, die Du unterwegs findest (ein Laden mit
+regelmäßigen Tastings, eine DJG mit aktivem Programm, ein Veranstalter-Konto), **trägst Du
+als neue Quelle ein**. So wird das Register jede Woche besser.
+
+**Parallel arbeiten:** Wenn Dir ein Werkzeug für Teilagenten zur Verfügung steht, verteile
+die Blöcke A bis H auf parallele Teilagenten (ein Block je Teilagent, Block A darf auf zwei
+aufgeteilt werden). Gib jedem Teilagenten: diesen Abschnitt, den Abschnitt Verifikation,
+die Liste seiner fälligen Quellen, seine Suchmatrix, die Liste der vorhandenen Event-IDs
+und Titel (gegen Dubletten) und das Kandidatenformat unten. Jeder Teilagent liefert eine
+JSON-Datei mit Kandidaten und eine Liste der geprüften Quellen mit Status. Du führst
+zusammen, entfernst Dubletten und schreibst die Daten. Ohne Teilagenten arbeitest Du die
+Blöcke nacheinander ab, vollständig.
+
+**Block A Berlin.** Höchste Priorität, jede Woche die volle Suchmatrix (alle vier
+Themenpakete). Kleine Formate ausdrücklich suchen: Läden, Studios, Bars, Galerien,
+Projekträume, Kinos, Teeschulen, Vereine. Potsdam und Brandenburg gehören in diesen Block.
+
+**Block B Offizielle Stellen und Vereine.** Botschaft, vier Generalkonsulate,
+Japanisches Kulturinstitut Köln, JNTO, VDJG und die lokalen Deutsch-Japanischen
+Gesellschaften, Japanologien. Die Veranstaltungslisten der Konsulate sind besonders
+ergiebig für Japan-Tage in Mittelstädten.
+
+**Block C Business und Messen.** Siehe eigener Abschnitt unten. Jede Woche.
+
+**Block D Regionen und Museen.** Großstädte jede Woche, Mittelstädte im Wechsel nach
+Kalenderwoche (Suchmatrix), Museen mit Japan-Sammlungen, Japanische Gärten.
+
+**Block E Popkultur.** Animexx-Kalender, Conventions, Anime im Kino, Anime- und
+Game-Konzerte, Cosplay, Gaming.
+
+**Block F Film, Bühne, Musik, Künstler.** Filmfestivals, Tourneen, Gastspiele,
+klassische Solisten, Gegenwartskunst, Lesungen, die Künstler der Stammliste.
+
+**Block G Japanischsprachige Quellen.** Suche auf Japanisch: japanische Künstler und
+Firmen kündigen Europa-Termine oft zuerst auf Japanisch an (ヨーロッパツアー, ドイツ公演,
+個展, 出展, 商談会). ドイツニュースダイジェスト, japanische Clubs und Gemeinden.
+
+**Block H Aggregatoren und Social Media.** Siehe eigener Abschnitt unten.
+
+### 4. Suchmatrix
+
+Suche immer mit dem aktuellen und dem nächsten Jahr. Nutze Websuche und rufe die
+Trefferseiten ab; Schnipsel aus Suchergebnissen sind kein Beleg. Führe jede Suche aus,
+die hier steht. Zähle die Suchanfragen im Protokoll.
+
+**Kernbegriffe (jede Stadt, jede Woche):** Japan, japanisch, Matsuri, Japanfest, Japan-Tag,
+Anime, Manga, Sake, Kirschblüte.
+
+**Themenpakete:** Berlin jede Woche alle vier. Die Großstädte bekommen jede Woche das
+Paket `Kalenderwoche mod 4`.
+
+- Paket 0 Kunst und Handwerk: Ausstellung japanisch, japanische Künstlerin, Ukiyo-e,
+  Holzschnitt, Keramik, Kintsugi, Ikebana, Bonsai, Origami, Shodo, Sumi-e, Kimono, Fotografie Japan.
+- Paket 1 Bühne und Musik: Taiko, Butoh, Noh, Kabuki, Rakugo, Shakuhachi, Koto, Shamisen,
+  japanische Pianistin, J-Rock, J-Pop, Visual Kei, Anime-Konzert, Ghibli-Konzert, Japan Jazz.
+- Paket 2 Essen und Alltag: Sake-Tasting, Ramen-Festival, Sushi-Kurs, Matcha, Wagashi,
+  Teezeremonie, Japanischer Markt, Hanami, Japanischer Garten, Pop-up japanisch.
+- Paket 3 Sport, Spiel, Lernen: Kendo, Judo-Turnier, Karate-Turnier, Aikido, Kyudo, Sumo,
+  Go-Turnier, Shogi, Riichi Mahjong, Vortrag Japan, Lesung japanisch, Japanisch-Tag.
+
+**Großstädte (jede Woche):** Hamburg, München, Köln, Frankfurt am Main, Düsseldorf,
+Stuttgart, Leipzig, Dresden, Hannover, Bremen, Nürnberg, Bonn, Essen, Dortmund.
+
+**Mittelstädte im Wechsel (Kernbegriffe, Gruppe = Kalenderwoche mod 4):**
+- Gruppe 0: Münster, Bielefeld, Aachen, Bochum, Wuppertal, Duisburg, Krefeld, Mönchengladbach, Neuss, Leverkusen.
+- Gruppe 1: Mannheim, Heidelberg, Karlsruhe, Freiburg, Ulm, Augsburg, Regensburg, Würzburg, Erlangen, Ingolstadt.
+- Gruppe 2: Wiesbaden, Mainz, Offenbach am Main, Darmstadt, Kassel, Saarbrücken, Kaiserslautern, Trier, Koblenz, Gießen.
+- Gruppe 3: Kiel, Lübeck, Rostock, Braunschweig, Göttingen, Osnabrück, Oldenburg, Lüneburg, Magdeburg, Halle, Erfurt, Weimar, Jena, Chemnitz.
+
+Mehrere Begriffe darfst Du mit ODER bündeln, solange die Treffer brauchbar bleiben.
+Wenn eine gebündelte Suche nur Rauschen liefert, einzeln suchen.
+
+**Englisch:** "Japanese" plus Stadt plus event, "Japan pavilion" plus Messename,
+"Japan tour 2027 Germany".
+
+**Japanisch:** ベルリン 公演, ドイツ 公演, ヨーロッパツアー ドイツ, ベルリン 個展, ドイツ 展覧会,
+ドイツ 見本市 出展, ジャパンパビリオン ドイツ, ドイツ 商談会, デュッセルドルフ 日本デー,
+県 ドイツ プロモーション, 日本酒 ドイツ イベント.
+
+### 5. Business und Messen (Block C)
+
+1. **Messen:** Gehe in der J-messe-Datenbank von JETRO alle Messen in Deutschland für die
+   nächsten 15 Monate durch und ergänze die Messekalender von Messe Berlin, Düsseldorf,
+   Frankfurt, München, Köln, Hannover, Nürnberg, Stuttgart, Leipzig, Essen. Suche **zu jeder
+   Messe** nach "<Messe> <Jahr> Japan Pavilion", "<Messe> ジャパンパビリオン", "<Messe>
+   japanische Aussteller" und nach Mitausstellerlisten von JETRO oder JNTO.
+2. **Messe und Japan-Auftritt sind zwei Einträge.** Die Messe selbst nur mit echtem
+   Japanbezug (wie bisher). Der Japan-Auftritt bekommt **immer** einen eigenen Eintrag:
+   `category: business`, `japan: 3`, `parent: <id der Messe>` (falls die Messe im Kalender
+   steht), Titel zum Beispiel "Japan-Stand der JNTO auf der ITB Berlin 2027". Mitaussteller
+   (JTB, JAL, ANA, JR, Präfekturen) nur nennen, wenn eine Quelle sie bestätigt; sonst
+   "Mitaussteller noch nicht veröffentlicht" und in der Stammliste weiter beobachten.
+3. **Konferenzen und Seminare:** DJW, JIHK, IHKs, AHK Japan, OAV, NRW.Global Business,
+   Wirtschaftsförderungen, GTAI, EU-Japan Centre, JETRO. Auch Vortragsabende mit
+   Unternehmensvertretern, Netzwerktreffen mit offener Anmeldung, Japan-Sprechtage.
+4. **Promotions:** Präfekturen, Städte und Verbände aus Japan (Food, Sake, Tourismus,
+   Handwerk), Tourismus-Roadshows für Reiseveranstalter, Partnerstadt-Jubiläen.
+5. **Start-ups und Innovation:** JETRO-Start-up-Programme, Pitch-Abende, Delegationsbesuche
+   mit öffentlichem Programmteil.
+
+### 6. Aggregatoren und Social Media (Block H)
+
+Instagram und Facebook sind für viele kleine Veranstalter die einzige Ankündigung.
+
+- **Wenn Dir ein Browser mit Gerds Anmeldung zur Verfügung steht** (eingebauter Browser
+  oder Claude in Chrome): Öffne die Konten mit `kind: social` aus der Stammliste und lies die
+  letzten Beiträge und Veranstaltungen. Nur lesen: nichts liken, folgen, kommentieren,
+  teilen oder anmelden.
+- **Sonst:** Websuche mit `site:instagram.com` und `site:facebook.com/events` plus
+  Kernbegriffen und Städten, allevents.in (bündelt Facebook-Veranstaltungen), Eventbrite,
+  Meetup, rausgegangen, Linktree-Seiten von Veranstaltern.
+- Jedes Veranstalter-Konto, das Japan-Events ankündigt, trägst Du als `kind: social` in die
+  Stammliste ein (Name, URL, Stadt). So wächst die Liste.
+- Ein Beitrag zählt nur als Beleg, wenn er vom **Konto des Veranstalters** stammt. Sonst
+  bestätigst Du das Event an anderer Stelle oder legst es unter `## Offen` ins Protokoll.
+- Schreibe im Bericht ehrlich, ob Social Media direkt gelesen oder nur über Suche erfasst wurde.
+
+### 7. Stammliste auflösen
+
+Jeder Eintrag in `data/watchlist.json` braucht in jedem Lauf einen gültigen `status` und
+`last_checked` von heute oder aus den letzten 14 Tagen:
+
+- `event:<id>`: die nächste Ausgabe steht im Kalender.
+- `radar:<id>`: erwartet, aber noch ohne Datum. Radar-Eintrag anlegen.
+- `none:<Begründung, Datum>`: geprüft, derzeit nichts in Deutschland (zum Beispiel ein
+  Künstler ohne Deutschland-Termine, eine Messe ohne Japan-Auftritt, eine eingestellte Reihe).
+- `open` ist am Ende eines Laufs **nicht erlaubt**.
+
+Ist die referenzierte Ausgabe vorbei, meldet `coverage.py` das: Dann die nächste Ausgabe
+suchen und als Event oder Radar eintragen. Neue wiederkehrende Formate, Messeauftritte,
+Künstler mit Deutschland-Bezug und Social-Konten, die Du findest, nimmst Du in die
+Stammliste auf. Künstler: jede Woche mindestens die Hälfte prüfen (Tourseite, Ticketportale,
+japanische Ankündigung), sodass jeder alle 14 Tage dran ist.
+
+### 8. Verifikation
+
+Bevor ein Kandidat in `events` kommt:
+
+- **Datum, Ort, Stadt und Japanbezug** stehen auf der Seite des Veranstalters, des
+  Spielorts, des offiziellen Ticketverkäufers oder einer offiziellen Stelle (Konsulat,
+  Botschaft, Stadtportal, JETRO, JNTO). Aggregatoren und Suchschnipsel allein reichen nicht.
+- **Dubletten:** gleiche Veranstaltung unter anderem Titel? Vergleiche Datum, Stadt und
+  Ort mit allen vorhandenen Events, dem Radar und dem Archiv.
+- **Unsicheres Datum:** `date_status` = `tentative`; nur Monat: `month`; grober Zeitraum:
+  `season` mit `season_label`; gar kein Datum: Radar.
+- **Absagen, Verschiebungen, ausverkauft** prüfen. Ausverkauft: `"status": "sold_out"`.
+- Was Du nicht bestätigen kannst, kommt nicht in `events`, sondern mit Link und Grund unter
+  `## Offen` ins Protokoll. Der nächste Lauf klärt es zuerst.
+- Was Du verwirfst, kommt mit Grund unter `## Verworfen` ins Protokoll (so prüft der
+  nächste Lauf es nicht noch einmal).
+
+### 9. Pflegen
+
+- Neue Events nach den Datenregeln anlegen, bestehende aktualisieren, `last_checked` setzen.
+- **Tourneen:** Bis zu 8 Termine in Deutschland je Stadt ein eigener Eintrag. Bei mehr
+  Terminen: Berliner Termine einzeln (mehrere Abende am selben Ort als ein Eintrag mit
+  Zeitraum), dazu ein Eintrag mit `city: "Deutschlandweit"`, `venue: "Mehrere Spielorte"`
+  und den Städten in der `summary`.
+- **Reihen** (Filmreihe, Ausstellungsprogramm, monatliche Anime-Nacht): ein Eintrag mit
+  Zeitraum, Einzeltermine in der `summary` oder bei `time`.
+
+### 10. Wochen-Highlights
+
+Für den heutigen Montag (`highlights["YYYY-MM-DD"]`):
+
+- genau **1 Berlin-Event** (`berlin`) und **bis zu 2 Events außerhalb Berlins** (`germany`).
+- Alle drei müssen in dieser Woche tatsächlich stattfinden oder laufen.
+- Kriterien: hoher Japanbezug, Besonderheit, "nur diese Woche" oder "letzte Chance",
+  Mischung der Kategorien, Business ausdrücklich erlaubt. Kleine, überraschende Formate
+  dürfen große schlagen.
+- Eine kurze `note` in Japanisch und Deutsch (ein Satz, Stimmung der Woche).
+
+### 11. Prüfen
+
+1. `python3 scripts/validate.py` muss mit `OK` enden.
+2. `python3 scripts/coverage.py --today <heute>` muss mit `OK` enden. Jede Zeile `GAP`
+   ist Arbeit, die noch fehlt: erledigen, nicht wegdiskutieren. Ist eine Quelle wirklich
+   nicht erreichbar, setze `last_status: unreachable` (das zählt als geprüft) und
+   schreibe es ins Protokoll.
+3. Erst wenn beide Skripte `OK` melden, veröffentlichen. Musst Du den Lauf vorher
+   beenden (Zeit, Fehler), veröffentliche trotzdem die geprüften Datenänderungen und
+   schreibe im Protokoll und im Bericht genau, was offen geblieben ist.
+
+### 12. Veröffentlichen
+
+`meta.updated` (ISO-Zeit mit +01:00/+02:00), `meta.updated_by` = "weekly agent",
+`meta.next_update` = nächster Montag. Commit `KOYOMI KW <nr>: <kurze Zusammenfassung>`
+mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md`
+und ggf. Archiv. Push auf `main`. Die Seite `site/events/index.html` nicht neu bauen.
+
+### 13. Bericht an Gerd
+
+Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche:
+
+- die drei Highlights mit Datum und Ort,
+- neu aufgenommene Events (Business und Kultur getrennt), geänderte und abgesagte Termine,
+- **Abdeckung:** Quellen geprüft (x von y), davon unerreichbar, Suchanfragen, Kandidaten,
+  aufgenommen, verworfen, offen; Stammliste offen (muss 0 sein); Social Media direkt oder nur per Suche,
+- neue Quellen und Stammlisten-Einträge,
+- offene Fragen, bei denen Gerd helfen kann (zum Beispiel ein Instagram-Konto, das nur
+  mit Anmeldung lesbar ist).
+
+## Kandidatenformat (für Teilagenten)
+
+```json
+{
+  "title_de": "...", "title_ja": "... (optional)",
+  "start": "YYYY-MM-DD", "end": "YYYY-MM-DD", "date_status": "confirmed",
+  "time": "19 Uhr (optional)", "city": "Berlin", "district": "", "venue": "", "address": "",
+  "category": "culture", "scale": "small", "japan": 3,
+  "url": "https://offizielle-seite", "source": "domain.de",
+  "evidence": "Wo genau Datum und Ort stehen, kurz",
+  "found_via": "source-id oder Suchanfrage", "parent": "", "organizer": "", "notes": ""
+}
+```
+
+## Protokoll-Vorlage `data/runs/YYYY-MM-DD.md`
+
+```markdown
+# KOYOMI Lauf YYYY-MM-DD (KW nn)
+
+## Abdeckung
+Quellen fällig: n, geprüft: n, unerreichbar: n (Liste). Stammliste: n Einträge, offen 0.
+Teilagenten: ja/nein. Social Media: direkt/nur Suche.
+
+## Suchanfragen
+Je Block die Anzahl und die Anfragen (gekürzt).
+
+## Kandidaten
+Je Kandidat eine Zeile: Titel, Datum, Stadt, Ergebnis (aufgenommen als <id> / aktualisiert / Dublette von <id>).
+
+## Verworfen
+Titel, Link, Grund.
+
+## Offen
+Titel, Link, was fehlt. Der nächste Lauf klärt das zuerst.
+
+## Neue Quellen und Stammlisten-Einträge
+```
 
 ## Datenregeln
 
@@ -53,9 +344,16 @@ Lauf: jeden Montag früh (Europe/Berlin). "Diese Woche" = Montag bis Sonntag ab 
   Japanisch natürlich und knapp (wie ein japanisches Stadtmagazin), Deutsch sachlich.
 - **Keine Gedankenstriche** (– — ―) in Texten. Datumsbereiche schreibt die Seite selbst.
   Für Uhrzeiten `"12 bis 19 Uhr"` bzw. `"12:00〜19:00"`.
-- `city`: exakt `"Berlin"` für Berlin (wichtig für die Highlight-Logik), sonst Stadtname.
+- `city`: exakt `"Berlin"` für Berlin (wichtig für die Highlight-Logik), sonst Stadtname,
+  für Tourneen `"Deutschlandweit"`.
 - `category`: business, culture, art, film, stage, pop, food, market, nature, community.
+  Konzerte: klassisch, Taiko, traditionelle Musik = `stage`; J-Rock, J-Pop, Anime-Konzerte = `pop`.
+  Kampfkunst-Turniere und Vorführungen = `culture`. Vorträge, DJG-Abende = `community`.
 - `scale`: major (große Messe/Festival), medium, small (kleine Formate, Studios, Lesungen).
 - `japan`: 3 = Japan ist das Thema, 2 = deutlicher Japan-Anteil, 1 = Japan kommt vor.
 - `url`: offizielle Seite des Veranstalters bevorzugen, sonst visitberlin/berlin.de/Tourismusportal.
-- Zielgröße: laufend 25 bis 60 Events, davon möglichst die Hälfte in Berlin.
+- Optionale Felder: `organizer` (Text), `parent` (ID der Messe oder des Festivals, zu dem
+  der Auftritt gehört), `tags` (Liste von Stichworten), `sources` (weitere Beleg-URLs),
+  `status` (`sold_out`; `cancelled` und `postponed` nur im Archiv bzw. vorübergehend).
+- **Keine Obergrenze.** Je vollständiger, desto besser. Berlin soll möglichst die Hälfte
+  bleiben; dafür sorgt die gründlichere Berlin-Suche, nicht das Weglassen anderer Städte.

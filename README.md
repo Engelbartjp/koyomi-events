@@ -6,7 +6,8 @@ Daten und Pipeline für den zweisprachigen (JA/DE) Japan-Veranstaltungskalender 
 
 ```
 Montag früh: geplante Aufgabe (Claude)
-   │  recherchiert, pflegt data/events.json, wählt 3 Highlights, prüft mit validate.py
+   │  arbeitet Quellenregister und Stammliste ab, pflegt data/events.json,
+   │  wählt 3 Highlights, prüft mit validate.py und coverage.py, schreibt data/runs/
    ▼
 GitHub: data/events.json  ──(push auf main)──►  raw.githubusercontent.com
                                                      │  (öffentlich, ohne Deployment)
@@ -21,7 +22,11 @@ Cloudflare Pages: engelbart.digital/events/index.html lädt die Daten live
 |---|---|
 | `data/events.json` | Alle Daten: Events, Wochen-Highlights, Radar (Termine folgen), Dauerorte |
 | `data/archive/` | Abgelaufene Events, vom Agenten verschoben |
+| `data/sources.json` | Quellenregister: jede Quelle mit Rhythmus und Datum der letzten Prüfung |
+| `data/watchlist.json` | Stammliste: wiederkehrende Events, Messeauftritte, Künstler, Social-Konten; muss jede Woche aufgelöst sein |
+| `data/runs/` | Protokoll jedes Laufs (Abdeckung, Suchanfragen, Kandidaten, Verworfenes, Offenes) |
 | `scripts/validate.py` | Prüft Schema, Daten, Highlight-Regeln, verbotene Gedankenstriche |
+| `scripts/coverage.py` | Prüft, ob alle Quellen im Rhythmus geprüft und alle Stammlisten-Einträge aufgelöst sind; blockiert sonst die Veröffentlichung |
 | `scripts/page.template.html` | Vorlage der Seite |
 | `scripts/build_page.py` | Baut `site/events/index.html` (nur bei Änderungen am Layout nötig) |
 | `site/events/index.html` | Fertige Seite zum Hochladen nach Cloudflare |
@@ -39,6 +44,7 @@ Cloudflare Pages: engelbart.digital/events/index.html lädt die Daten live
 
 ```
 python3 scripts/validate.py
+python3 scripts/coverage.py --due --today 2026-12-14   # was ist fällig
 python3 -m http.server   # dann http://localhost:8000/site/events/?today=2026-12-14
 ```
 Der Parameter `?today=` simuliert ein Datum.

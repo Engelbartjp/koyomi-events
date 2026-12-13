@@ -1,7 +1,7 @@
 name: validate
 on:
   push:
-    paths: ["data/**", "scripts/validate.py"]
+    paths: ["data/**", "scripts/validate.py", "scripts/coverage.py"]
   pull_request:
 jobs:
   validate:
@@ -12,3 +12,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 scripts/validate.py
+      - run: python3 scripts/coverage.py --schema-only

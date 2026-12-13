@@ -113,9 +113,22 @@ def main(path):
             err(f"{where}: venue missing")
         check_url(ev.get("url"), where)
         parse_date(ev.get("last_checked"), f"{where}.last_checked")
-        for field in ("venue", "address", "city", "district"):
+        for field in ("venue", "address", "city", "district", "organizer"):
             if isinstance(ev.get(field), str) and DASHES.search(ev[field]):
                 err(f"{where}.{field}: contains a dash character")
+        # optional fields
+        if "parent" in ev and not (isinstance(ev["parent"], str) and ev["parent"]):
+            err(f"{where}.parent: must be an event id")
+        if "tags" in ev and not (isinstance(ev["tags"], list) and all(isinstance(t, str) for t in ev["tags"])):
+            err(f"{where}.tags: must be a list of strings")
+        if "sources" in ev:
+            if not isinstance(ev["sources"], list):
+                err(f"{where}.sources: must be a list of https URLs")
+            else:
+                for u in ev["sources"]:
+                    check_url(u, f"{where}.sources")
+        if ev.get("status") not in (None, "cancelled", "postponed", "sold_out"):
+            err(f"{where}.status: must be cancelled, postponed or sold_out if set")
 
     for wk, hl in data.get("highlights", {}).items():
         where = f"highlights[{wk}]"
@@ -168,6 +181,11 @@ def main(path):
         check_text(p.get("title"), f"{where}.title")
         check_text(p.get("summary"), f"{where}.summary")
         check_url(p.get("url"), where)
+
+    for ev in data.get("events", []):
+        p = ev.get("parent")
+        if p and p not in events_by_id:
+            warn(f"events ({ev.get('id')}): parent '{p}' not in events (archived?)")
 
     n_ev = len(data.get("events", []))
     n_berlin = sum(1 for e in data.get("events", []) if e.get("city") == "Berlin")
