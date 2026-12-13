@@ -251,6 +251,8 @@ var CAT = {
 };
 var SCALE = {major:{ja:"大型",de:"Groß"},medium:{ja:"中規模",de:"Mittel"},small:{ja:"小さな催し",de:"Klein"}};
 var NUMS = ["壱","弐","参"];
+var CITY_JA = {"Berlin":"ベルリン","Hamburg":"ハンブルク","München":"ミュンヘン","Neuss":"ノイス","Düsseldorf":"デュッセルドルフ","Frankfurt am Main":"フランクフルト","Leipzig":"ライプツィヒ","Hannover":"ハノーファー","Wiesbaden":"ヴィースバーデン","Mannheim":"マンハイム","Potsdam":"ポツダム","Bremen":"ブレーメン","Köln":"ケルン","Dresden":"ドレスデン","Stuttgart":"シュトゥットガルト","Nürnberg":"ニュルンベルク","Bonn":"ボン","Dortmund":"ドルトムント","Essen":"エッセン"};
+function city(c){return bi({ja:CITY_JA[c]||c,de:c});}
 var WD_JA = ["日","月","火","水","木","金","土"];
 var WD_DE = ["So","Mo","Di","Mi","Do","Fr","Sa"];
 var MON_DE = ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
@@ -354,7 +356,7 @@ function cardHTML(ev,idx,kicker,first){
    (kicker?"<div class=\"kicker\">"+bi(kicker)+"</div>":"")+
    "<h3>"+bi(ev.title)+"</h3>"+
    "<div class=\"when\">"+bi(w)+statusTag(ev)+(ev.time?" <span style=\"color:var(--ink-2);font-weight:400\">· "+bi(ev.time)+"</span>":"")+"</div>"+
-   "<div class=\"where\">"+esc(ev.venue)+(ev.district?", "+esc(ev.district):"")+" · <b>"+esc(ev.city)+"</b>"+(ev.address?"<br>"+esc(ev.address):"")+"</div>"+
+   "<div class=\"where\">"+esc(ev.venue)+(ev.district?", "+esc(ev.district):"")+" · <b>"+city(ev.city)+"</b>"+(ev.address?"<br>"+esc(ev.address):"")+"</div>"+
    "<div class=\"sum\">"+bi(ev.summary)+"</div>"+
    (ev.price?"<div class=\"where\">"+bi(ev.price)+"</div>":"")+
    "<div class=\"foot\"><span>"+catTag(ev.category)+" &nbsp;"+jpDots(ev.japan)+"</span><a class=\"go\" href=\""+esc(ev.url)+"\" target=\"_blank\" rel=\"noopener\">"+bi({ja:"公式情報",de:"Website"})+" →</a></div>"+
@@ -362,7 +364,7 @@ function cardHTML(ev,idx,kicker,first){
 }
 function rowHTML(ev){
   var w=when(ev);
-  return "<div class=\"row"+(ev.city==="Berlin"?" berlin":"")+"\" data-id=\""+esc(ev.id)+"\" tabindex=\"0\"><div class=\"d\">"+bi(w)+statusTag(ev)+"</div><div class=\"t\">"+bi(ev.title)+"</div><div class=\"c\"><b>"+esc(ev.city)+"</b><br>"+catTag(ev.category)+" "+jpDots(ev.japan)+"</div></div>";
+  return "<div class=\"row"+(ev.city==="Berlin"?" berlin":"")+"\" data-id=\""+esc(ev.id)+"\" tabindex=\"0\"><div class=\"d\">"+bi(w)+statusTag(ev)+"</div><div class=\"t\">"+bi(ev.title)+"</div><div class=\"c\"><b>"+city(ev.city)+"</b><br>"+catTag(ev.category)+" "+jpDots(ev.japan)+"</div></div>";
 }
 function wireRows(root,target){
   root.querySelectorAll("[data-id]").forEach(function(r){
@@ -436,7 +438,7 @@ function renderMonth(){
   var isLong=function(e){return days(D(e.start),D(e.end))>13||e.date_status==="month"||e.date_status==="season";};
   var longs=inMonth.filter(isLong), shorts=inMonth.filter(function(e){return !isLong(e);});
   var h="<div class=\"weekhead\"><h2>"+bi(title)+"</h2><div class=\"nav\"><button data-m=\"-1\">←</button><button data-m=\"0\">"+bi({ja:"今月",de:"Heute"})+"</button><button data-m=\"1\">→</button></div></div>"+filtersHTML();
-  if(longs.length){h+="<h4 class=\"blockhead\">"+bi({ja:"会期中・時期もの",de:"Laufend in diesem Monat"})+"</h4><div class=\"running\">"+longs.map(function(e){return "<button class=\"pill\" data-id=\""+esc(e.id)+"\" style=\"border-left:4px solid "+(e.city==="Berlin"?"var(--shu)":catColor(e.category))+"\"><b>"+bi(e.title)+"</b><small>"+esc(e.city)+" · "+bi(when(e))+"</small></button>";}).join("")+"</div>";}
+  if(longs.length){h+="<h4 class=\"blockhead\">"+bi({ja:"会期中・時期もの",de:"Laufend in diesem Monat"})+"</h4><div class=\"running\">"+longs.map(function(e){return "<button class=\"pill\" data-id=\""+esc(e.id)+"\" style=\"border-left:4px solid "+(e.city==="Berlin"?"var(--shu)":catColor(e.category))+"\"><b>"+bi(e.title)+"</b><small>"+city(e.city)+" · "+bi(when(e))+"</small></button>";}).join("")+"</div>";}
   h+="<div class=\"grid\">";
   [1,2,3,4,5,6,0].forEach(function(i){h+="<div class=\"h"+(i===0?" sun":"")+"\">"+bi({ja:WD_JA[i],de:WD_DE[i]})+"</div>";});
   var start=monday(m0), end=add(monday(m1),6);
@@ -531,7 +533,7 @@ function renderRadar(){
   var h="<div class=\"weekhead\"><h2>"+bi({ja:"予告：日程はこれから",de:"Radar: Termine folgen"})+"</h2><span class=\"sub\">"+bi({ja:"開催が見込まれるが、まだ日程が出ていない催し。発表され次第、カレンダーへ移します。",de:"Erwartet, aber noch ohne festen Termin. Sobald ein Datum feststeht, wandert es in den Kalender."})+"</span></div><div class=\"cards2\">";
   list.forEach(function(r){
     var exp=r.expected?(r.expected.length===7?{ja:r.expected.slice(0,4)+"年"+(+r.expected.slice(5))+"月ごろ",de:"voraussichtlich "+MON_DE[+r.expected.slice(5)-1]+" "+r.expected.slice(0,4)}:{ja:r.expected+"年",de:r.expected}):null;
-    h+="<div class=\"mini\" style=\"border-top:3px solid "+(r.city==="Berlin"?"var(--shu)":catColor(r.category))+"\"><h3>"+bi(r.title)+"</h3><div class=\"meta\"><b>"+esc(r.city)+"</b>"+(exp?" · "+bi(exp):"")+" · "+jpDots(r.japan)+"</div><p>"+bi(r.hint)+"</p><a href=\""+esc(r.url)+"\" target=\"_blank\" rel=\"noopener\">"+bi({ja:"情報源 →",de:"Quelle →"})+"</a></div>";
+    h+="<div class=\"mini\" style=\"border-top:3px solid "+(r.city==="Berlin"?"var(--shu)":catColor(r.category))+"\"><h3>"+bi(r.title)+"</h3><div class=\"meta\"><b>"+city(r.city)+"</b>"+(exp?" · "+bi(exp):"")+" · "+jpDots(r.japan)+"</div><p>"+bi(r.hint)+"</p><a href=\""+esc(r.url)+"\" target=\"_blank\" rel=\"noopener\">"+bi({ja:"情報源 →",de:"Quelle →"})+"</a></div>";
   });
   p.innerHTML=h+"</div>";
 }
