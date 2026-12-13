@@ -1,3 +1,32 @@
 {
-  "events": []
+  "events": [
+    {
+      "id": "planet-wanderer",
+      "title": {
+        "ja": "ダミアン・ジャレ × 名和晃平『Planet [wanderer]』",
+        "de": "Damien Jalet und Kohei Nawa: Planet [wanderer]"
+      },
+      "summary": {
+        "ja": "ベルリン芸術祭「Focus Japan」。8人のダンサー、素材と光による宇宙的な振付作品。",
+        "de": "Teil von „Focus Japan“ der Berliner Festspiele: kosmische Choreografie für acht Körper, Material und Licht."
+      },
+      "start": "2026-12-04",
+      "end": "2026-12-05",
+      "date_status": "confirmed",
+      "city": "Berlin",
+      "district": "Wilmersdorf",
+      "venue": "Haus der Berliner Festspiele, Große Bühne",
+      "address": "Schaperstraße 24, 10719 Berlin",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.berlinerfestspiele.de/en/programm/2026/focus-japan",
+      "source": "berlinerfestspiele.de",
+      "last_checked": "2026-12-13",
+      "time": {
+        "ja": "19:30〜",
+        "de": "19:30 Uhr"
+      }
+    }
+  ]
 }
