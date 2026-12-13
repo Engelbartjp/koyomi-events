@@ -6423,18 +6423,18 @@
     {
       "id": "japan-events-dom-2026-12",
       "title": {
-        "ja": "JAPAN EVENTS コンサート（フランス・ドーム）",
-        "de": "JAPAN EVENTS Konzertabend im Französischen Dom"
+        "ja": "日独友好コンサート（フランス・ドーム）",
+        "de": "Japanisch-Deutsches Freundschaftskonzert im Französischen Dom"
       },
       "hint": {
-        "ja": "visitBerlinで2026年12月28日の公演が告知されていたが、主催者側で未確認。",
-        "de": "Auf visitBerlin für den 28.12.2026 gesehen, an der Quelle noch nicht bestätigt."
+        "ja": "2026年12月28日、visitBerlinとInstagramで告知。主催者の公式ページでは未確認。",
+        "de": "Für den 28.12.2026 auf visitBerlin und Instagram angekündigt, beim Veranstalter noch nicht bestätigt."
       },
       "city": "Berlin",
       "category": "stage",
       "japan": 2,
       "expected": "2026-12",
-      "url": "https://www.visitberlin.de/de/veranstaltungen-berlin"
+      "url": "https://www.visitberlin.de/en/event/japan-festival-orchestra"
     },
     {
       "id": "jdzb-open-monday-2027",
