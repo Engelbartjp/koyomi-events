@@ -181,14 +181,14 @@ body.l-de .ja{display:none!important}
 }
 </style>
 </head>
-<body class="l-both">
+<body class="l-ja">
 <div class="wrap">
   <div class="topbar">
     <a href="/">← engelbart.digital</a>
-    <div class="lang" role="group" aria-label="Sprache / 言語">
-      <button data-lang="both" aria-pressed="true">日本語＋DE</button>
-      <button data-lang="ja" aria-pressed="false">日本語</button>
+    <div class="lang" role="group" aria-label="言語 / Sprache">
+      <button data-lang="ja" aria-pressed="true">日本語</button>
       <button data-lang="de" aria-pressed="false">Deutsch</button>
+      <button data-lang="both" aria-pressed="false">日本語＋DE</button>
     </div>
   </div>
 
@@ -308,9 +308,9 @@ function sekkiAt(d){var cur=null;for(var i=0;i<SEKKI.length;i++){if(D(SEKKI[i][0
 /* ---------- state ---------- */
 var params=new URLSearchParams(location.search);
 var TODAY=params.get("today")?D(params.get("today")):(function(){var n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate(),12);})();
-var state={lang:"both",tab:"week",weekStart:monday(TODAY),month:new Date(TODAY.getFullYear(),TODAY.getMonth(),1,12),cats:{},berlinOnly:false,detail:null};
+var state={lang:"ja",tab:"week",weekStart:monday(TODAY),month:new Date(TODAY.getFullYear(),TODAY.getMonth(),1,12),cats:{},berlinOnly:false,detail:null};
 Object.keys(CAT).forEach(function(k){state.cats[k]=true;});
-try{var sl=localStorage.getItem("koyomi-lang");if(sl)state.lang=sl;}catch(e){}
+try{var sl=localStorage.getItem("koyomi-lang2");if(sl)state.lang=sl;}catch(e){}
 var DATA=null, BYID={};
 
 /* ---------- data loading ---------- */
@@ -566,7 +566,7 @@ function applyLang(){
   document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===state.lang?"true":"false");});
 }
 document.querySelectorAll(".lang button").forEach(function(b){
-  b.onclick=function(){state.lang=b.dataset.lang;try{localStorage.setItem("koyomi-lang",state.lang);}catch(e){}applyLang();renderMonth();renderYear();};
+  b.onclick=function(){state.lang=b.dataset.lang;try{localStorage.setItem("koyomi-lang2",state.lang);}catch(e){}applyLang();renderMonth();renderYear();};
 });
 var hash=(location.hash||"").slice(1);
 boot();
