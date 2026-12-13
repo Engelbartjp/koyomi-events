@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暦 KOYOMI｜ベルリンとドイツの日本カレンダー｜engelbart.digital</title>
+<meta name="description" content="ベルリンを中心に、ドイツ各地の日本関連イベント、見本市、展覧会、小さな催しを毎週更新。Japan-Kalender für Berlin und Deutschland, jede Woche aktualisiert.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ffffff; --ink:#1b1a18; --ink-2:#55524d; --ink-3:#8c877f;
+  --line:#e7e3dc; --wash:#f6f4f0; --shu:#c8361d; --shu-soft:#fbeae6;
+  --mincho:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --c-business:#2e4a74; --c-culture:#2c6c6a; --c-art:#7a5a2f; --c-film:#3f3f46;
+  --c-stage:#6a3d78; --c-pop:#cf7a25; --c-food:#55763a; --c-market:#8f6b23;
+  --c-nature:#c4708f; --c-community:#4f5a8c;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:var(--sans);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.mincho{font-family:var(--mincho)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* top bar */
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--ink-2)}
+.topbar a{text-decoration:none}
+.topbar a:hover{color:var(--shu)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{white-space:nowrap;border:0;background:transparent;padding:5px 12px;font:inherit;color:var(--ink-2);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:end;padding:44px 0 26px}
+.kanji{font-family:var(--mincho);font-weight:800;font-size:112px;line-height:.9;letter-spacing:-2px}
+.hero h1{margin:0 0 6px;font-family:var(--mincho);font-weight:700;font-size:28px;line-height:1.3}
+.hero p{margin:0;color:var(--ink-2)}
+.hero .de{display:block;color:var(--ink-3);font-size:14px}
+.seal{width:64px;height:76px;background:var(--shu);color:#fff;border-radius:6px;display:grid;place-items:center;font-family:var(--mincho);font-weight:700;font-size:15px;letter-spacing:3px;writing-mode:vertical-rl;transform:rotate(-4deg);box-shadow:inset 0 0 0 3px #fff,inset 0 0 0 4px var(--shu)}
+.sekki{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 6px;padding:12px 16px;border:1px solid var(--line);border-left:4px solid var(--shu);background:var(--wash);border-radius:4px}
+.sekki .big{font-family:var(--mincho);font-size:26px;font-weight:700}
+.sekki .meta{font-size:13px;color:var(--ink-2)}
+.updated{font-size:12px;color:var(--ink-3);margin-left:auto}
+
+/* tabs */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:22px 0 0;overflow-x:auto}
+.tabs button{border:0;background:transparent;padding:12px 16px 10px;font:inherit;cursor:pointer;color:var(--ink-2);border-bottom:3px solid transparent;white-space:nowrap}
+.tabs button .k{font-family:var(--mincho);font-size:20px;font-weight:700;margin-right:6px;color:var(--ink)}
+.tabs button[aria-selected="true"]{border-bottom-color:var(--shu);color:var(--ink)}
+.tabs button[aria-selected="true"] .k{color:var(--shu)}
+.panel{padding:26px 0 40px}
+.panel[hidden]{display:none}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink-2);display:inline-flex;gap:6px;align-items:center}
+.chip .dot{width:9px;height:9px;border-radius:50%}
+.chip[aria-pressed="false"]{opacity:.45}
+.chip.berlin[aria-pressed="false"]{opacity:1}
+.chip.berlin[aria-pressed="true"]{border-color:var(--shu);color:var(--shu);background:var(--shu-soft)}
+.filters .sep{width:1px;height:20px;background:var(--line);margin:0 4px}
+
+/* week */
+.weekhead{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.weekhead h2{margin:0;font-family:var(--mincho);font-size:24px}
+.weekhead .sub{color:var(--ink-2);font-size:14px}
+.nav{display:flex;gap:6px;margin-left:auto}
+.nav button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 12px;font:inherit;cursor:pointer}
+.nav button:hover{border-color:var(--ink)}
+.note{font-family:var(--mincho);font-size:17px;margin:0 0 20px;padding-left:14px;border-left:2px solid var(--ink)}
+.note .de{display:block;font-family:var(--sans);font-size:14px;color:var(--ink-2)}
+.trio{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px}
+.card{position:relative;border:1px solid var(--line);border-radius:8px;padding:22px 20px 18px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.card.first{border-color:var(--ink);box-shadow:6px 6px 0 var(--wash)}
+.card .num{font-family:var(--mincho);font-weight:800;font-size:34px;line-height:1;color:var(--ink-3)}
+.card.first .num{color:var(--ink)}
+.card .kicker{font-size:12px;letter-spacing:.06em;color:var(--ink-2);text-transform:uppercase}
+.card.first .kicker{color:var(--shu);font-weight:700}
+.card h3{margin:2px 0 0;font-family:var(--mincho);font-size:20px;line-height:1.35}
+.card h3 .de{display:block;font-family:var(--sans);font-size:14px;font-weight:500;color:var(--ink-2);margin-top:4px}
+.card .when{font-size:14px;font-weight:500}
+.card .where{font-size:13px;color:var(--ink-2)}
+.card .sum{font-size:14px;color:var(--ink)}
+.card .sum .de{display:block;color:var(--ink-2);margin-top:4px}
+.card .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:10px;border-top:1px dashed var(--line);font-size:12px;color:var(--ink-2)}
+.card .go{color:var(--shu);text-decoration:none;font-weight:700}
+.card .go:hover{text-decoration:underline}
+.hanko{position:absolute;top:16px;right:16px;width:54px;height:54px;transform:rotate(6deg)}
+.auto{font-size:12px;color:var(--ink-3);margin-top:10px}
+.also{margin-top:30px}
+.also h4,.blockhead{font-family:var(--mincho);font-size:18px;margin:0 0 10px}
+.blockhead .de{font-family:var(--sans);font-size:13px;color:var(--ink-3);font-weight:400;margin-left:8px}
+
+/* rows */
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:200px 1fr 250px;gap:16px;padding:12px 4px;border-bottom:1px solid var(--line);align-items:baseline;cursor:pointer}
+.row:hover{background:var(--wash)}
+.row .d{font-size:13px;font-weight:500}
+.row .t{font-family:var(--mincho);font-size:16px;font-weight:700}
+.row .t .de{display:block;font-family:var(--sans);font-size:13px;font-weight:400;color:var(--ink-2)}
+.row .c{font-size:12px;color:var(--ink-2);text-align:right}
+.row.berlin .c b{color:var(--shu)}
+.tag{white-space:nowrap;display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--ink-2)}
+.tag .dot{width:8px;height:8px;border-radius:50%}
+.jp{letter-spacing:2px;color:var(--shu);font-size:11px}
+.jp i{font-style:normal;color:var(--line)}
+.status{font-size:11px;padding:1px 6px;border-radius:3px;background:var(--wash);color:var(--ink-2);margin-left:6px}
+
+/* month */
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.grid .h{font-size:12px;text-align:center;padding:6px 0;color:var(--ink-2);border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--wash)}
+.grid .h.sun{color:var(--shu)}
+.cell{min-height:92px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:4px 5px;font-size:12px;position:relative}
+.cell.out{background:#fcfbf9;color:var(--ink-3)}
+.cell.today{box-shadow:inset 0 0 0 2px var(--shu)}
+.cell .n{font-weight:700;font-size:12px}
+.cell .sk{position:absolute;top:4px;right:6px;font-family:var(--mincho);font-size:12px;color:var(--shu)}
+.ev{display:block;margin-top:3px;padding:1px 5px;border-radius:3px;color:#fff;font-size:11px;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;border:0;width:100%;text-align:left;font-family:inherit}
+.ev.berlin{box-shadow:inset 3px 0 0 var(--shu)}
+.running{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.running .pill{border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:13px;cursor:pointer;background:#fff;text-align:left;font-family:inherit}
+.running .pill b{font-family:var(--mincho)}
+.running .pill small{display:block;color:var(--ink-2)}
+
+/* year scroll */
+.emaki-wrap{border:1px solid var(--line);border-radius:8px;overflow-x:auto;background:
+ linear-gradient(#fff,#fff) padding-box}
+.emaki-wrap svg{display:block}
+.emaki-hint{font-size:12px;color:var(--ink-3);margin:8px 0 0}
+.bar{cursor:pointer}
+.bar:hover rect.b{filter:brightness(1.12)}
+
+/* detail */
+.detail{margin-top:20px}
+.detail:empty{display:none}
+.detail .card{max-width:640px}
+
+/* radar + permanent */
+.cards2{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.mini{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:#fff}
+.mini h3{margin:0 0 4px;font-family:var(--mincho);font-size:17px;line-height:1.35}
+.mini h3 .de{display:block;font-family:var(--sans);font-size:13px;font-weight:500;color:var(--ink-2)}
+.mini p{margin:6px 0;font-size:13px}
+.mini p .de{display:block;color:var(--ink-2)}
+.mini .meta{font-size:12px;color:var(--ink-3)}
+.mini a{color:var(--shu);font-size:13px;font-weight:700;text-decoration:none}
+
+footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:12px;color:var(--ink-3)}
+footer p{margin:4px 0}
+
+/* bilingual separators */
+body.l-both span.ja + span.de::before{content:" / ";color:var(--ink-3);font-weight:400}
+body.l-both .card h3 .de::before, body.l-both .sum .de::before, body.l-both .row .t .de::before,
+body.l-both .note .de::before, body.l-both .mini h3 .de::before, body.l-both .mini p .de::before,
+body.l-both .hero .de::before, body.l-both .tabs .de::before, body.l-both .running b .de::before,
+body.l-both .row .d .de::before{content:none!important}
+body.l-both .row .d .de{display:block;color:var(--ink-2);font-weight:400}
+.hero h1 .de{display:block;font-family:var(--sans);font-size:16px;font-weight:500;color:var(--ink-2)}
+.hero p .de{display:block}
+.running b .de{display:block;font-family:var(--sans);font-weight:500;font-size:12px;color:var(--ink-2)}
+/* language modes */
+body.l-ja .de{display:none!important}
+body.l-de .ja{display:none!important}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;gap:6px;padding-top:24px}
+  .topbar{font-size:12px}
+  .lang button{padding:5px 8px;font-size:12px}
+  .card .hanko{width:44px;height:44px}
+  .hero .seal{display:none}
+  .kanji{font-size:80px}
+  .trio{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;gap:2px}
+  .row .c{text-align:left}
+  .cell{min-height:64px}
+  .ev{font-size:10px}
+}
+</style>
+</head>
+<body class="l-both">
+<div class="wrap">
+  <div class="topbar">
+    <a href="/">← engelbart.digital</a>
+    <div class="lang" role="group" aria-label="Sprache / 言語">
+      <button data-lang="both" aria-pressed="true">日本語＋DE</button>
+      <button data-lang="ja" aria-pressed="false">日本語</button>
+      <button data-lang="de" aria-pressed="false">Deutsch</button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="kanji" aria-hidden="true">暦</div>
+    <div>
+      <h1><span class="ja">ベルリンとドイツの日本カレンダー</span><span class="de">Japan-Kalender für Berlin und Deutschland</span></h1>
+      <p><span class="ja">大きな見本市から小さな市まで。ベルリンを軸に、日本とつながる催しを毎週月曜に更新します。</span><span class="de">Von der großen Messe bis zum kleinen Markt: Veranstaltungen mit Japanbezug, Schwerpunkt Berlin, jeden Montag aktualisiert.</span></p>
+    </div>
+    <div class="seal" aria-hidden="true">毎週更新</div>
+  </header>
+
+  <div class="sekki" id="sekki"></div>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="week" aria-selected="true"><span class="k">週</span><span class="ja">今週の三選</span><span class="de"> Woche</span></button>
+    <button role="tab" data-tab="month" aria-selected="false"><span class="k">月</span><span class="ja">今月</span><span class="de"> Monat</span></button>
+    <button role="tab" data-tab="year" aria-selected="false"><span class="k">年</span><span class="ja">一年の絵巻</span><span class="de"> Jahr</span></button>
+    <button role="tab" data-tab="radar" aria-selected="false"><span class="k">予</span><span class="ja">予告</span><span class="de"> Radar</span></button>
+    <button role="tab" data-tab="always" aria-selected="false"><span class="k">常</span><span class="ja">いつでも</span><span class="de"> Immer da</span></button>
+  </nav>
+
+  <section class="panel" id="p-week" role="tabpanel"></section>
+  <section class="panel" id="p-month" role="tabpanel" hidden></section>
+  <section class="panel" id="p-year" role="tabpanel" hidden></section>
+  <section class="panel" id="p-radar" role="tabpanel" hidden></section>
+  <section class="panel" id="p-always" role="tabpanel" hidden></section>
+
+  <footer>
+    <p id="foot-updated"></p>
+    <p><span class="ja">毎週月曜の早朝に自動で更新しています。</span><span class="de">Wird jeden Montag früh automatisch aktualisiert.</span></p>
+    <p id="foot-note"></p>
+    <p>© engelbart.digital</p>
+  </footer>
+</div>
+
+<script id="fallback-data" type="application/json">{"meta":{"name":"KOYOMI 暦","schema_version":1,"updated":"2026-12-13T12:00:00+01:00","updated_by":"initial build","next_update":"2026-12-14","note":{"ja":"掲載情報は主催者の公式発表に基づきます。お出かけ前に公式サイトをご確認ください。","de":"Angaben nach Veröffentlichungen der Veranstalter, ohne Gewähr. Bitte vor dem Besuch auf der offiziellen Seite prüfen."}},"highlights":{"2026-12-07":{"berlin":"clai-xmas-2026","germany":["langen-unter-einem-himmel","kabuki-muenchen"],"note":{"ja":"アドベント第3週。ベルリンでは陶芸スタジオの小さな和の市、西と南では日本美術の大型展。","de":"Dritter Advent: in Berlin ein kleiner japanischer Markt im Keramikstudio, im Westen und Süden große Ausstellungen japanischer Kunst."}},"2026-12-14":{"berlin":"nizo-yamamoto","germany":["mkg-inspiration-japan","kabuki-muenchen"],"note":{"ja":"年末の「見納め」週間。ベルリンではアニメ背景美術、ハンブルクでは江戸の美術が会期終盤です。","de":"Woche der letzten Gelegenheiten: In Berlin Anime-Hintergrundkunst, in Hamburg Edo-Kunst kurz vor Schluss."}}},"events":[{"id":"japanmarkt-xmas-2026","title":{"ja":"第24回 ジャパンマルクト・ベルリン（クリスマス版）","de":"24. Japanmarkt Berlin: Japanischer Weihnachtsmarkt"},"summary":{"ja":"ベルリンと日本のクリエイターによるデザイン市。書道や太鼓のワークショップ、ライブ、日本の味。","de":"Designmarkt mit Kreativen aus Japan und Berlin, Workshops zu Shodo und Taiko, Livemusik und Kulinarik."},"start":"2026-12-06","end":"2026-12-06","date_status":"confirmed","time":{"ja":"12:00〜19:00","de":"12 bis 19 Uhr"},"city":"Berlin","district":"Kreuzberg","venue":"Festsaal Kreuzberg","address":"Am Flutgraben 2, 12435 Berlin","category":"market","scale":"medium","japan":3,"price":{"ja":"大人19ユーロ","de":"Erwachsene 19 €"},"url":"https://www.visitberlin.de/de/event/24-japanmarkt-berlin","source":"visitberlin.de","last_checked":"2026-12-13"},{"id":"clai-xmas-2026","title":{"ja":"claï Studio 和のクリスマスマーケット","de":"Japanisch inspirierter Weihnachtsmarkt im claï Studio"},"summary":{"ja":"陶芸スタジオが開く小さな市。手づくりの器、木工、草木染めの布、日本茶の試飲と和菓子。","de":"Kleiner Markt im Keramikstudio: Keramik, Holzarbeiten, naturgefärbte Textilien, Teeverkostung und japanische Süßigkeiten."},"start":"2026-12-12","end":"2026-12-13","date_status":"confirmed","time":{"ja":"11:00〜18:00","de":"11 bis 18 Uhr"},"city":"Berlin","district":"Prenzlauer Berg","venue":"claï Studio","address":"Christinenstraße 32, 10119 Berlin","category":"market","scale":"small","japan":3,"url":"https://www.visitberlin.de/de/node/2297338","source":"visitberlin.de","last_checked":"2026-12-13"},{"id":"nizo-yamamoto","title":{"ja":"山本二三展：アニメ背景美術の巨匠","de":"Nizo Yamamoto: Meister der Anime-Szenografie"},"summary":{"ja":"『天空の城ラピュタ』『もののけ姫』『時をかける少女』などの背景美術。日本国外で初の本格的な回顧展。","de":"Erste umfassende Werkschau außerhalb Japans: Hintergrundkunst aus „Das Schloss im Himmel“, „Prinzessin Mononoke“ und „Das Mädchen, das durch die Zeit sprang“."},"start":"2026-10-03","end":"2027-01-10","date_status":"confirmed","time":{"ja":"月〜金 14:00〜19:00／土日 13:00〜17:00","de":"Mo bis Fr 14 bis 19 Uhr, Sa und So 13 bis 17 Uhr"},"city":"Berlin","district":"Prenzlauer Berg","venue":"Museum für Architekturzeichnung (Tchoban Foundation)","address":"Christinenstraße 18a, 10119 Berlin","category":"art","scale":"medium","japan":3,"price":{"ja":"6ユーロ（割引4ユーロ）","de":"6 €, ermäßigt 4 €"},"url":"https://www.museumsportal-berlin.de/de/ausstellungen/nizo-yamamoto-meister-der-anime-szenografie/","source":"museumsportal-berlin.de","last_checked":"2026-12-13"},{"id":"mkg-inspiration-japan","title":{"ja":"インスピレーション・ジャパン（ハンブルク美術工芸博物館）","de":"Inspiration Japan (MK&G Hamburg)"},"summary":{"ja":"ゲープハルト・コレクションから江戸時代の絵画、仏教の書、浮世絵。会期は2027年1月3日まで。","de":"Edo-zeitliche Malerei, buddhistische Kalligrafien und Farbholzschnitte aus der Sammlung Walter Gebhard. Nur noch bis 3. Januar 2027."},"start":"2026-12-01","end":"2027-01-03","date_status":"until","city":"Hamburg","venue":"Museum für Kunst und Gewerbe","address":"Steintorplatz, 20099 Hamburg","category":"art","scale":"medium","japan":3,"url":"https://www.hamburg.de/kultur/ausstellung/inspiration-japan-381216","source":"hamburg.de","last_checked":"2026-12-13"},{"id":"langen-unter-einem-himmel","title":{"ja":"「同じ空の下で」日本美術の400年（ランゲン財団）","de":"Unter einem Himmel: 400 Jahre Götter, Menschen und Tiere in der japanischen Kunst"},"summary":{"ja":"屏風、掛軸、絵巻、彫刻、印籠、根付など約70点。安藤忠雄設計の美術館で。","de":"Rund 70 Werke von Stellschirmen bis Netsuke, gezeigt im von Tadao Ando entworfenen Museumsbau bei Neuss."},"start":"2026-10-11","end":"2027-04-11","date_status":"confirmed","city":"Neuss","venue":"Langen Foundation","address":"Raketenstation Hombroich 1, 41472 Neuss","category":"art","scale":"medium","japan":3,"url":"https://www.visitduesseldorf.de/event/unter-einem-himmel.-400-jahre-goetter-menschen-und-tiere-in-der-japanischen-kunst-95154e2a19","source":"visitduesseldorf.de","last_checked":"2026-12-13"},{"id":"kabuki-muenchen","title":{"ja":"歌舞伎展：芝居・版画・ファン文化（ミュンヘン五大陸博物館）","de":"Kabuki: Schauspiel, Drucke, Fankultur"},"summary":{"ja":"3世紀にわたる浮世絵、豪華な衣装、現代の上演映像で歌舞伎の世界を紹介。","de":"Farbholzschnitte aus über drei Jahrhunderten, prachtvolle Textilien und Filmausschnitte heutiger Inszenierungen."},"start":"2026-10-23","end":"2027-05-02","date_status":"confirmed","city":"München","venue":"Museum Fünf Kontinente","address":"Maximilianstraße 42, 80538 München","category":"art","scale":"medium","japan":3,"url":"https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/kabuki-schauspiel-drucke-fankultur","source":"muenchen.de","last_checked":"2026-12-13"},{"id":"planet-wanderer","title":{"ja":"ダミアン・ジャレ × 名和晃平『Planet [wanderer]』","de":"Damien Jalet und Kohei Nawa: Planet [wanderer]"},"summary":{"ja":"ベルリン芸術祭「Focus Japan」。8人のダンサー、素材と光による宇宙的な振付作品。","de":"Teil von „Focus Japan“ der Berliner Festspiele: kosmische Choreografie für acht Körper, Material und Licht."},"start":"2027-01-15","end":"2027-01-17","date_status":"confirmed","city":"Berlin","district":"Wilmersdorf","venue":"Haus der Berliner Festspiele","address":"Schaperstraße 24, 10719 Berlin","category":"stage","scale":"medium","japan":3,"url":"https://www.berlinerfestspiele.de/en/programm/2026/focus-japan","source":"berlinerfestspiele.de","last_checked":"2026-12-13"},{"id":"okada-volksbuehne-2027","title":{"ja":"岡田利規 新作（フォルクスビューネ）","de":"Neue Produktion von Toshiki Okada an der Volksbühne"},"summary":{"ja":"「Focus Japan」の一環。日常の苦境と政治的な絶望を、ユーモアと批評性で描く新作。2月初演。","de":"Im Rahmen von „Focus Japan“: humorvoll und gesellschaftskritisch über Alltagsnot und politische Verzweiflung. Premiere im Februar."},"start":"2027-02-01","end":"2027-02-28","date_status":"month","city":"Berlin","district":"Mitte","venue":"Volksbühne am Rosa-Luxemburg-Platz","address":"Linienstraße 227, 10178 Berlin","category":"stage","scale":"medium","japan":3,"url":"https://www.berlinerfestspiele.de/en/programm/2026/focus-japan","source":"berlinerfestspiele.de","last_checked":"2026-12-13"},{"id":"berlinale-2027","title":{"ja":"第77回ベルリン国際映画祭","de":"77. Berlinale"},"summary":{"ja":"世界有数の国際映画祭。例年、日本映画も複数の部門に登場。2027年は初の「観客の日」（2月20日・21日）を新設。","de":"Eines der großen A-Festivals, japanische Filme laufen meist in mehreren Sektionen. Neu 2027: Publikumstage am 20. und 21. Februar."},"start":"2027-02-10","end":"2027-02-21","date_status":"confirmed","city":"Berlin","district":"Tiergarten","venue":"Potsdamer Platz und weitere Kinos","address":"Potsdamer Platz, 10785 Berlin","category":"film","scale":"major","japan":1,"url":"https://www.berlinale.de","source":"berlinale.de","last_checked":"2026-12-13"},{"id":"prowein-2027","title":{"ja":"ProWein 2027（日本酒・焼酎も出展）","de":"ProWein 2027 (auch Sake und Shochu)"},"summary":{"ja":"ワインと蒸留酒の国際見本市。日本酒・焼酎も出展カテゴリーに含まれる。業界関係者のみ。","de":"Internationale Fachmesse für Wein und Spirituosen, Sake und Shochu gehören zu den Ausstellungsbereichen. Nur Fachbesucher."},"start":"2027-03-07","end":"2027-03-09","date_status":"confirmed","city":"Düsseldorf","venue":"Messe Düsseldorf","address":"Stockumer Kirchstraße 61, 40474 Düsseldorf","category":"business","scale":"major","japan":2,"url":"https://www.prowein.com","source":"prowein.com","last_checked":"2026-12-13"},{"id":"itb-2027","title":{"ja":"ITBベルリン 2027（国際観光見本市）","de":"ITB Berlin 2027"},"summary":{"ja":"世界最大級の観光見本市。訪日旅行やインバウンドに関わる人との接点に。業界向け（B2B）。","de":"Leitmesse des Tourismus und Treffpunkt für alle, die mit Reisen nach Japan zu tun haben. Reine Fachmesse (B2B)."},"start":"2027-03-16","end":"2027-03-18","date_status":"confirmed","time":{"ja":"10:00〜18:00","de":"10 bis 18 Uhr"},"city":"Berlin","district":"Westend","venue":"Messe Berlin","address":"Messedamm 22, 14055 Berlin","category":"business","scale":"major","japan":2,"url":"https://www.itb.com","source":"itb.com","last_checked":"2026-12-13"},{"id":"mcc-leipzig-2027","title":{"ja":"マンガ・コミック・コン 2027（ライプツィヒ・ブックフェア）","de":"Manga Comic Con 2027 (Leipziger Buchmesse)"},"summary":{"ja":"ブックフェアと同時開催のマンガ・アニメ・コスプレの祭典。日本の作家がゲストとして来場することも。","de":"Manga, Anime und Cosplay parallel zur Leipziger Buchmesse, regelmäßig mit Gästen aus Japan."},"start":"2027-03-18","end":"2027-03-21","date_status":"confirmed","city":"Leipzig","venue":"Leipziger Messe","address":"Messe-Allee 1, 04356 Leipzig","category":"pop","scale":"major","japan":2,"url":"https://www.manga-comic-con.de/","source":"manga-comic-con.de","last_checked":"2026-12-13"},{"id":"yoroboshi-2027","title":{"ja":"市原佐都子／Q『弱法師』","de":"Satoko Ichihara / Q: Yoroboshi"},"summary":{"ja":"文楽に着想を得た人形劇。盲目の少年の伝説を、琵琶と電子音楽で語り直す。Focus Japanの客演。","de":"Vom Bunraku inspirierte Neuerzählung einer Legende um einen blinden Jungen, mit Puppen, Biwa und Elektronik. Gastspiel von Focus Japan."},"start":"2027-03-01","end":"2027-05-31","date_status":"season","season_label":{"ja":"2027年春","de":"Frühjahr 2027"},"city":"Berlin","district":"Mitte","venue":"Volksbühne am Rosa-Luxemburg-Platz","address":"Linienstraße 227, 10178 Berlin","category":"stage","scale":"small","japan":3,"url":"https://www.berlinerfestspiele.de/en/programm/2026/focus-japan","source":"berlinerfestspiele.de","last_checked":"2026-12-13"},{"id":"hannover-messe-2027","title":{"ja":"ハノーバーメッセ 2027","de":"Hannover Messe 2027"},"summary":{"ja":"世界最大級の産業見本市。2027年は産業AIが大きなテーマ。日独の製造業が出会う場。","de":"Weltleitmesse der Industrie, 2027 mit Schwerpunkt Industrial AI. Treffpunkt für deutsche und japanische Industrie."},"start":"2027-04-05","end":"2027-04-08","date_status":"confirmed","time":{"ja":"9:00〜18:00","de":"9 bis 18 Uhr"},"city":"Hannover","venue":"Messegelände Hannover","address":"Messegelände, 30521 Hannover","category":"business","scale":"major","japan":2,"url":"https://www.hannovermesse.de","source":"hannover.de","last_checked":"2026-12-13"},{"id":"hanami-gaerten-der-welt-2027","title":{"ja":"世界の庭園「花見」桜まつり（マルツァーン）","de":"Hanami in den Gärten der Welt"},"summary":{"ja":"日本庭園を含むアジアの庭で、例年4月に開かれる桜まつり。2027年の日程は未発表。","de":"Kirschblütenfest an den asiatischen Themengärten in Marzahn, traditionell im April. Termin 2027 noch offen."},"start":"2027-04-01","end":"2027-04-30","date_status":"month","city":"Berlin","district":"Marzahn","venue":"Gärten der Welt","address":"Blumberger Damm 44, 12685 Berlin","category":"nature","scale":"medium","japan":3,"url":"https://www.visitberlin.de/de/node/2259740","source":"visitberlin.de","last_checked":"2026-12-13"},{"id":"teltow-sakura-2027","title":{"ja":"テレビ朝日桜並木の花見（テルトー／リヒターフェルデ）","de":"Kirschblüte an der TV-Asahi-Kirschblütenallee"},"summary":{"ja":"旧ベルリンの壁の跡に約1,100本の桜。見頃は例年4月下旬。現在、大きな祭りは開かれていない。","de":"Rund 1.100 Kirschbäume auf dem ehemaligen Mauerstreifen. Blüte meist Ende April, ein zentrales Fest gibt es derzeit nicht."},"start":"2027-04-15","end":"2027-05-05","date_status":"season","season_label":{"ja":"4月下旬ごろ","de":"Ende April"},"city":"Berlin","district":"Lichterfelde","venue":"Mauerweg zwischen Lichterfelde-Süd und Teltow","address":"Lichterfelder Allee, 14513 Teltow","category":"nature","scale":"small","japan":3,"url":"https://www.berlin.de/tourismus/insidertipps/5263242-2339440-kirschblueten-in-berlin.html","source":"berlin.de","last_checked":"2026-12-13"},{"id":"japan-tag-duesseldorf-2027","title":{"ja":"第24回 ジャパンデー・デュッセルドルフ／NRW","de":"24. Japan-Tag Düsseldorf/NRW"},"summary":{"ja":"ヨーロッパ最大級の日本文化祭。ライン河畔にステージと屋台、夜は日本の花火。入場無料。","de":"Eines der größten Japan-Feste Europas: Bühnen und Stände am Rheinufer, abends japanisches Feuerwerk. Eintritt frei."},"start":"2027-05-22","end":"2027-05-22","date_status":"confirmed","city":"Düsseldorf","venue":"Rheinuferpromenade und Burgplatz","address":"Rheinuferpromenade, 40213 Düsseldorf","category":"culture","scale":"major","japan":3,"url":"https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw","source":"visitduesseldorf.de","last_checked":"2026-12-13"},{"id":"nippon-connection-2027","title":{"ja":"第27回 ニッポン・コネクション（フランクフルト）","de":"27. Nippon Connection Frankfurt"},"summary":{"ja":"日本映画祭として世界最大級。100本以上の日本映画に加え、コンサート、ワークショップ、日本マーケット。","de":"Eines der größten Festivals für japanisches Kino: über 100 Filme, dazu Konzerte, Workshops und ein Japan-Markt."},"start":"2027-06-08","end":"2027-06-13","date_status":"confirmed","city":"Frankfurt am Main","venue":"Künstlerhaus Mousonturm und weitere Spielorte","address":"Frankfurt am Main","category":"film","scale":"major","japan":3,"url":"https://nipponconnection.com","source":"nipponconnection.com","last_checked":"2026-12-13"},{"id":"dokomi-2027","title":{"ja":"DoKomi 2027（デュッセルドルフ）","de":"DoKomi 2027"},"summary":{"ja":"ドイツ最大のアニメ・日本エキスポ。2026年は来場者23万人超。","de":"Deutschlands größte Anime- und Japan-Expo, 2026 mit über 230.000 Fans."},"start":"2027-07-09","end":"2027-07-11","date_status":"confirmed","city":"Düsseldorf","venue":"Messe Düsseldorf und Congress Center Süd","address":"Stockumer Kirchstraße 61, 40474 Düsseldorf","category":"pop","scale":"major","japan":3,"url":"https://www.dokomi.de","source":"dokomi.de","last_checked":"2026-12-13"},{"id":"connichi-2027","title":{"ja":"Connichi 2027（ヴィースバーデン）","de":"Connichi 2027"},"summary":{"ja":"ファンが運営するドイツ最大のアニメ・マンガ大会。夏祭り風の「Matsuri」エリアも。","de":"Deutschlands größte ehrenamtlich organisierte Anime- und Manga-Convention, mit Matsuri-Bereich im Stil eines Sommerfests."},"start":"2027-09-03","end":"2027-09-05","date_status":"confirmed","city":"Wiesbaden","venue":"RheinMain CongressCenter","address":"Friedrich-Ebert-Allee 1, 65185 Wiesbaden","category":"pop","scale":"major","japan":3,"url":"https://www.wiesbaden.de/connichi","source":"wiesbaden.de","last_checked":"2026-12-13"}],"radar":[{"id":"japanmarkt-2027","title":{"ja":"ジャパンマルクト・ベルリン 2027","de":"Japanmarkt Berlin 2027"},"hint":{"ja":"例年、冬にクリスマス版。2027年の日程は未発表。","de":"Jährlich mit Weihnachtsausgabe, Termine 2027 noch offen."},"city":"Berlin","category":"market","japan":3,"expected":"2027-12","url":"https://www.visitberlin.de/de/event/24-japanmarkt-berlin"},{"id":"hikari-2027","title":{"ja":"HIKARI Japan Festival 2027","de":"HIKARI Japan Festival 2027"},"hint":{"ja":"2026年8月にベルリンで初開催（Wilhelm Studios）。次回は未発表。","de":"2026 erstmals im August in Berlin (Wilhelm Studios). Nächste Ausgabe noch nicht angekündigt."},"city":"Berlin","category":"culture","japan":3,"expected":"2027-08","url":"https://www.visitberlin.de/de/event/hikari-japan-festival"},{"id":"mangafest-2027","title":{"ja":"Mangafest 2027（ヨーロッパセンター）","de":"Mangafest 2027 im Europa-Center"},"hint":{"ja":"2027年に第4回開催予定。日程未定。","de":"Vierte Ausgabe 2027 angekündigt, Termin offen."},"city":"Berlin","category":"pop","japan":2,"expected":"2027","url":"https://www.berlin.de/en/events/9485209-2842498-mangafest.en.html"},{"id":"mex-2027","title":{"ja":"MEX Manga & Entertainment Expo 2027","de":"MEX Manga & Entertainment Expo 2027"},"hint":{"ja":"2026年は10月にメッセ・ベルリンで開催。","de":"2026 im Oktober auf dem Messegelände Berlin."},"city":"Berlin","category":"pop","japan":2,"expected":"2027-10","url":"https://www.visitberlin.de/en/node/2286704"},{"id":"jlpt-2027","title":{"ja":"日本語能力試験（JLPT）2027","de":"Japanisch-Sprachtest JLPT 2027"},"hint":{"ja":"ベルリンではJDZBで実施。2026年12月は6日に実施。2027年の日程と申込期間は要確認。","de":"In Berlin am JDZB, zuletzt am 6. Dezember 2026. Termine und Anmeldefristen 2027 prüfen."},"city":"Berlin","category":"community","japan":3,"expected":"2027","url":"https://jdzb.de/en/node/71536"},{"id":"wirtschaftstag-japan-2027","title":{"ja":"日独経済シンポジウム 2027（Wirtschaftstag Japan）","de":"Wirtschaftstag Japan 2027"},"hint":{"ja":"ジャパンデーに合わせた日独最大級の経済会議。2026年はジャパンデー後の水曜日に開催。","de":"Eine der größten deutsch-japanischen Wirtschaftskonferenzen rund um den Japan-Tag, 2026 am Mittwoch danach."},"city":"Düsseldorf","category":"business","japan":3,"expected":"2027-05","url":"https://nrwglobalbusiness.com/about-us/japan-business-day"},{"id":"japanfest-muenchen-2027","title":{"ja":"ミュンヘン日本祭 2027（英国庭園）","de":"Japanfest München 2027"},"hint":{"ja":"英国庭園の茶室「寛松庵」周辺で開催予定。札幌との姉妹都市55周年。","de":"Voraussichtlich am Teehaus Kanshoan im Englischen Garten, 55 Jahre Städtepartnerschaft mit Sapporo."},"city":"München","category":"culture","japan":3,"expected":"2027","url":"https://www.muenchen.de/veranstaltungen/freizeit/brauchtum/japanfest-fernoestliche-kultur-im-englischen-garten"},{"id":"animagic-2027","title":{"ja":"AnimagiC 2027（マンハイム）","de":"AnimagiC 2027 (Mannheim)"},"hint":{"ja":"例年7月ごろ。","de":"Meist im Juli."},"city":"Mannheim","category":"pop","japan":3,"expected":"2027-07","url":"https://www.messen.de/de/1563/branche/anime-und-manga"},{"id":"anime-messe-babelsberg-2027","title":{"ja":"アニメ・メッセ・バーベルスベルク 2027（ポツダム）","de":"Anime Messe Babelsberg 2027"},"hint":{"ja":"ベルリンから近いポツダムの映画パークで、例年7月ごろ。","de":"Im Filmpark Babelsberg bei Berlin, meist im Juli."},"city":"Potsdam","category":"pop","japan":2,"expected":"2027-07","url":"https://www.messen.de/de/1563/branche/anime-und-manga"},{"id":"nipponcon-bremen-2027","title":{"ja":"NipponCon 2027（ブレーメン）","de":"NipponCon 2027 (Bremen)"},"hint":{"ja":"北ドイツのアニメ・日本コンベンション。例年8月ごろ。","de":"Anime- und Japan-Convention im Norden, meist im August."},"city":"Bremen","category":"pop","japan":3,"expected":"2027-08","url":"https://www.messen.de/de/1563/branche/anime-und-manga"}],"permanent":[{"id":"samurai-museum","title":{"ja":"サムライ・ミュージアム・ベルリン","de":"Samurai Museum Berlin"},"summary":{"ja":"日本国外最大級の侍美術コレクション。館内の茶室で茶会が開かれる日も。","de":"Eine der größten Sammlungen von Samurai-Kunst außerhalb Japans, an ausgewählten Tagen Teezeremonie im museumseigenen Teehaus."},"address":"Auguststraße 68, 10117 Berlin","district":"Mitte","url":"https://www.berlin.de/museum/5173889-2926344-samurai-museum-berlin.html"},{"id":"humboldt-forum-japan","title":{"ja":"フンボルト・フォーラム 日本美術室（318室）","de":"Humboldt Forum, Raum 318 „Kunst aus Japan“"},"summary":{"ja":"アジア美術館の日本美術を季節ごとに入れ替えて展示。","de":"Wechselnde Präsentationen japanischer Kunst aus dem Museum für Asiatische Kunst."},"address":"Schloßplatz, 10178 Berlin","district":"Mitte","url":"https://www.smb.museum/museen-einrichtungen/museum-fuer-asiatische-kunst/"},{"id":"jdzb","title":{"ja":"ベルリン日独センター（JDZB）","de":"Japanisch-Deutsches Zentrum Berlin (JDZB)"},"summary":{"ja":"シンポジウム、講演、コンサート、JLPTの会場。日独交流の拠点。","de":"Symposien, Vorträge, Konzerte und Austragungsort des JLPT, Drehscheibe des deutsch-japanischen Austauschs."},"address":"Saargemünder Straße 2, 14195 Berlin","district":"Dahlem","url":"https://jdzb.de"},{"id":"djg-berlin","title":{"ja":"ベルリン独日協会（DJG Berlin）","de":"Deutsch-Japanische Gesellschaft Berlin"},"summary":{"ja":"講演会や新年会など。月報「かわら版」で予定を告知。","de":"Vorträge, Neujahrsessen und mehr, Termine im Monatsblatt „Kawaraban“."},"address":"Berlin","district":"","url":"https://www.djg-berlin.de/veranstaltungen/"},{"id":"gaerten-der-welt-japan","title":{"ja":"世界の庭園 日本庭園（マルツァーン）","de":"Japanischer Garten in den Gärten der Welt"},"summary":{"ja":"一年を通して訪れられる日本庭園。春は桜の名所。","de":"Japanischer Garten, ganzjährig geöffnet, im Frühjahr einer der Kirschblüten-Orte Berlins."},"address":"Blumberger Damm 44, 12685 Berlin","district":"Marzahn","url":"https://gruen-berlin.de/projekte/parks/gaerten-der-welt"}]}</script>
+<script>
+(function(){
+"use strict";
+
+/* ---------- configuration ---------- */
+var CONFIG = {
+  // Live data source. The weekly agent pushes data/events.json to this repository.
+  dataUrl: "https://raw.githubusercontent.com/Engelbartjp/koyomi-events/main/data/events.json"
+};
+
+/* ---------- labels ---------- */
+var CAT = {
+  business:{ja:"商談・見本市",de:"Messe & Business"},
+  culture:{ja:"文化祭",de:"Kulturfest"},
+  art:{ja:"展覧会",de:"Ausstellung"},
+  film:{ja:"映画",de:"Film"},
+  stage:{ja:"舞台・音楽",de:"Bühne & Musik"},
+  pop:{ja:"ポップカルチャー",de:"Popkultur"},
+  food:{ja:"食・酒",de:"Essen & Trinken"},
+  market:{ja:"市・手仕事",de:"Markt & Handwerk"},
+  nature:{ja:"花・季節",de:"Natur & Jahreszeit"},
+  community:{ja:"交流・学び",de:"Community & Lernen"}
+};
+var SCALE = {major:{ja:"大型",de:"Groß"},medium:{ja:"中規模",de:"Mittel"},small:{ja:"小さな催し",de:"Klein"}};
+var NUMS = ["壱","弐","参"];
+var WD_JA = ["日","月","火","水","木","金","土"];
+var WD_DE = ["So","Mo","Di","Mi","Do","Fr","Sa"];
+var MON_DE = ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+// 24 solar terms (approximate dates, ±1 day)
+var SEKKI = [
+ ["2026-11-07","立冬","Rittō","Winterbeginn"],["2026-11-22","小雪","Shōsetsu","Kleiner Schnee"],
+ ["2026-12-07","大雪","Taisetsu","Großer Schnee"],["2026-12-22","冬至","Tōji","Wintersonnenwende"],
+ ["2027-01-05","小寒","Shōkan","Kleine Kälte"],["2027-01-20","大寒","Daikan","Große Kälte"],
+ ["2027-02-04","立春","Risshun","Frühlingsbeginn"],["2027-02-19","雨水","Usui","Regenwasser"],
+ ["2027-03-06","啓蟄","Keichitsu","Erwachen der Insekten"],["2027-03-21","春分","Shunbun","Frühlingsanfang"],
+ ["2027-04-05","清明","Seimei","Klares Licht"],["2027-04-20","穀雨","Kokuu","Kornregen"],
+ ["2027-05-06","立夏","Rikka","Sommerbeginn"],["2027-05-21","小満","Shōman","Kleine Fülle"],
+ ["2027-06-06","芒種","Bōshu","Grannensaat"],["2027-06-21","夏至","Geshi","Sommersonnenwende"],
+ ["2027-07-07","小暑","Shōsho","Kleine Hitze"],["2027-07-23","大暑","Taisho","Große Hitze"],
+ ["2027-08-08","立秋","Risshū","Herbstbeginn"],["2027-08-23","処暑","Shosho","Ende der Hitze"],
+ ["2027-09-08","白露","Hakuro","Weißer Tau"],["2027-09-23","秋分","Shūbun","Herbstanfang"],
+ ["2027-10-08","寒露","Kanro","Kalter Tau"],["2027-10-23","霜降","Sōkō","Reiffall"],
+ ["2027-11-07","立冬","Rittō","Winterbeginn"],["2027-11-22","小雪","Shōsetsu","Kleiner Schnee"],
+ ["2027-12-07","大雪","Taisetsu","Großer Schnee"],["2027-12-22","冬至","Tōji","Wintersonnenwende"],
+ ["2028-01-06","小寒","Shōkan","Kleine Kälte"]
+];
+
+/* ---------- helpers ---------- */
+function D(s){var p=s.split("-").map(Number);return new Date(p[0],p[1]-1,p[2]||1,12);}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function add(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x;}
+function monday(d){var x=new Date(d);var wd=(x.getDay()+6)%7;return add(x,-wd);}
+function days(a,b){return Math.round((b-a)/864e5);}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
+function bi(o,tag){tag=tag||"span";if(!o)return "";return "<"+tag+" class=\"ja\">"+esc(o.ja)+"</"+tag+"><"+tag+" class=\"de\">"+esc(o.de)+"</"+tag+">";}
+function isoWeek(d){var t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));var dn=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-dn+3);var fy=new Date(Date.UTC(t.getUTCFullYear(),0,4));return 1+Math.round(((t-fy)/864e5-3+((fy.getUTCDay()+6)%7))/7);}
+function fmtDE(d,withYear){return d.getDate()+"."+(d.getMonth()+1)+"."+(withYear?d.getFullYear():"");}
+function fmtJA(d,withYear){return (withYear?d.getFullYear()+"年":"")+(d.getMonth()+1)+"月"+d.getDate()+"日";}
+function catColor(c){return "var(--c-"+(CAT[c]?c:"community")+")";}
+function catHex(c){return getComputedStyle(document.documentElement).getPropertyValue("--c-"+(CAT[c]?c:"community")).trim()||"#555";}
+
+function when(ev){
+  var s=D(ev.start), e=D(ev.end), st=ev.date_status;
+  if(st==="month"){return {ja:s.getFullYear()+"年"+(s.getMonth()+1)+"月（日程未定）",de:MON_DE[s.getMonth()]+" "+s.getFullYear()+" (Termin folgt)"};}
+  if(st==="season"&&ev.season_label){return ev.season_label;}
+  if(st==="until"){return {ja:fmtJA(e,true)+"まで",de:"bis "+fmtDE(e,true)};}
+  if(iso(s)===iso(e)){return {ja:fmtJA(s,true)+"（"+WD_JA[s.getDay()]+"）",de:WD_DE[s.getDay()]+", "+fmtDE(s,true)};}
+  var sameY=s.getFullYear()===e.getFullYear();
+  return {ja:fmtJA(s,true)+"〜"+fmtJA(e,!sameY),de:fmtDE(s,!sameY)+" bis "+fmtDE(e,true)};
+}
+function statusTag(ev){
+  var m={tentative:{ja:"予定",de:"vorläufig"},month:{ja:"日程未定",de:"Termin folgt"},season:{ja:"時期",de:"Zeitraum"}};
+  return m[ev.date_status]?"<span class=\"status\">"+bi(m[ev.date_status])+"</span>":"";
+}
+function jpDots(n){var s="";for(var i=1;i<=3;i++){s+=i<=n?"●":"<i>●</i>";}return "<span class=\"jp\" title=\"Japanbezug / 日本度 "+n+"/3\">"+s+"</span>";}
+function catTag(c){return "<span class=\"tag\"><span class=\"dot\" style=\"background:"+catColor(c)+"\"></span>"+bi(CAT[c])+"</span>";}
+function overlaps(ev,a,b){return D(ev.end)>=a && D(ev.start)<=b;}
+function sekkiAt(d){var cur=null;for(var i=0;i<SEKKI.length;i++){if(D(SEKKI[i][0])<=d)cur=SEKKI[i];else return {cur:cur,next:SEKKI[i]};}return {cur:cur,next:null};}
+
+/* ---------- state ---------- */
+var params=new URLSearchParams(location.search);
+var TODAY=params.get("today")?D(params.get("today")):(function(){var n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate(),12);})();
+var state={lang:"both",tab:"week",weekStart:monday(TODAY),month:new Date(TODAY.getFullYear(),TODAY.getMonth(),1,12),cats:{},berlinOnly:false,detail:null};
+Object.keys(CAT).forEach(function(k){state.cats[k]=true;});
+try{var sl=localStorage.getItem("koyomi-lang");if(sl)state.lang=sl;}catch(e){}
+var DATA=null, BYID={};
+
+/* ---------- data loading ---------- */
+function loadFallback(){try{return JSON.parse(document.getElementById("fallback-data").textContent);}catch(e){return null;}}
+function boot(){
+  var fb=loadFallback();
+  var url=CONFIG.dataUrl;
+  if(!url||url.indexOf("__GITHUB_USER__")>-1){init(fb,"embedded");return;}
+  fetch(url+"?v="+iso(TODAY),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+   .then(function(d){init(d,"live");}).catch(function(){init(fb,"embedded");});
+}
+function init(d,src){
+  DATA=d||{meta:{},highlights:{},events:[],radar:[],permanent:[]};
+  DATA.events=(DATA.events||[]).slice().sort(function(a,b){return a.start<b.start?-1:a.start>b.start?1:0;});
+  DATA.events.forEach(function(e){BYID[e.id]=e;});
+  DATA._src=src;
+  applyLang();renderSekki();renderAll();
+}
+
+/* ---------- filters ---------- */
+function visible(ev){return state.cats[ev.category]!==false && (!state.berlinOnly || ev.city==="Berlin");}
+function filtersHTML(){
+  var h="<div class=\"filters\"><button class=\"chip berlin\" data-berlin aria-pressed=\""+state.berlinOnly+"\">"+bi({ja:"ベルリンのみ",de:"Nur Berlin"})+"</button><span class=\"sep\"></span>";
+  Object.keys(CAT).forEach(function(k){
+    if(!DATA.events.some(function(e){return e.category===k;}))return;
+    h+="<button class=\"chip\" data-cat=\""+k+"\" aria-pressed=\""+(state.cats[k]!==false)+"\"><span class=\"dot\" style=\"background:"+catColor(k)+"\"></span>"+bi(CAT[k])+"</button>";
+  });
+  return h+"</div>";
+}
+function wireFilters(root){
+  root.querySelectorAll("[data-cat]").forEach(function(b){b.onclick=function(){state.cats[b.dataset.cat]=!(state.cats[b.dataset.cat]!==false);renderAll();};});
+  root.querySelectorAll("[data-berlin]").forEach(function(b){b.onclick=function(){state.berlinOnly=!state.berlinOnly;renderAll();};});
+}
+
+/* ---------- cards ---------- */
+var HANKO="<svg class=\"hanko\" viewBox=\"0 0 60 60\" aria-hidden=\"true\"><rect x=\"2\" y=\"2\" width=\"56\" height=\"56\" rx=\"5\" fill=\"#c8361d\"/><rect x=\"6\" y=\"6\" width=\"48\" height=\"48\" rx=\"3\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.6\"/><text x=\"30\" y=\"27\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Shippori Mincho B1,Yu Mincho,serif\" font-weight=\"800\" font-size=\"19\">伯</text><text x=\"30\" y=\"47\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Shippori Mincho B1,Yu Mincho,serif\" font-weight=\"800\" font-size=\"19\">林</text></svg>";
+function cardHTML(ev,idx,kicker,first){
+  var w=when(ev);
+  return "<article class=\"card"+(first?" first":"")+"\">"+(first?HANKO:"")+
+   (idx!=null?"<div class=\"num\">"+NUMS[idx]+"</div>":"")+
+   (kicker?"<div class=\"kicker\">"+bi(kicker)+"</div>":"")+
+   "<h3>"+bi(ev.title)+"</h3>"+
+   "<div class=\"when\">"+bi(w)+statusTag(ev)+(ev.time?" <span style=\"color:var(--ink-2);font-weight:400\">· "+bi(ev.time)+"</span>":"")+"</div>"+
+   "<div class=\"where\">"+esc(ev.venue)+(ev.district?", "+esc(ev.district):"")+" · <b>"+esc(ev.city)+"</b>"+(ev.address?"<br>"+esc(ev.address):"")+"</div>"+
+   "<div class=\"sum\">"+bi(ev.summary)+"</div>"+
+   (ev.price?"<div class=\"where\">"+bi(ev.price)+"</div>":"")+
+   "<div class=\"foot\"><span>"+catTag(ev.category)+" &nbsp;"+jpDots(ev.japan)+"</span><a class=\"go\" href=\""+esc(ev.url)+"\" target=\"_blank\" rel=\"noopener\">"+bi({ja:"公式情報",de:"Website"})+" →</a></div>"+
+   "</article>";
+}
+function rowHTML(ev){
+  var w=when(ev);
+  return "<div class=\"row"+(ev.city==="Berlin"?" berlin":"")+"\" data-id=\""+esc(ev.id)+"\" tabindex=\"0\"><div class=\"d\">"+bi(w)+statusTag(ev)+"</div><div class=\"t\">"+bi(ev.title)+"</div><div class=\"c\"><b>"+esc(ev.city)+"</b><br>"+catTag(ev.category)+" "+jpDots(ev.japan)+"</div></div>";
+}
+function wireRows(root,target){
+  root.querySelectorAll("[data-id]").forEach(function(r){
+    var open=function(){showDetail(r.dataset.id,target);};
+    r.onclick=open;r.onkeydown=function(e){if(e.key==="Enter")open();};
+  });
+}
+function showDetail(id,target){
+  var ev=BYID[id];if(!ev||!target)return;
+  target.innerHTML=cardHTML(ev,null,null,ev.city==="Berlin");
+  target.scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+
+/* ---------- highlights ---------- */
+function scoreFor(ev,ws){
+  var we=add(ws,6),sc={major:3,medium:2,small:1}[ev.scale]||1;
+  var s=ev.japan*3+sc+(ev.date_status==="confirmed"?1:0);
+  if(days(we,D(ev.end))<=21)s+=2;
+  if(D(ev.start)>=ws&&D(ev.start)<=we)s+=1;
+  if(ev.date_status==="month"||ev.date_status==="season")s-=3;
+  return s;
+}
+function highlightsFor(ws){
+  var key=iso(ws), hl=(DATA.highlights||{})[key];
+  if(hl&&BYID[hl.berlin]){return {berlin:BYID[hl.berlin],germany:(hl.germany||[]).map(function(i){return BYID[i];}).filter(Boolean),note:hl.note,auto:false};}
+  var we=add(ws,6);
+  var running=DATA.events.filter(function(e){return overlaps(e,ws,we);});
+  var rank=function(list){return list.sort(function(a,b){return scoreFor(b,ws)-scoreFor(a,ws);});};
+  var b=rank(running.filter(function(e){return e.city==="Berlin";}))[0]||null;
+  var g=rank(running.filter(function(e){return e.city!=="Berlin";})).slice(0,2);
+  return {berlin:b,germany:g,note:null,auto:true};
+}
+
+/* ---------- renderers ---------- */
+function renderSekki(){
+  var s=sekkiAt(TODAY), el=document.getElementById("sekki");
+  if(!s.cur){el.style.display="none";return;}
+  var upd=DATA.meta&&DATA.meta.updated?new Date(DATA.meta.updated):null;
+  el.innerHTML="<span class=\"big\">"+s.cur[1]+"</span><span class=\"meta\"><b>"+s.cur[2]+"</b> · "+bi({ja:"二十四節気",de:s.cur[3]})+
+   (s.next?"<br>"+bi({ja:"次は "+s.next[1]+"（"+fmtJA(D(s.next[0]))+"ごろ）",de:"Nächster Abschnitt: "+s.next[1]+" "+s.next[2]+" um den "+fmtDE(D(s.next[0]),true)}):"")+"</span>"+
+   (upd?"<span class=\"updated\">"+bi({ja:"更新 "+fmtJA(upd,true),de:"Stand "+fmtDE(upd,true)})+"</span>":"");
+  document.getElementById("foot-updated").innerHTML=upd?bi({ja:"最終更新："+fmtJA(upd,true)+(DATA._src==="live"?"":"（内蔵データ）"),de:"Letzte Aktualisierung: "+fmtDE(upd,true)+(DATA._src==="live"?"":" (eingebettete Daten)")}):"";
+  document.getElementById("foot-note").innerHTML=DATA.meta&&DATA.meta.note?bi(DATA.meta.note):"";
+}
+
+function renderWeek(){
+  var p=document.getElementById("p-week"), ws=state.weekStart, we=add(ws,6), hl=highlightsFor(ws);
+  var sk=sekkiAt(add(ws,3)).cur;
+  var h="<div class=\"weekhead\"><h2>"+bi({ja:"今週の三選",de:"Drei für diese Woche"})+"</h2>"+
+    "<span class=\"sub\">"+bi({ja:"第"+isoWeek(ws)+"週　"+fmtJA(ws)+"（月）〜"+fmtJA(we)+"（日）",de:"KW "+isoWeek(ws)+" · "+fmtDE(ws)+" bis "+fmtDE(we,true)})+(sk?" · <span class=\"mincho\">"+sk[1]+"</span>":"")+"</span>"+
+    "<div class=\"nav\"><button data-w=\"-1\" aria-label=\"vorherige Woche\">←</button><button data-w=\"0\">"+bi({ja:"今週",de:"Heute"})+"</button><button data-w=\"1\" aria-label=\"nächste Woche\">→</button></div></div>";
+  if(hl.note)h+="<p class=\"note\">"+bi(hl.note)+"</p>";
+  var cards=[];
+  if(hl.berlin)cards.push(cardHTML(hl.berlin,0,{ja:"ベルリンの一押し",de:"Berlin-Highlight"},true));
+  hl.germany.forEach(function(e){cards.push(cardHTML(e,cards.length,{ja:"ドイツ各地",de:"Deutschland"},false));});
+  if(!cards.length)h+="<p>"+bi({ja:"この週の掲載はまだありません。",de:"Für diese Woche ist noch nichts eingetragen."})+"</p>";
+  else h+="<div class=\"trio\">"+cards.join("")+"</div>";
+  if(hl.auto&&cards.length)h+="<p class=\"auto\">"+bi({ja:"※この週は日本度と会期から自動で選んでいます。",de:"Für diese Woche automatisch nach Japanbezug und Laufzeit ausgewählt."})+"</p>";
+  var shown={};[hl.berlin].concat(hl.germany).forEach(function(e){if(e)shown[e.id]=1;});
+  var others=DATA.events.filter(function(e){return overlaps(e,ws,we)&&!shown[e.id];});
+  if(others.length){h+="<div class=\"also\"><h4 class=\"blockhead\">"+bi({ja:"今週ほかにも",de:"Außerdem diese Woche"})+"</h4><div class=\"rows\">"+others.map(rowHTML).join("")+"</div><div class=\"detail\" id=\"d-week\"></div></div>";}
+  p.innerHTML=h;
+  p.querySelectorAll("[data-w]").forEach(function(b){b.onclick=function(){var v=+b.dataset.w;state.weekStart=v===0?monday(TODAY):add(state.weekStart,7*v);renderWeek();};});
+  wireRows(p,document.getElementById("d-week"));
+}
+
+function renderMonth(){
+  var p=document.getElementById("p-month"), m0=state.month, m1=new Date(m0.getFullYear(),m0.getMonth()+1,0,12);
+  var title={ja:m0.getFullYear()+"年"+(m0.getMonth()+1)+"月",de:MON_DE[m0.getMonth()]+" "+m0.getFullYear()};
+  var inMonth=DATA.events.filter(function(e){return visible(e)&&overlaps(e,m0,m1);});
+  var isLong=function(e){return days(D(e.start),D(e.end))>13||e.date_status==="month"||e.date_status==="season";};
+  var longs=inMonth.filter(isLong), shorts=inMonth.filter(function(e){return !isLong(e);});
+  var h="<div class=\"weekhead\"><h2>"+bi(title)+"</h2><div class=\"nav\"><button data-m=\"-1\">←</button><button data-m=\"0\">"+bi({ja:"今月",de:"Heute"})+"</button><button data-m=\"1\">→</button></div></div>"+filtersHTML();
+  if(longs.length){h+="<h4 class=\"blockhead\">"+bi({ja:"会期中・時期もの",de:"Laufend in diesem Monat"})+"</h4><div class=\"running\">"+longs.map(function(e){return "<button class=\"pill\" data-id=\""+esc(e.id)+"\" style=\"border-left:4px solid "+(e.city==="Berlin"?"var(--shu)":catColor(e.category))+"\"><b>"+bi(e.title)+"</b><small>"+esc(e.city)+" · "+bi(when(e))+"</small></button>";}).join("")+"</div>";}
+  h+="<div class=\"grid\">";
+  [1,2,3,4,5,6,0].forEach(function(i){h+="<div class=\"h"+(i===0?" sun":"")+"\">"+bi({ja:WD_JA[i],de:WD_DE[i]})+"</div>";});
+  var start=monday(m0), end=add(monday(m1),6);
+  for(var d=new Date(start);d<=end;d=add(d,1)){
+    var out=d.getMonth()!==m0.getMonth(), isT=iso(d)===iso(TODAY);
+    var sk=SEKKI.filter(function(s){return s[0]===iso(d);})[0];
+    h+="<div class=\"cell"+(out?" out":"")+(isT?" today":"")+"\"><span class=\"n\">"+d.getDate()+"</span>"+(sk?"<span class=\"sk\" title=\""+sk[2]+"\">"+sk[1]+"</span>":"");
+    var dd=d;
+    shorts.filter(function(e){return D(e.start)<=dd&&D(e.end)>=dd;}).forEach(function(e){
+      h+="<button class=\"ev"+(e.city==="Berlin"?" berlin":"")+"\" data-id=\""+esc(e.id)+"\" style=\"background:"+catColor(e.category)+"\" title=\""+esc(e.title.ja+" / "+e.title.de)+"\">"+esc(state.lang==="de"?e.title.de:e.title.ja)+"</button>";
+    });
+    h+="</div>";
+  }
+  h+="</div><div class=\"detail\" id=\"d-month\"></div>";
+  h+="<div class=\"also\"><h4 class=\"blockhead\">"+bi({ja:"今月の一覧",de:"Alle Termine im Monat"})+"</h4>"+(inMonth.length?"<div class=\"rows\">"+inMonth.map(rowHTML).join("")+"</div>":"<p>"+bi({ja:"該当なし",de:"Keine Einträge"})+"</p>")+"</div>";
+  p.innerHTML=h;
+  p.querySelectorAll("[data-m]").forEach(function(b){b.onclick=function(){var v=+b.dataset.m;state.month=v===0?new Date(TODAY.getFullYear(),TODAY.getMonth(),1,12):new Date(state.month.getFullYear(),state.month.getMonth()+v,1,12);renderMonth();};});
+  wireFilters(p);wireRows(p,document.getElementById("d-month"));
+}
+
+function renderYear(){
+  var p=document.getElementById("p-year");
+  var y0=new Date(TODAY.getFullYear(),TODAY.getMonth(),1,12), y1=new Date(TODAY.getFullYear()+1,TODAY.getMonth(),0,12);
+  var DW=5.2, L=14, total=days(y0,y1)+1, W=Math.round(total*DW)+L*2;
+  var x=function(d){return L+days(y0,d)*DW;};
+  var evs=DATA.events.filter(function(e){return visible(e)&&overlaps(e,y0,y1);});
+  // lane packing
+  var lanes=[], placed=[];
+  evs.forEach(function(e){
+    var s=D(e.start)<y0?y0:D(e.start), en=D(e.end)>y1?y1:D(e.end);
+    var bx=x(s), bw=Math.max(DW*(days(s,en)+1),6);
+    var label=state.lang==="de"?e.title.de:e.title.ja;
+    var lw=Math.min(label.length*(state.lang==="de"?6.4:11.5),320);
+    var inside=bw>lw+16;
+    var occEnd=inside?bx+bw:bx+bw+6+lw;
+    var lane=0;while(lanes[lane]!=null&&lanes[lane]>bx-8)lane++;
+    lanes[lane]=occEnd;
+    placed.push({e:e,bx:bx,bw:bw,lane:lane,label:label,inside:inside});
+  });
+  var TOP=78, LH=30, H=TOP+Math.max(lanes.length,3)*LH+24;
+  var s="<svg width=\""+W+"\" height=\""+H+"\" viewBox=\"0 0 "+W+" "+H+"\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Noto Sans JP,Hiragino Sans,system-ui,sans-serif\">";
+  s+="<rect width=\""+W+"\" height=\""+H+"\" fill=\"#fff\"/>";
+  // months
+  for(var m=0;m<12;m++){
+    var md=new Date(y0.getFullYear(),y0.getMonth()+m,1,12), mx=x(md);
+    if(m%2===0)s+="<rect x=\""+mx+"\" y=\"0\" width=\""+(x(new Date(md.getFullYear(),md.getMonth()+1,1,12))-mx)+"\" height=\""+H+"\" fill=\"#faf8f5\"/>";
+    s+="<line x1=\""+mx+"\" y1=\"0\" x2=\""+mx+"\" y2=\""+H+"\" stroke=\"#e7e3dc\"/>";
+    s+="<text x=\""+(mx+8)+"\" y=\"24\" font-family=\"Shippori Mincho B1,Yu Mincho,serif\" font-weight=\"700\" font-size=\"17\" fill=\"#1b1a18\">"+(md.getMonth()+1)+"月</text>";
+    s+="<text x=\""+(mx+8)+"\" y=\"40\" font-size=\"11\" fill=\"#8c877f\">"+MON_DE[md.getMonth()]+(md.getMonth()===0?" "+md.getFullYear():"")+"</text>";
+  }
+  // sekki ticks
+  SEKKI.forEach(function(k){var d=D(k[0]);if(d<y0||d>y1)return;var kx=x(d);
+    s+="<line x1=\""+kx+"\" y1=\"50\" x2=\""+kx+"\" y2=\""+(H-10)+"\" stroke=\"#e7e3dc\" stroke-dasharray=\"2 4\"/>";
+    s+="<text x=\""+(kx+3)+"\" y=\"62\" font-family=\"Shippori Mincho B1,Yu Mincho,serif\" font-size=\"11\" fill=\"#c8361d\"><title>"+k[2]+" · "+k[3]+"</title>"+k[1]+"</text>";});
+  // today
+  var tx=x(TODAY);
+  s+="<line x1=\""+tx+"\" y1=\"46\" x2=\""+tx+"\" y2=\""+H+"\" stroke=\"#c8361d\" stroke-width=\"1.5\"/><rect x=\""+(tx-14)+"\" y=\""+(H-20)+"\" width=\"28\" height=\"16\" rx=\"3\" fill=\"#c8361d\"/><text x=\""+tx+"\" y=\""+(H-8)+"\" text-anchor=\"middle\" font-size=\"10\" fill=\"#fff\">今日</text>";
+  // bars
+  placed.forEach(function(pl){
+    var e=pl.e, y=TOP+pl.lane*LH, hgt={major:20,medium:16,small:12}[e.scale]||14, yy=y+(20-hgt)/2;
+    var col=catHex(e.category), soft=e.date_status==="month"||e.date_status==="season";
+    s+="<g class=\"bar\" data-id=\""+esc(e.id)+"\"><title>"+esc(e.title.ja+" / "+e.title.de)+"</title>";
+    s+="<rect class=\"b\" x=\""+pl.bx+"\" y=\""+yy+"\" width=\""+pl.bw+"\" height=\""+hgt+"\" rx=\""+(hgt/2)+"\" fill=\""+col+"\""+(soft?" fill-opacity=\".35\" stroke=\""+col+"\" stroke-dasharray=\"3 3\"":"")+"/>";
+    if(e.city==="Berlin")s+="<rect x=\""+(pl.bx-1)+"\" y=\""+(yy-3)+"\" width=\"8\" height=\"8\" fill=\"#c8361d\" transform=\"rotate(8 "+(pl.bx+3)+" "+(yy+1)+")\"/>";
+    var ty=y+14;
+    if(pl.inside)s+="<text x=\""+(pl.bx+10)+"\" y=\""+ty+"\" font-size=\""+(e.scale==="major"?12:11)+"\" font-weight=\"700\" fill=\""+(soft?"#1b1a18":"#fff")+"\">"+esc(pl.label)+"</text>";
+    else s+="<text x=\""+(pl.bx+pl.bw+6)+"\" y=\""+ty+"\" font-size=\""+(e.scale==="major"?12:11)+"\" font-weight=\""+(e.scale==="major"?700:500)+"\" fill=\"#1b1a18\">"+esc(pl.label)+"</text>";
+    s+="</g>";
+  });
+  s+="</svg>";
+  var h="<div class=\"weekhead\"><h2>"+bi({ja:"一年の絵巻",de:"Das Jahr als Bildrolle"})+"</h2><span class=\"sub\">"+bi({ja:fmtJA(y0,true)+"からの12か月",de:"Die nächsten 12 Monate ab "+MON_DE[y0.getMonth()]+" "+y0.getFullYear()})+"</span></div>"+filtersHTML()+
+    "<div class=\"emaki-wrap\" id=\"emaki\">"+s+"</div><p class=\"emaki-hint\">"+bi({ja:"横にスクロールできます。朱の角印はベルリン、点線は日程未定、朱の漢字は二十四節気。",de:"Horizontal scrollen. Rotes Siegel = Berlin, gestrichelt = Termin noch offen, rote Kanji = die 24 Jahresabschnitte."})+"</p>"+
+    "<div class=\"detail\" id=\"d-year\"></div>";
+  // compact month list
+  h+="<div class=\"also\"><h4 class=\"blockhead\">"+bi({ja:"月ごとの一覧",de:"Nach Monaten"})+"</h4>";
+  for(var mm=0;mm<12;mm++){
+    var a=new Date(y0.getFullYear(),y0.getMonth()+mm,1,12), b=new Date(a.getFullYear(),a.getMonth()+1,0,12);
+    var starts=evs.filter(function(e){return D(e.start)>=a&&D(e.start)<=b || (mm===0&&D(e.start)<a);});
+    if(!starts.length)continue;
+    h+="<h4 class=\"blockhead\" style=\"margin-top:18px\">"+bi({ja:a.getFullYear()+"年"+(a.getMonth()+1)+"月",de:MON_DE[a.getMonth()]+" "+a.getFullYear()})+"</h4><div class=\"rows\">"+starts.map(rowHTML).join("")+"</div>";
+  }
+  h+="</div>";
+  p.innerHTML=h;
+  var dy=document.getElementById("d-year");
+  p.querySelectorAll(".bar").forEach(function(g){g.addEventListener("click",function(){showDetail(g.getAttribute("data-id"),dy);});});
+  wireFilters(p);wireRows(p.querySelector(".also"),dy);
+  var em=document.getElementById("emaki");em.scrollLeft=Math.max(0,tx-120);
+}
+
+function renderRadar(){
+  var p=document.getElementById("p-radar"), list=(DATA.radar||[]).slice().sort(function(a,b){return (a.expected||"9")<(b.expected||"9")?-1:1;});
+  var h="<div class=\"weekhead\"><h2>"+bi({ja:"予告：日程はこれから",de:"Radar: Termine folgen"})+"</h2><span class=\"sub\">"+bi({ja:"開催が見込まれるが、まだ日程が出ていない催し。発表され次第、カレンダーへ移します。",de:"Erwartet, aber noch ohne festen Termin. Sobald ein Datum feststeht, wandert es in den Kalender."})+"</span></div><div class=\"cards2\">";
+  list.forEach(function(r){
+    var exp=r.expected?(r.expected.length===7?{ja:r.expected.slice(0,4)+"年"+(+r.expected.slice(5))+"月ごろ",de:"voraussichtlich "+MON_DE[+r.expected.slice(5)-1]+" "+r.expected.slice(0,4)}:{ja:r.expected+"年",de:r.expected}):null;
+    h+="<div class=\"mini\" style=\"border-top:3px solid "+(r.city==="Berlin"?"var(--shu)":catColor(r.category))+"\"><h3>"+bi(r.title)+"</h3><div class=\"meta\"><b>"+esc(r.city)+"</b>"+(exp?" · "+bi(exp):"")+" · "+jpDots(r.japan)+"</div><p>"+bi(r.hint)+"</p><a href=\""+esc(r.url)+"\" target=\"_blank\" rel=\"noopener\">"+bi({ja:"情報源 →",de:"Quelle →"})+"</a></div>";
+  });
+  p.innerHTML=h+"</div>";
+}
+
+function renderAlways(){
+  var p=document.getElementById("p-always");
+  var h="<div class=\"weekhead\"><h2>"+bi({ja:"いつでも行けるベルリンの日本",de:"Japan in Berlin, das ganze Jahr"})+"</h2></div><div class=\"cards2\">";
+  (DATA.permanent||[]).forEach(function(r){
+    h+="<div class=\"mini\"><h3>"+bi(r.title)+"</h3><div class=\"meta\">"+esc(r.address)+(r.district?" · "+esc(r.district):"")+"</div><p>"+bi(r.summary)+"</p><a href=\""+esc(r.url)+"\" target=\"_blank\" rel=\"noopener\">"+bi({ja:"公式情報 →",de:"Zur Website →"})+"</a></div>";
+  });
+  p.innerHTML=h+"</div>";
+}
+
+function renderAll(){
+  if(!DATA)return;
+  renderWeek();renderMonth();renderYear();renderRadar();renderAlways();
+}
+
+/* ---------- tabs and language ---------- */
+document.querySelectorAll(".tabs button").forEach(function(b){
+  b.onclick=function(){
+    state.tab=b.dataset.tab;
+    document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false");});
+    ["week","month","year","radar","always"].forEach(function(t){document.getElementById("p-"+t).hidden=t!==state.tab;});
+    if(state.tab==="year"){var em=document.getElementById("emaki");if(em){var tx=parseFloat((em.querySelector("line[stroke='#c8361d']")||{getAttribute:function(){return 0;}}).getAttribute("x1"));em.scrollLeft=Math.max(0,tx-120);}}
+    try{history.replaceState(null,"","#"+state.tab);}catch(e){}
+  };
+});
+function applyLang(){
+  document.body.className="l-"+state.lang;
+  document.documentElement.lang=state.lang==="de"?"de":"ja";
+  document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===state.lang?"true":"false");});
+}
+document.querySelectorAll(".lang button").forEach(function(b){
+  b.onclick=function(){state.lang=b.dataset.lang;try{localStorage.setItem("koyomi-lang",state.lang);}catch(e){}applyLang();renderMonth();renderYear();};
+});
+var hash=(location.hash||"").slice(1);
+boot();
+if(["week","month","year","radar","always"].indexOf(hash)>-1){setTimeout(function(){var b=document.querySelector(".tabs button[data-tab='"+hash+"']");if(b)b.click();},0);}
+})();
+</script>
+</body>
+</html>
