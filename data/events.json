@@ -2,7 +2,7 @@
   "meta": {
     "name": "KOYOMI 暦",
     "schema_version": 1,
-    "updated": "2026-12-13T19:00:00+01:00",
+    "updated": "2026-12-14T12:30:00+01:00",
     "updated_by": "weekly agent",
     "next_update": "2026-12-21",
     "note": {
@@ -93,7 +93,7 @@
       "url": "https://jdzb.de/de/veranstaltungen/perspektiven-resonanz-japanisch-deutsche-dialogausstellung",
       "source": "jdzb.de",
       "organizer": "JDZB",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "yoriko-seto-lv-bremen",
@@ -120,7 +120,7 @@
       "sources": [
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "sakamoto-hamburger-bahnhof",
@@ -161,7 +161,7 @@
         "https://www.smb.museum/museen-einrichtungen/hamburger-bahnhof/veranstaltungen/detail/ryuichi-sakamoto-ueberblick-2026-12-20-120000-163859/",
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "undercover-showroom-mutare",
@@ -188,7 +188,7 @@
       "sources": [
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "asia-pop-nrw-forum",
@@ -237,8 +237,8 @@
       "end": "2027-01-10",
       "date_status": "confirmed",
       "time": {
-        "ja": "月〜金 14:00〜19:00／土日 13:00〜17:00",
-        "de": "Mo bis Fr 14 bis 19 Uhr, Sa und So 13 bis 17 Uhr"
+        "de": "Mo bis Fr 14 bis 19 Uhr, Sa und So 13 bis 17 Uhr (24., 25., 31.12. und 1.1. geschlossen)",
+        "ja": "月〜金 14:00〜19:00／土日 13:00〜17:00（12月24・25・31日、1月1日休館）"
       },
       "city": "Berlin",
       "district": "Prenzlauer Berg",
@@ -253,7 +253,7 @@
       },
       "url": "https://www.museumsportal-berlin.de/de/ausstellungen/nizo-yamamoto-meister-der-anime-szenografie/",
       "source": "museumsportal-berlin.de",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "shiota-verbundenheit-rostock",
@@ -295,7 +295,7 @@
         "https://www.kunsthallerostock.de/",
         "https://www.chiharu-shiota.com/news"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "langen-unter-einem-himmel",
@@ -387,7 +387,7 @@
         "https://co.jpf.go.jp/veranstaltungen/kalender/vengeance-is-mine-1/",
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "atsushi-kaga-i-lost-you",
@@ -422,7 +422,7 @@
       "sources": [
         "https://www.djg-berlin.de/wp-content/uploads/2026/10/Kawaraban-Nov.-Dez.-2026.pdf"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "jki-here-or-there",
@@ -477,7 +477,7 @@
       "japan": 3,
       "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/kabuki-schauspiel-drucke-fankultur",
       "source": "muenchen.de",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "time": {
         "ja": "9:30〜17:30",
         "de": "9:30 bis 17:30 Uhr"
@@ -512,7 +512,7 @@
       "sources": [
         "https://photography-now.com/exhibition/180319"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "meguru-q-gallery-2026",
@@ -548,7 +548,7 @@
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html",
         "https://www.djg-berlin.de/wp-content/uploads/2026/10/Kawaraban-Nov.-Dez.-2026.pdf"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "shibui-frankfurt",
@@ -600,7 +600,7 @@
       "sources": [
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "kotoba-schwerte",
@@ -756,7 +756,7 @@
       },
       "url": "https://sophiensaele.com/de/stueck/yugi-no3",
       "source": "sophiensaele.com",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "heaven-6-box-arsenal",
@@ -792,7 +792,7 @@
       "sources": [
         "https://www.arsenal-berlin.de/assets/Kino/PDFs/26-12_A5_arsenal_programm_Web.pdf"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "mao-fujita-dresden-2026",
@@ -828,7 +828,7 @@
       "sources": [
         "https://www.maofujita.com/concert/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "djw-socializing-duesseldorf-2026-12",
@@ -865,7 +865,7 @@
         "Netzwerk",
         "DJW"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "mononoke-ichihara-volksbuehne",
@@ -902,7 +902,7 @@
         "https://www.berlin.de/tickets/vermischtes/mononoke-d5c7e0d5-a62d-46a7-9926-91ded2b7179a/",
         "https://www.berlinerfestspiele.de/en/programm/2026/focus-japan"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "djg-bayern-nomikai-2026-27",
@@ -940,7 +940,7 @@
         "https://djg-muenchen.de/products/nomikai-djg-stammtisch-januar-2027",
         "https://djg-muenchen.de/products/nomikai-djg-stammtisch-februar-2027"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "djg-frankfurt-jazzy-shakuhachi-2026",
@@ -976,7 +976,7 @@
       "sources": [
         "https://www.frankfurt.de.emb-japan.go.jp/kultur/aktuelle.htm"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "freunde-kunst-ostasiens-raum318",
@@ -1009,7 +1009,7 @@
         "Ukiyo-e",
         "Holzschnitt"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "kyoto-fair-tenri-koeln-2026",
@@ -1045,7 +1045,7 @@
       "sources": [
         "https://www.dus.emb-japan.go.jp/itpr_de/ausst_nrw.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "djw-asa-no-kai-willich-2026-12",
@@ -1078,7 +1078,7 @@
       "url": "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/djw-asa-no-kai-202612",
       "source": "djw.de",
       "organizer": "Deutsch-Japanischer Wirtschaftskreis e.V. (DJW) mit Stadt Willich",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "lmu-japanzentrum-kolloquium-2026-27",
@@ -1107,7 +1107,7 @@
       "url": "https://www.blog.japan.uni-muenchen.de/events/",
       "source": "blog.japan.uni-muenchen.de",
       "organizer": "Japan-Zentrum der LMU München",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "lmu-vortrag-shulatov-2026",
@@ -1136,7 +1136,7 @@
       "url": "https://www.blog.japan.uni-muenchen.de/event/vortrag-von-prof-yaroslav-shulatov-shifts-and-patterns-in-russia-japan-relations-in-the-late-19th-and-early-20th-centuries/",
       "source": "blog.japan.uni-muenchen.de",
       "organizer": "Japan-Zentrum der LMU mit Lehrstuhl für Russland-Asien-Studien",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "nippon-cinema-bielefeld-chihiro-2026",
@@ -1172,7 +1172,7 @@
       "sources": [
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "all-over-you-hau3",
@@ -1235,7 +1235,7 @@
       "sources": [
         "https://djg-muenchen.de/collections/veranstaltungen"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "ginza-berlin-tastings-2026-27",
@@ -1288,7 +1288,7 @@
         "https://www.visitberlin.de/en/event/japanese-craft-gin-tasting",
         "https://www.visitberlin.de/en/event/sake-tasting"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "jki-kontrapunkte-2026",
@@ -1324,7 +1324,7 @@
       "sources": [
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "weihnachtskonzert-japan-milbertshofen-2026",
@@ -1388,7 +1388,7 @@
       "url": "https://www.djg-augsburg.de/events/japanisches-konzert-koko-%e3%81%93%e3%81%93/",
       "source": "djg-augsburg.de",
       "organizer": "Sofia & Akari (externe Veranstaltung im Kalender der DJG Augsburg)",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "tenri-mochitsuki-2026",
@@ -1422,7 +1422,7 @@
       "source": "tenri-kw.de",
       "organizer": "Tenri Japanisch-Deutsche KulturWerkstatt e.V.",
       "status": "sold_out",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "dso-yamada-bruckner-2026",
@@ -1454,7 +1454,7 @@
       "sources": [
         "https://kazukiyamada.com/schedule/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "mao-fujita-wiesloch-2026",
@@ -1470,8 +1470,8 @@
       "end": "2026-12-20",
       "date_status": "confirmed",
       "time": {
-        "ja": "19:00〜",
-        "de": "19 Uhr"
+        "de": "19 Uhr (Einlass 18 Uhr)",
+        "ja": "19:00開演（18:00開場）"
       },
       "city": "Wiesloch",
       "venue": "Palatin Kongresshotel, Staufersaal",
@@ -1482,7 +1482,11 @@
       "url": "https://maofujita.com/concert/2026/06/02/5151/",
       "source": "maofujita.com",
       "organizer": "vermutlich Kunstfreunde Wiesloch (Link auf kunstfreunde-wiesloch.de)",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "price": {
+        "de": "ab 26 € (inkl. Gebühren)",
+        "ja": "26ユーロから（手数料込み）"
+      }
     },
     {
       "id": "animotion-kaguya-frankfurt-2026",
@@ -1514,7 +1518,7 @@
       "sources": [
         "https://nipponconnection.com/de/festival/nippon-specials/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "hotaru-madame-claude-2026",
@@ -1604,8 +1608,8 @@
       "end": "2026-12-31",
       "date_status": "confirmed",
       "time": {
-        "ja": "18:00〜（アーティスト側は20:00と表記）",
-        "de": "18 Uhr (Künstlerseite: 20 Uhr)"
+        "de": "20 Uhr",
+        "ja": "20:00"
       },
       "city": "Essen",
       "district": "Südviertel",
@@ -1615,8 +1619,8 @@
       "scale": "medium",
       "japan": 2,
       "price": {
-        "ja": "25〜85ユーロ",
-        "de": "25 bis 85 €"
+        "de": "25 bis 75 €",
+        "ja": "25〜75ユーロ"
       },
       "url": "https://www.theater-essen.de/programm/a-z/silvesterkonzertbeethoven-gala-141984/",
       "source": "theater-essen.de",
@@ -1624,7 +1628,7 @@
       "sources": [
         "https://kyoheisorita.com/concert/3207/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "eko-gantan-e-2027",
@@ -1696,7 +1700,7 @@
       "sources": [
         "https://kyoheisorita.com/concert/3209/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "kyohei-sorita-weikersheim-2027",
@@ -1731,7 +1735,7 @@
       "sources": [
         "https://kyoheisorita.com/concert/3211/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "ponyo-arsenal-daumenkino-2027",
@@ -2076,7 +2080,7 @@
         "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kokubu-the-drums-of-japan-infinity-tour-2026-6/",
         "https://www.luebeck-tourismus.de/event/kokubu-the-drums-of-japan-infinity-tour-2027-2al70ze3"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "nippon-cinema-bielefeld-samurai-in-time-2027",
@@ -2152,7 +2156,7 @@
         "https://www.berlin.de/tickets/tanz/s-n/2027-01-17-n-a-dba418da-3da6-41f3-87c0-c10dc2f52c3b/",
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_theater.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "japanische-filmreihe-muenchen-2027",
@@ -2398,7 +2402,7 @@
         "Familie",
         "Monozukuri"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "linden-japanische-malerei-fuehrung-2027",
@@ -2465,7 +2469,7 @@
       "url": "https://www.alteoper.de/de/programm/1822-neujahrskonzert/18882",
       "source": "alteoper.de",
       "organizer": "Alte Oper Frankfurt",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "djg-osnabrueck-shinnenkai-2027",
@@ -2565,7 +2569,7 @@
       "sources": [
         "https://www.djw.de/de/veranstaltungen/weitere-veranstaltungen/saxon-japanese-new-years-reception"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "a-century-in-sound-ctm-2027",
@@ -2683,8 +2687,8 @@
       "end": "2027-01-22",
       "date_status": "confirmed",
       "time": {
-        "ja": "19:00〜",
-        "de": "19 Uhr"
+        "de": "19 Uhr",
+        "ja": "19:00"
       },
       "city": "Düsseldorf",
       "district": "Pempelfort",
@@ -2704,7 +2708,11 @@
       "sources": [
         "https://www.nrw-forum.de/ausstellungen/asia-pop"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "note": {
+        "de": "Duo Izanami (Guillaume Masson, Marie Ishii); Nachholtermin für den 12.9.2026, Karten behalten Gültigkeit.",
+        "ja": "デュオ・イザナミ（ギヨーム・マッソン、石井まり）出演。2026年9月12日公演の振替で、購入済みチケットは有効。"
+      }
     },
     {
       "id": "chisaii-hamburg-2027",
@@ -3325,7 +3333,7 @@
       "url": "https://djg-dresden.de/event/ikebana-workshop-5/",
       "source": "djg-dresden.de",
       "organizer": "Deutsch-Japanische Gesellschaft Dresden e.V.",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "kokubu-berlin-2027-01",
@@ -3427,8 +3435,8 @@
         "de": "Neue Produktion von Toshiki Okada an der Volksbühne"
       },
       "summary": {
-        "ja": "「Focus Japan」の一環。日常の苦境と政治的な絶望を、ユーモアと批評性で描く新作。2月初演。",
-        "de": "Im Rahmen von „Focus Japan“: humorvoll und gesellschaftskritisch über Alltagsnot und politische Verzweiflung. Premiere im Februar."
+        "de": "Im Rahmen von Focus Japan: Toshiki Okadas erste Inszenierung im Haus am Rosa-Luxemburg-Platz über private Ängste und politische Verzweiflung, mit Till Gedack, Rosa Lembeck, Corey Scott-Gilbert und Julia Windischbauer, Musik von Kazu Uchihashi. Deutsch und Englisch mit Übertiteln, Premiere im Februar.",
+        "ja": "「Focus Japan」の一環。岡田利規がローザ・ルクセンブルク広場の本館で初めて演出する新作で、私的な不安と政治的な絶望を描く。音楽は内橋和久、独英語上演（字幕付き）。2月初演。"
       },
       "start": "2027-02-01",
       "end": "2027-02-28",
@@ -3440,9 +3448,12 @@
       "category": "stage",
       "scale": "medium",
       "japan": 3,
-      "url": "https://www.berlinerfestspiele.de/en/programm/2026/focus-japan",
-      "source": "berlinerfestspiele.de",
-      "last_checked": "2026-12-13"
+      "url": "https://volksbuehne-berlin.de/en/productions/eine-inszenierung-von-toshiki-okada/",
+      "source": "volksbuehne-berlin.de",
+      "last_checked": "2026-12-14",
+      "sources": [
+        "https://www.berlinerfestspiele.de/en/programm/2026/focus-japan"
+      ]
     },
     {
       "id": "sim-koeln-2027",
@@ -3517,7 +3528,7 @@
       "sources": [
         "https://www.spielwarenmesse.de"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "sim-hamburg-2027",
@@ -3777,7 +3788,7 @@
       "sources": [
         "https://ebravo.jp/archives/216711"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "sim-frankfurt-2027",
@@ -3915,7 +3926,7 @@
         "https://www.oav.de/veranstaltungen/deutsch-japanischer-wirtschaftsempfang-2027",
         "https://japan.ahk.de/de/events-veranstaltungen/ahk-event/german-japanese-business-reception-2027"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "hayato-sumino-ndr-elbphilharmonie-2027",
@@ -3931,8 +3942,8 @@
       "end": "2027-02-12",
       "date_status": "confirmed",
       "time": {
-        "ja": "各日20:00〜（19:00からドイツ語による事前解説）",
-        "de": "jeweils 20 Uhr (Einführung 19 Uhr)"
+        "de": "20 Uhr",
+        "ja": "20:00"
       },
       "city": "Hamburg",
       "district": "HafenCity",
@@ -3942,8 +3953,8 @@
       "scale": "medium",
       "japan": 2,
       "price": {
-        "ja": "15〜98ユーロ（完売、当日券が出る場合あり）",
-        "de": "15 bis 98 € (ausverkauft, Restkarten gelegentlich an der Abendkasse)"
+        "de": "15 bis 98 €",
+        "ja": "15〜98ユーロ"
       },
       "url": "https://www.elbphilharmonie.de/en/whats-on/ndr-elbphilharmonie-orchestra-hayato-sumino-alan-gilbert/27845",
       "source": "elbphilharmonie.de",
@@ -3958,7 +3969,7 @@
         "https://ebravo.jp/archives/216711"
       ],
       "status": "sold_out",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "biofach-2027-japan-pavilion",
@@ -3998,7 +4009,7 @@
         "https://www.jetro.go.jp/ext_images/industry/foods/pdf/mihonichi_261111.pdf",
         "https://www.biofach.de"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "kyohei-sorita-polling-2027",
@@ -4324,7 +4335,7 @@
         "Teezeremonie",
         "Humboldt Forum"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "kyohei-sorita-muenchen-2027",
@@ -4520,7 +4531,7 @@
         "Orchester",
         "Tournee"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "jupiter-muenchen-2027",
@@ -4590,7 +4601,7 @@
         "Orchester",
         "Tournee"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "animesy-berlin-2027",
@@ -4797,7 +4808,7 @@
         "https://www.jnto.go.jp/assets/pdf/statistics/market-info/eventschedule_11.pdf",
         "https://www.itb.com"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "kokubu-berlin-2027-03",
@@ -5186,24 +5197,28 @@
       "end": "2027-04-10",
       "date_status": "confirmed",
       "time": {
-        "ja": "10:00〜15:00",
-        "de": "10 bis 15 Uhr"
+        "de": "10 bis 15 Uhr",
+        "ja": "10:00〜15:00"
       },
       "city": "Dresden",
       "district": "Strehlen",
       "venue": "Frauenbildungshaus",
-      "address": "Oskarstraße 1, 01219 Dresden",
+      "address": "Oskarstr. 1, 01219 Dresden",
       "category": "culture",
       "scale": "small",
       "japan": 3,
       "price": {
-        "ja": "80ユーロ（会員65ユーロ、花材費込み）",
-        "de": "80 € (Mitglieder 65 €, inkl. Pflanzenmaterial)"
+        "de": "80 € inkl. Pflanzenmaterial, Mitglieder 65 €",
+        "ja": "80ユーロ（花材込み）、会員65ユーロ"
       },
       "url": "https://djg-dresden.de/event/ikebana-workshop-6/",
       "source": "djg-dresden.de",
       "organizer": "Deutsch-Japanische Gesellschaft Dresden e.V.",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "note": {
+        "de": "Leitung Anna Klukowska-Kahlenberg; 7 Plätze; Anmeldung und Zahlung bis 25.3.2027.",
+        "ja": "講師アンナ・クルコフスカ＝カーレンベルク。定員7名、申込・支払いは2027年3月25日まで。"
+      }
     },
     {
       "id": "hagane-berlin-2027",
@@ -5238,7 +5253,7 @@
       "sources": [
         "https://www.regioactive.de/konzert/hagane-berlin-lido-2027-04-13-8qCTngHG6D"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14"
     },
     {
       "id": "hikaru-kanki-boulez-2027",
@@ -5749,7 +5764,14 @@
       "japan": 3,
       "url": "https://www.visitberlin.de/de/event/attack-titan-symphony-paradis-official-orchestra-concert",
       "source": "visitberlin.de",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "price": {
+        "de": "ab 52 €",
+        "ja": "52ユーロ〜"
+      },
+      "sources": [
+        "https://www.berlin.de/en/tickets/show/attack-on-titan-symphony-from-paradis-the-official-orchestra-concert-ba08d2cc-f979-47ac-8d45-11a1e4c2dd2a/"
+      ]
     },
     {
       "id": "kirschbluetenfest-hamburg-2027",
@@ -6321,6 +6343,788 @@
       "source": "messe-berlin.de",
       "organizer": "Messe Berlin",
       "last_checked": "2026-12-13"
+    },
+    {
+      "id": "koki-nakano-berlin-2027",
+      "title": {
+        "ja": "中野公揮 ライブツアー「Alter Day」ベルリン公演",
+        "de": "Koki Nakano: Alter Day Tour (Colosseum Berlin)"
+      },
+      "summary": {
+        "ja": "河瀨直美やISSEY MIYAKE、名和晃平らとの協働で知られるピアニスト・作曲家の中野公揮が、ポストクラシカルと電子音響を融合したツアー「Alter Day」でベルリンに登場。",
+        "de": "Der Pianist und Komponist Koki Nakano verbindet auf seiner Tour Alter Day moderne Klassik mit ambienten und minimalistischen elektronischen Klängen."
+      },
+      "start": "2027-02-27",
+      "end": "2027-02-27",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00〜",
+        "de": "20 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Prenzlauer Berg",
+      "venue": "Colosseum Berlin",
+      "address": "Gleimstraße 31, 10437 Berlin",
+      "category": "stage",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "29.37ユーロ〜",
+        "de": "ab 29,37 €"
+      },
+      "url": "https://www.berlin.de/tickets/konzerte/koki-nakano-praesentiert-von-radioeins/2027-02-27-koki-nakano-31eefa5b-ac95-4761-bd63-7a8b84e0949f/",
+      "source": "berlin.de",
+      "organizer": "präsentiert von Radioeins",
+      "tags": [
+        "Klavier",
+        "Neoklassik",
+        "Elektronik"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "junyan-chen-boulez-2027",
+      "title": {
+        "ja": "ジュンヤン・チェン ピアノ・リサイタル（田中カレンのエチュードほか）",
+        "de": "Junyan Chen: Klavierwerke von Chin, Corea, Tanaka und Rachmaninow"
+      },
+      "summary": {
+        "ja": "ピアニストのジュンヤン・チェンが、田中カレンとウンスク・チンのエチュード、チック・コリア、ラフマニノフを演奏。",
+        "de": "Die Pianistin Junyan Chen spielt Etüden von Karen Tanaka und Unsuk Chin, Chick Coreas Children's Songs mit eigenen Improvisationen sowie Rachmaninows Études-tableaux und Zweite Sonate."
+      },
+      "start": "2027-04-21",
+      "end": "2027-04-21",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:30〜",
+        "de": "19:30 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Mitte",
+      "venue": "Pierre Boulez Saal",
+      "address": "Französische Straße 33d, 10117 Berlin",
+      "category": "stage",
+      "scale": "small",
+      "japan": 1,
+      "price": {
+        "ja": "10〜45ユーロ",
+        "de": "10 bis 45 €"
+      },
+      "url": "https://www.boulezsaal.de/en/event/junyan-chen-769759",
+      "source": "boulezsaal.de",
+      "organizer": "Pierre Boulez Saal",
+      "tags": [
+        "Klavier",
+        "Karen Tanaka"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "spirit-of-nippon-sinsheim",
+      "title": {
+        "ja": "特別展「The Spirit of Nippon」日本の自動車文化（ジンスハイム技術博物館）",
+        "de": "The Spirit of Nippon: Japanische Automobilkultur im Technik Museum Sinsheim"
+      },
+      "summary": {
+        "ja": "日産スカイラインGT-R R34やマツダRX-7など約30台で、クラシックからJDM・チューニング、モータースポーツまで日本の車文化を紹介する特別展。",
+        "de": "Sonderausstellung mit rund 30 japanischen Fahrzeugen von Klassikern über JDM und Tuning bis Motorsport, darunter Nissan Skyline R34 GT-R, Mazda RX-7 und McLaren-Honda."
+      },
+      "start": "2026-10-24",
+      "end": "2028-09-10",
+      "date_status": "confirmed",
+      "city": "Sinsheim",
+      "venue": "Technik Museum Sinsheim, Halle 3",
+      "category": "culture",
+      "scale": "medium",
+      "japan": 3,
+      "price": {
+        "ja": "博物館入場料に含む",
+        "de": "im regulären Museumseintritt enthalten"
+      },
+      "url": "https://www.japan.travel/de/de/news/the-spirit-of-nippon-neue-sonderausstellung-des-technik-museum-sinsheim-zeigt-die-vielfalt-japanischer-automobilkultur/",
+      "source": "japan.travel",
+      "organizer": "Technik Museum Sinsheim",
+      "tags": [
+        "Auto",
+        "Ausstellung",
+        "JDM"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "waseda-symphony-braunschweig-2027",
+      "title": {
+        "ja": "早稲田大学交響楽団 ヨーロッパ公演（林英哲、英哲風雲の会）ブラウンシュヴァイク",
+        "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Braunschweig)"
+      },
+      "summary": {
+        "ja": "早稲田大学交響楽団が寺岡清高の指揮で、和太鼓の林英哲と英哲風雲の会を迎えて欧州ツアー公演を行う。",
+        "de": "Das Studierendenorchester der Waseda-Universität spielt unter Kiyotaka Teraoka mit Taiko-Solist Eitetsu Hayashi und seinem Ensemble mit Walton, Christian Josts Sieben Samurai: Five Shadows of Time und Holsts Die Planeten."
+      },
+      "start": "2027-03-12",
+      "end": "2027-03-12",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00",
+        "de": "20 Uhr"
+      },
+      "city": "Braunschweig",
+      "venue": "Staatstheater Braunschweig, Großes Haus",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://staatstheater-braunschweig.de/produktion/4-meisterkonzert-2627",
+      "source": "staatstheater-braunschweig.de",
+      "organizer": "Meisterkonzerte Braunschweig im Staatstheater",
+      "tags": [
+        "Taiko",
+        "Orchester",
+        "Tournee"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "waseda-symphony-wiesbaden-2027",
+      "title": {
+        "ja": "早稲田大学交響楽団 ヨーロッパ公演（林英哲、英哲風雲の会）ヴィースバーデン",
+        "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Wiesbaden)"
+      },
+      "summary": {
+        "ja": "早稲田大学交響楽団が寺岡清高の指揮で、和太鼓の林英哲と英哲風雲の会を迎えて欧州ツアー公演を行う。",
+        "de": "Das Studierendenorchester der Waseda-Universität spielt unter Kiyotaka Teraoka mit Taiko-Solist Eitetsu Hayashi und seinem Ensemble im Meisterkonzert 'Pulse of Japan'."
+      },
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00",
+        "de": "19 Uhr"
+      },
+      "city": "Wiesbaden",
+      "venue": "Kurhaus Wiesbaden",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.wiesbaden.de/en/kultur/kultur-erleben/musik/meisterkonzerte",
+      "source": "wiesbaden.de",
+      "organizer": "Meisterkonzerte Wiesbaden",
+      "tags": [
+        "Taiko",
+        "Orchester",
+        "Tournee"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "waseda-symphony-frankfurt-2027",
+      "title": {
+        "ja": "早稲田大学交響楽団 ヨーロッパ公演（林英哲、英哲風雲の会）フランクフルト",
+        "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Frankfurt am Main)"
+      },
+      "summary": {
+        "ja": "早稲田大学交響楽団が寺岡清高の指揮で、和太鼓の林英哲と英哲風雲の会を迎えて欧州ツアー公演を行う。",
+        "de": "Das Studierendenorchester der Waseda-Universität spielt unter Kiyotaka Teraoka mit Taiko-Solist Eitetsu Hayashi und seinem Ensemble mit Takemitsus Lanterns on Blue Waters, Christian Josts Sieben Samurai und Holsts Die Planeten."
+      },
+      "start": "2027-03-15",
+      "end": "2027-03-15",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00",
+        "de": "20 Uhr"
+      },
+      "city": "Frankfurt am Main",
+      "venue": "Alte Oper Frankfurt, Großer Saal",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "price": {
+        "ja": "30.80〜80.80ユーロ",
+        "de": "30,80 bis 80,80 €"
+      },
+      "url": "https://www.alteoper.de/de/programm/waseda-symphony-orchestra-tokyo/19011",
+      "source": "alteoper.de",
+      "organizer": "Pro Arte Frankfurt GmbH & Co. KG",
+      "tags": [
+        "Taiko",
+        "Orchester",
+        "Tournee"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "waseda-symphony-stuttgart-2027",
+      "title": {
+        "ja": "早稲田大学交響楽団 ヨーロッパ公演（林英哲、英哲風雲の会）シュトゥットガルト",
+        "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Stuttgart)"
+      },
+      "summary": {
+        "ja": "早稲田大学交響楽団が寺岡清高の指揮で、和太鼓の林英哲と英哲風雲の会を迎えて欧州ツアー公演を行う。",
+        "de": "Das Studierendenorchester der Waseda-Universität spielt unter Kiyotaka Teraoka mit Taiko-Solist Eitetsu Hayashi und seinem Ensemble mit Dvořáks Heldenlied, Christian Josts Sieben Samurai und Holsts Die Planeten."
+      },
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:30",
+        "de": "19:30 Uhr"
+      },
+      "city": "Stuttgart",
+      "venue": "Liederhalle Stuttgart, Beethoven-Saal",
+      "address": "Berliner Platz 3, 70174 Stuttgart",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.stuttgart-tourist.de/en/e-wasedy-symphony-orchestra-tokyo",
+      "source": "stuttgart-tourist.de",
+      "tags": [
+        "Taiko",
+        "Orchester",
+        "Tournee"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "hayato-sumino-wiesbaden-2027",
+      "title": {
+        "ja": "角野隼斗＆ヴュルテンベルク室内管弦楽団「Bach and Beyond」（ヴィースバーデン）",
+        "de": "Hayato Sumino und das Württembergische Kammerorchester Heilbronn: Bach and Beyond (Wiesbaden)"
+      },
+      "summary": {
+        "ja": "ピアニスト角野隼斗がヴュルテンベルク室内管弦楽団と共演し、バッハを軸にしたプログラムをクアハウスで披露する。",
+        "de": "Der japanische Pianist Hayato Sumino spielt mit dem Württembergischen Kammerorchester Heilbronn ein Programm rund um Bach im Kurhaus."
+      },
+      "start": "2027-05-26",
+      "end": "2027-05-26",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:30",
+        "de": "19:30 Uhr"
+      },
+      "city": "Wiesbaden",
+      "venue": "Kurhaus Wiesbaden",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.wiesbaden.de/en/kultur/kultur-erleben/musik/meisterkonzerte",
+      "source": "wiesbaden.de",
+      "organizer": "Meisterkonzerte Wiesbaden",
+      "tags": [
+        "Klavier",
+        "Meisterkonzerte"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "djg-augsburg-shinnenkai-2027",
+      "title": {
+        "ja": "アウクスブルク・シュヴァーベン独日協会 新年会2027",
+        "de": "Shinnenkai 2027 der DJG in Augsburg und Schwaben"
+      },
+      "summary": {
+        "ja": "レストラン万葉の和食ビュッフェや音楽、恒例の鏡開きで新年を祝う独日協会の新年会。",
+        "de": "Neujahrsempfang mit japanischem Buffet des Restaurants Manyo, Musik und dem traditionellen Öffnen eines Sakefasses (Kagami-biraki)."
+      },
+      "start": "2027-01-19",
+      "end": "2027-01-19",
+      "date_status": "confirmed",
+      "city": "Stadtbergen",
+      "venue": "Bürgersaal Stadtbergen",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.djg-augsburg.de/shinnenkai/",
+      "source": "djg-augsburg.de",
+      "organizer": "Deutsch-Japanische Gesellschaft in Augsburg und Schwaben e.V.",
+      "tags": [
+        "Neujahr",
+        "Sake",
+        "Kagami-biraki"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "dsk-cup-go-muelheim-2026",
+      "title": {
+        "ja": "第4回DSKカップ 囲碁大会（ミュールハイム・アン・デア・ルール）",
+        "de": "4. DSK Cup 2026: Go-Turnier in Mülheim an der Ruhr"
+      },
+      "summary": {
+        "ja": "DenkSportKultur囲碁シリーズ2026の一戦として、4局戦の1日囲碁大会を開催。",
+        "de": "Eintägiges Go-Turnier mit vier Runden als Teil der DenkSportKultur Go-Serie 2026."
+      },
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "10:00〜18:00",
+        "de": "10 bis 18 Uhr"
+      },
+      "city": "Mülheim an der Ruhr",
+      "venue": "vier.zentrale, Kunst- und Projektraum",
+      "address": "Leineweberstr. 15-17, 45468 Mülheim an der Ruhr",
+      "category": "culture",
+      "scale": "small",
+      "japan": 1,
+      "price": {
+        "ja": "参加費10ユーロ（子ども5ユーロ）",
+        "de": "Startgeld 10 €, Kinder 5 €"
+      },
+      "url": "https://www.solarsiedlung.org/dsk/Ausschreibung/Ausschreibung_en/ausschreibung_en.html",
+      "source": "solarsiedlung.org",
+      "organizer": "SportKultur2025 / DenkSportKultur",
+      "tags": [
+        "Go",
+        "Turnier"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "fruehlingsfest-augsburg-2027",
+      "title": {
+        "ja": "第20回 日本の春祭り（アウクスブルク植物園）",
+        "de": "20. Japanisches Frühlingsfest im Botanischen Garten Augsburg"
+      },
+      "summary": {
+        "ja": "アウクスブルク独日協会の創立30周年を記念する第20回春祭り。書道、生け花、太鼓、陶芸、武道、どら焼きなど。",
+        "de": "Jubiläumsausgabe des Japanischen Frühlingsfests zum 30-jährigen Bestehen der DJG Augsburg, bisher mit Kalligrafie, Ikebana, Taiko, Töpfern, Kampfkunst und Dorayaki."
+      },
+      "start": "2027-05-09",
+      "end": "2027-05-09",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "10:00〜17:00",
+        "de": "10 bis 17 Uhr"
+      },
+      "city": "Augsburg",
+      "district": "Göggingen",
+      "venue": "Botanischer Garten Augsburg",
+      "address": "Dr.-Ziegenspeck-Weg 10, 86161 Augsburg",
+      "category": "culture",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.djg-augsburg.de/events/japanisches-fruehlingsfest-2027/",
+      "source": "djg-augsburg.de",
+      "organizer": "Deutsch-Japanische Gesellschaft in Augsburg und Schwaben e.V.",
+      "tags": [
+        "Hanami",
+        "Frühlingsfest",
+        "DJG"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "kaiho-lenbachhaus-2027-ausstellung",
+      "title": {
+        "ja": "解放：1945年以降の日本の女性アーティスト（レンバッハハウス）",
+        "de": "Kaihō. Japanische Künstlerinnen nach 1945"
+      },
+      "summary": {
+        "ja": "戦後日本の女性アーティスト39人による120点以上を紹介する大規模展。ルクセンブルク現代美術館、レンバッハハウス、ビルバオ・グッゲンハイムの共同企画。",
+        "de": "Große Überblicksschau mit über 120 Werken von 39 japanischen Künstlerinnen seit 1945, eine Kooperation von Mudam Luxembourg, Lenbachhaus und Guggenheim Bilbao."
+      },
+      "start": "2027-03-20",
+      "end": "2027-09-05",
+      "date_status": "confirmed",
+      "city": "München",
+      "district": "Maxvorstadt",
+      "venue": "Lenbachhaus (Städtische Galerie im Lenbachhaus)",
+      "address": "Luisenstraße 33, 80333 München",
+      "category": "art",
+      "scale": "major",
+      "japan": 3,
+      "url": "https://www.e-flux.com/announcements/6783909/kaih-japanese-women-artists-after-1945",
+      "source": "e-flux.com (Ankündigung von Mudam Luxembourg)",
+      "organizer": "Lenbachhaus München in Kooperation mit Mudam Luxembourg und Guggenheim Museum Bilbao",
+      "tags": [
+        "Ausstellung",
+        "Gegenwartskunst",
+        "Künstlerinnen"
+      ],
+      "sources": [
+        "https://www.mudam.com/whats-on/exhibitions/japanese-women-artists-after-1945"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "jlpt-berlin-2027-07",
+      "title": {
+        "ja": "日本語能力試験 JLPT（2027年7月・ベルリン）",
+        "de": "Japanisch-Sprachtest JLPT (Juli 2027)"
+      },
+      "summary": {
+        "ja": "JDZBで実施される日本語能力試験の夏季試験。申込は2027年3月初めから、定員あり。",
+        "de": "Sommertermin des Japanese-Language Proficiency Test am JDZB; Anmeldung ab Anfang März 2027, Plätze begrenzt."
+      },
+      "start": "2027-07-04",
+      "end": "2027-07-04",
+      "date_status": "confirmed",
+      "city": "Berlin",
+      "district": "Dahlem",
+      "venue": "Japanisch-Deutsches Zentrum Berlin (JDZB)",
+      "address": "Saargemünder Str. 2, 14195 Berlin",
+      "category": "community",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://jdzb.de/de/Japanischkurse/japanisch-sprachpruefung-jlpt",
+      "source": "jdzb.de",
+      "organizer": "Japanisch-Deutsches Zentrum Berlin",
+      "tags": [
+        "JLPT",
+        "Sprachprüfung"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "jlpt-berlin-2027-12",
+      "title": {
+        "ja": "日本語能力試験 JLPT（2027年12月・ベルリン）",
+        "de": "Japanisch-Sprachtest JLPT (Dezember 2027)"
+      },
+      "summary": {
+        "ja": "JDZBで実施される日本語能力試験の冬季試験。申込は2027年8月末または9月から。",
+        "de": "Wintertermin des Japanese-Language Proficiency Test am JDZB; Anmeldung ab Ende August bzw. September 2027."
+      },
+      "start": "2027-12-05",
+      "end": "2027-12-05",
+      "date_status": "confirmed",
+      "city": "Berlin",
+      "district": "Dahlem",
+      "venue": "Japanisch-Deutsches Zentrum Berlin (JDZB)",
+      "address": "Saargemünder Str. 2, 14195 Berlin",
+      "category": "community",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://jdzb.de/de/Japanischkurse/japanisch-sprachpruefung-jlpt",
+      "source": "jdzb.de",
+      "organizer": "Japanisch-Deutsches Zentrum Berlin",
+      "tags": [
+        "JLPT",
+        "Sprachprüfung"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "ongaku-matsuri-2027-01",
+      "title": {
+        "ja": "Ongaku Matsuri（音楽祭り）：アニメディスコ付きJミュージック・イベント",
+        "de": "Ongaku Matsuri: J-Music-Event mit Anime-Disco"
+      },
+      "summary": {
+        "ja": "アニメ・マンガ・Jミュージック好きが集うベルリンのファンイベント。昼はステージや物販、カフェ、夜はアニメディスコで盛り上がる。",
+        "de": "Berliner Fanveranstaltung für Anime-, Manga- und J-Music-Fans mit Bühnenprogramm, Händlern und Café am Nachmittag und Anime-Disco am Abend."
+      },
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "13:00〜（アニメディスコは19:00〜）",
+        "de": "ab 13 Uhr, Anime-Disco ab 19 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Reinickendorf (Märkisches Viertel)",
+      "venue": "Fontane-Haus",
+      "address": "Wilhelmsruher Damm 142c, 13439 Berlin",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 3,
+      "price": {
+        "ja": "12ユーロ（運営協力費）",
+        "de": "12 € (Unkostenbeitrag)"
+      },
+      "url": "https://ongakumatsuri.de/",
+      "source": "ongakumatsuri.de",
+      "organizer": "Ongaku Matsuri (nichtkommerzielle Fanveranstaltung)",
+      "tags": [
+        "Anime",
+        "J-Music",
+        "Disco",
+        "Fanevent"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "jcc-kalligrafie-weihnachten-2026",
+      "title": {
+        "ja": "ジャパニーズ・カルチャー・クラブ：クリスマス特別書道ワークショップ",
+        "de": "Japanese Culture Club: Calligraphy Christmas Special"
+      },
+      "summary": {
+        "ja": "ジャパニーズ・カルチャー・クラブによる、クリスマス仕様の特別書道ワークショップ。",
+        "de": "Weihnachtliche Sonderausgabe des Kalligrafie-Workshops des Japanese Culture Club im Shumei Berlin Center."
+      },
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "13:00",
+        "de": "13 Uhr"
+      },
+      "city": "Berlin",
+      "district": "Charlottenburg-Wilmersdorf (Westend)",
+      "venue": "Shumei Berlin Center",
+      "address": "Kaiserdamm 113, 14057 Berlin",
+      "category": "culture",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "10ユーロ",
+        "de": "10 €"
+      },
+      "url": "https://meetup.com/de-DE/meetup-group-pyGrxiTS",
+      "source": "meetup.com",
+      "organizer": "Japanese Culture Club (Meetup-Gruppe, Berlin)",
+      "tags": [
+        "Shodo",
+        "Kalligrafie",
+        "Workshop",
+        "Weihnachten"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "tokyo-pavillon-e-world-2027",
+      "title": {
+        "ja": "E-world energy & water 2027 東京パビリオン",
+        "de": "Tokio-Pavillon auf der E-world energy & water 2027"
+      },
+      "summary": {
+        "ja": "東京都の中小企業約10社が環境・エネルギー分野の製品や技術を共同ブースで紹介する。",
+        "de": "Rund zehn mittelständische Unternehmen aus Tokio zeigen am Gemeinschaftsstand der Stadt Tokio Umwelt- und Energietechnik."
+      },
+      "start": "2027-02-16",
+      "end": "2027-02-18",
+      "date_status": "confirmed",
+      "city": "Essen",
+      "venue": "Messe Essen",
+      "category": "business",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/06/2026060212",
+      "source": "metro.tokyo.lg.jp",
+      "organizer": "Tokyo Metropolitan Government (Bureau of Industrial and Labor Affairs), Durchführung Deloitte Tohmatsu",
+      "tags": [
+        "Messe",
+        "Energie",
+        "Tokio"
+      ],
+      "sources": [
+        "https://www.deloitte.com/jp/ja/Industries/government-public/information/e-world-energy-and-water-2027.html",
+        "https://www.metro.tokyo.lg.jp/information/press/2026/01/2026012714"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "japan-saga-of-a-nation-leverkusen-2027",
+      "title": {
+        "ja": "語りと箏で綴る日本の歴史「JAPAN: The Saga of a Nation」（レバークーゼン公演）",
+        "de": "JAPAN: The Saga of a Nation (Leverkusen)"
+      },
+      "summary": {
+        "ja": "語り手と箏の生演奏、映像投影で日本の歴史をたどる75分の舞台朗読公演（12歳以上推奨）。",
+        "de": "Inszenierte Live-Erzählung durch die Epochen der japanischen Geschichte mit Koto-Livemusik und Projektionen, 75 Minuten ohne Pause, empfohlen ab 12 Jahren."
+      },
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "15:00",
+        "de": "15 Uhr"
+      },
+      "city": "Leverkusen",
+      "district": "Wiesdorf",
+      "venue": "Erholungshaus Bayer",
+      "address": "Nobelstraße 37, 51373 Leverkusen",
+      "category": "stage",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "29ユーロから",
+        "de": "ab 29 €"
+      },
+      "url": "https://www.dreamlight-labs.com/en/concert/6af456714e89d747df6785ce",
+      "source": "dreamlight-labs.com",
+      "organizer": "Dreamlight Labs GmbH",
+      "tags": [
+        "Koto",
+        "Geschichte",
+        "Erzählung"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "japan-saga-of-a-nation-saarbruecken-2027",
+      "title": {
+        "ja": "語りと箏で綴る日本の歴史「JAPAN: The Saga of a Nation」（ザールブリュッケン公演）",
+        "de": "JAPAN: The Saga of a Nation (Saarbrücken)"
+      },
+      "summary": {
+        "ja": "語り手と箏の生演奏、映像投影で日本の歴史をたどる75分の舞台朗読公演（12歳以上推奨）。",
+        "de": "Inszenierte Live-Erzählung durch die Epochen der japanischen Geschichte mit Koto-Livemusik und Projektionen, 75 Minuten ohne Pause, empfohlen ab 12 Jahren."
+      },
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "15:00",
+        "de": "15 Uhr"
+      },
+      "city": "Saarbrücken",
+      "venue": "Congresshalle Saarbrücken (East Hall)",
+      "address": "Hafenstraße 12, 66111 Saarbrücken",
+      "category": "stage",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "34ユーロから",
+        "de": "ab 34 €"
+      },
+      "url": "https://www.dreamlight-labs.com/en/concert/6a04a9e73a6a78fce13b1b5e",
+      "source": "dreamlight-labs.com",
+      "organizer": "Dreamlight Labs GmbH",
+      "tags": [
+        "Koto",
+        "Geschichte",
+        "Erzählung"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "japan-saga-of-a-nation-muenchen-2027",
+      "title": {
+        "ja": "語りと箏で綴る日本の歴史「JAPAN: The Saga of a Nation」（ミュンヘン公演）",
+        "de": "JAPAN: The Saga of a Nation (München)"
+      },
+      "summary": {
+        "ja": "語り手と箏の生演奏、映像投影で日本の歴史をたどる75分の舞台朗読公演（12歳以上推奨）。",
+        "de": "Inszenierte Live-Erzählung durch die Epochen der japanischen Geschichte mit Koto-Livemusik und Projektionen, 75 Minuten ohne Pause, empfohlen ab 12 Jahren."
+      },
+      "start": "2027-05-09",
+      "end": "2027-05-09",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "14:00",
+        "de": "14 Uhr"
+      },
+      "city": "München",
+      "district": "Altstadt",
+      "venue": "Münchner Künstlerhaus",
+      "address": "Lenbachplatz 8, 80333 München",
+      "category": "stage",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "30ユーロから",
+        "de": "ab 30 €"
+      },
+      "url": "https://www.dreamlight-labs.com/en/concert/6ae48c5503cd227578f1b1cf",
+      "source": "dreamlight-labs.com",
+      "organizer": "Dreamlight Labs GmbH",
+      "tags": [
+        "Koto",
+        "Geschichte",
+        "Erzählung"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "anime-legends-concert-tour-2027",
+      "title": {
+        "ja": "アニメ・レジェンズ・コンサート（Tribute to Anime）ドイツツアー 2026/27",
+        "de": "ANIME LEGENDS CONCERT (Tribute to Anime): Deutschland-Tour 2026/2027"
+      },
+      "summary": {
+        "de": "Anime-Song-Abende (Tribute-Format ohne japanische Mitwirkende) in wechselnder Besetzung, rund 70 Minuten, in 23 Terminen: Nürnberg, Stuttgart, Frankfurt am Main, Münster, Leverkusen, Leipzig, Dresden, Hamburg, Düsseldorf, Karlsruhe, Bremen, Hannover, Dortmund, München, Freiburg, Mannheim, Köln, Kiel, Berlin, Lübeck, Essen und Aschaffenburg.",
+        "ja": "ピアノ・バイオリン・ボーカルやバンド編成でアニメソングを演奏する約70分のトリビュート公演。ニュルンベルク、シュトゥットガルト、フランクフルト、ミュンスター、レバークーゼン、ライプツィヒ、ドレスデン、ハンブルク、デュッセルドルフ、カールスルーエ、ブレーメン、ハノーファー、ドルトムント、ミュンヘン、フライブルク、マンハイム、ケルン、キール、ベルリン、リューベック、エッセン、アシャッフェンブルクの23公演。"
+      },
+      "start": "2026-12-19",
+      "end": "2027-12-03",
+      "date_status": "confirmed",
+      "city": "Deutschlandweit",
+      "venue": "Verschiedene Spielorte",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 1,
+      "price": {
+        "ja": "26〜35ユーロから",
+        "de": "ab 26 bis 35 €"
+      },
+      "url": "https://www.dreamlight-labs.com/en/concerts/67f7b2195ec94c2e5681ab86",
+      "source": "dreamlight-labs.com",
+      "organizer": "Dreamlight Labs GmbH",
+      "tags": [
+        "Anime-Songs",
+        "Tour"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "anime-legends-concert-berlin-2027",
+      "title": {
+        "ja": "アニメ・レジェンズ・コンサート ベルリン公演",
+        "de": "ANIME LEGENDS CONCERT (Tribute to Anime) in Berlin"
+      },
+      "summary": {
+        "ja": "ファン投票で選ばれたアニメソング15曲をライブバンドが演奏する約70分のコンサート。",
+        "de": "Liveband spielt 15 Anime-Songs, deren Auswahl die Fans per Voting bestimmen, rund 70 Minuten."
+      },
+      "start": "2027-06-12",
+      "end": "2027-06-12",
+      "date_status": "confirmed",
+      "city": "Berlin",
+      "district": "Schöneberg",
+      "venue": "Urania Berlin, Humboldtsaal",
+      "address": "An der Urania 17, 10787 Berlin",
+      "category": "pop",
+      "scale": "small",
+      "japan": 1,
+      "price": {
+        "ja": "29ユーロから",
+        "de": "ab 29 €"
+      },
+      "url": "https://www.dreamlight-labs.com/en/concerts/67f7b2195ec94c2e5681ab86",
+      "source": "dreamlight-labs.com",
+      "organizer": "Dreamlight Labs GmbH",
+      "tags": [
+        "Anime-Songs"
+      ],
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "animesy-hamburg-2027",
+      "title": {
+        "ja": "ジ・アニメシー アニメ・シンフォニー・オーケストラ（ハンブルク公演）",
+        "de": "The Animesy: The Anime Symphony Orchestra in Hamburg"
+      },
+      "summary": {
+        "ja": "ラウル・グリューナイス指揮のオーケストラが『BLEACH』『ジョジョ』、ジブリ作品などのアニメ音楽を演奏。",
+        "de": "Sinfonieorchester unter Raoul Grüneis spielt Soundtracks aus Bleach, JoJo's Bizarre Adventure, Studio Ghibli, My Hero Academia, Dragon Ball Z und mehr."
+      },
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:30",
+        "de": "19:30 Uhr"
+      },
+      "city": "Hamburg",
+      "district": "Neustadt",
+      "venue": "Laeiszhalle, Großer Saal",
+      "address": "Johannes-Brahms-Platz, 20355 Hamburg",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 1,
+      "price": {
+        "ja": "10〜72ユーロ",
+        "de": "10 bis 72 €"
+      },
+      "url": "https://www.elbphilharmonie.de/en/whats-on/the-animesy-orchester/28872",
+      "source": "elbphilharmonie.de",
+      "organizer": "Suner Music Productions GmbH",
+      "tags": [
+        "Anime",
+        "Orchester"
+      ],
+      "last_checked": "2026-12-14"
     }
   ],
   "radar": [
@@ -6338,7 +7142,8 @@
       "category": "market",
       "japan": 3,
       "expected": "2027-02",
-      "url": "https://www.visitberlin.de/de/event/24-japanmarkt-berlin"
+      "url": "https://www.visitberlin.de/de/event/24-japanmarkt-berlin",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "mangafest-2027",
@@ -6347,30 +7152,15 @@
         "de": "Mangafest 2027 im Europa-Center"
       },
       "hint": {
-        "ja": "2027年に第4回開催予定。日程未定。",
-        "de": "Vierte Ausgabe 2027 angekündigt, Termin offen."
+        "ja": "出展者Hanabiraによると、第4回マンガフェスト（Modern Graphics主催）は2027年2月27日10:00〜18:00、オイローパ・センターで入場無料。主催者による確認待ち。",
+        "de": "Laut Aussteller Hanabira: 4. Manga-Fest von Modern Graphics am 27.02.2027, 10 bis 18 Uhr, Europa-Center, Eintritt frei. Bestätigung durch Modern Graphics oder Europa-Center steht aus."
       },
       "city": "Berlin",
       "category": "pop",
       "japan": 2,
-      "expected": "2027",
-      "url": "https://www.berlin.de/en/events/9485209-2842498-mangafest.en.html"
-    },
-    {
-      "id": "jlpt-2027",
-      "title": {
-        "ja": "日本語能力試験（JLPT）2027",
-        "de": "Japanisch-Sprachtest JLPT 2027"
-      },
-      "hint": {
-        "ja": "ベルリンではJDZBで実施。2026年12月は6日に実施。2027年の日程と申込期間は要確認。",
-        "de": "In Berlin am JDZB, zuletzt am 6. Dezember 2026. Termine und Anmeldefristen 2027 prüfen."
-      },
-      "city": "Berlin",
-      "category": "community",
-      "japan": 3,
-      "expected": "2027",
-      "url": "https://jdzb.de/en/node/71536"
+      "expected": "2027-02",
+      "url": "https://www.berlin.de/en/events/9485209-2842498-mangafest.en.html",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "wirtschaftstag-japan-2027",
@@ -6386,7 +7176,8 @@
       "category": "business",
       "japan": 3,
       "expected": "2027-05",
-      "url": "https://nrwglobalbusiness.com/about-us/japan-business-day"
+      "url": "https://nrwglobalbusiness.com/about-us/japan-business-day",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "japanfest-muenchen-2027",
@@ -6401,8 +7192,9 @@
       "city": "München",
       "category": "culture",
       "japan": 3,
-      "expected": "2027",
-      "url": "https://www.muenchen.de/veranstaltungen/freizeit/brauchtum/japanfest-fernoestliche-kultur-im-englischen-garten"
+      "expected": "2027-07",
+      "url": "https://www.muenchen.de/veranstaltungen/freizeit/brauchtum/japanfest-fernoestliche-kultur-im-englischen-garten",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "lange-nacht-museen-tee-2027",
@@ -6450,7 +7242,8 @@
       "category": "community",
       "japan": 3,
       "expected": "2027-03",
-      "url": "https://jdzb.de/de/veranstaltungen/open-monday-jdzb"
+      "url": "https://jdzb.de/de/veranstaltungen/open-monday-jdzb",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "berliner-kranich-2027",
@@ -6482,7 +7275,8 @@
       "category": "culture",
       "japan": 3,
       "expected": "2027-09",
-      "url": "https://dkenb.de/kalender/"
+      "url": "https://dkenb.de/kalender/",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "yakitori-riichi-open-2027",
@@ -6523,14 +7317,15 @@
         "de": "Berlin Ramen Festival 2027"
       },
       "hint": {
-        "ja": "ベルリン・ラーメン・ソサエティ主催のラーメン祭り。2026年は10月開催とみられる。",
-        "de": "Ramen-Festival der Berlin Ramen Society; Ausgabe BRF26 lief laut rausgegangen im Oktober 2026."
+        "ja": "Berlin Ramen Societyが公式サイトで「Berlin Ramen Festival 2027年9月 Vol.5」を告知。日程と会場は未定。",
+        "de": "Berlin Ramen Society kündigt auf der eigenen Website 'Berlin Ramen Festival Sept. 2027, Vol. 5' an; Tag und Ort noch offen."
       },
       "city": "Berlin",
       "category": "food",
       "japan": 3,
       "expected": "2027-09",
-      "url": "https://rausgegangen.de/en/organizations/berlin-ramen-society/"
+      "url": "https://berlinramensociety.de/",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "japan-tag-aachen-2027",
@@ -6572,13 +7367,14 @@
       },
       "hint": {
         "ja": "2026年はジェトロ出品支援と千葉県ブースあり。2027年（11月15〜18日）の日本出展は未発表。",
-        "de": "2026 gab es eine JETRO-Ausstellerförderung und einen Stand der Präfektur Chiba. Für die MEDICA 2027 (15. bis 18.11.) noch nichts angekündigt."
+        "de": "2026 gab es eine JETRO-Ausstellerförderung und einen Stand der Präfektur Chiba; die Präfektur Fukushima zeigt im Rahmen ihrer Partnerschaft mit NRW regelmäßig Medizintechnik auf MEDICA/COMPAMED (2025 sechs Firmen). Für MEDICA und COMPAMED 2027 (15. bis 18.11.) noch nichts angekündigt."
       },
       "city": "Düsseldorf",
       "category": "business",
       "japan": 3,
       "expected": "2027-11",
-      "url": "https://www.jetro.go.jp/events/odc/ff058896a19abdeb.html"
+      "url": "https://www.jetro.go.jp/events/odc/ff058896a19abdeb.html",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "anuga-japan-2027",
@@ -6597,22 +7393,6 @@
       "url": "https://www.anuga.com"
     },
     {
-      "id": "kaiho-lenbachhaus-2027",
-      "title": {
-        "ja": "「解放」1945年以後の日本の女性アーティスト（レンバッハハウス）",
-        "de": "Kaihō. Japanische Künstlerinnen nach 1945 (Lenbachhaus)"
-      },
-      "hint": {
-        "ja": "39人の日本人女性作家、120点超。ルクセンブルクのMudam（2027年2月14日まで）からの巡回。in-muenchen.deでは2027年3月20日〜9月5日。",
-        "de": "39 Künstlerinnen, über 120 Werke; Kooperation Mudam Luxembourg, Lenbachhaus, Guggenheim Bilbao. Laut in-muenchen.de 20.03. bis 05.09.2027, auf lenbachhaus.de noch nicht mit Titel bestätigt."
-      },
-      "city": "München",
-      "category": "art",
-      "japan": 3,
-      "expected": "2027-03",
-      "url": "https://www.mudam.com/whats-on/exhibitions/japanese-women-artists-after-1945"
-    },
-    {
       "id": "kirschbluetenfest-hannover-2027",
       "title": {
         "ja": "ハノーファー桜祭り 2027（広島の森）",
@@ -6626,7 +7406,8 @@
       "category": "culture",
       "japan": 3,
       "expected": "2027-04",
-      "url": "https://www.hannover.de/Service/Presse-Medien/Landeshauptstadt-Hannover/Meldungsarchiv-f%C3%BCr-das-Jahr-2025/Hannover-feiert-Kirschbl%C3%BCtenfest-am-27.-April"
+      "url": "https://www.hannover.de/Service/Presse-Medien/Landeshauptstadt-Hannover/Meldungsarchiv-f%C3%BCr-das-Jahr-2025/Hannover-feiert-Kirschbl%C3%BCtenfest-am-27.-April",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "hanami-bad-langensalza-2027",
@@ -6706,7 +7487,8 @@
       "category": "pop",
       "japan": 3,
       "expected": "2027-07",
-      "url": "https://hehn.fujiikaze.com/pwt/en/"
+      "url": "https://hehn.fujiikaze.com/pwt/en/",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "wednesday-campanella-berlin-2027",
@@ -6722,7 +7504,8 @@
       "category": "pop",
       "japan": 3,
       "expected": "2027-04",
-      "url": "https://events.musicofourdesire.com/events/Berlin/genre/j-pop"
+      "url": "https://events.musicofourdesire.com/events/Berlin/genre/j-pop",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "zenbu-kimi-no-sei-da-berlin-2027",
@@ -6738,7 +7521,8 @@
       "category": "pop",
       "japan": 3,
       "expected": "2027-05",
-      "url": "https://events.musicofourdesire.com/event/rwpu-zenbu-kimi-no-sei-da-concert-berlin-germany"
+      "url": "https://events.musicofourdesire.com/event/rwpu-zenbu-kimi-no-sei-da-concert-berlin-germany",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "yumekai-2027",
@@ -6747,14 +7531,15 @@
         "de": "YumeKai 2027 (Memmingen)"
       },
       "hint": {
-        "ja": "2027年8月21・22日にメミンゲンで開催予定。会場は未発表。",
-        "de": "Angekündigt für 21. und 22. August 2027 in Memmingen, Spielort noch nicht veröffentlicht."
+        "ja": "2027年8月21・22日にメミンゲンで開催予定。会場はmessen.deによるとメミンゲン市民会館（Stadthalle）だが、主催者未確認。",
+        "de": "Angekündigt für 21. und 22. August 2027 in Memmingen; messen.de nennt die Stadthalle Memmingen (Ulmer Straße 5), beim Veranstalter noch nicht bestätigt."
       },
       "city": "Memmingen",
       "category": "pop",
       "japan": 2,
       "expected": "2027-08",
-      "url": "https://www.yumekai.de/"
+      "url": "https://www.yumekai.de/",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "laser-photonics-japan-2027",
@@ -6770,7 +7555,8 @@
       "category": "business",
       "japan": 3,
       "expected": "2027-06",
-      "url": "https://exhibitors.world-of-photonics.com/exhibitor-portal/2025/list-of-exhibitors/listing/japan-pavilion/"
+      "url": "https://exhibitors.world-of-photonics.com/exhibitor-portal/2025/list-of-exhibitors/listing/japan-pavilion/",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "bcb-japan-pavilion-2027",
@@ -6795,14 +7581,15 @@
         "de": "KAI KÔ: Deutsch-Japanischer Wirtschaftsdialog 2027 (Offenbach)"
       },
       "hint": {
-        "ja": "IHKオッフェンバッハの日独経済対話。2026年は8月中旬に約130人が参加。2027年は未発表。",
-        "de": "Deutsch-japanischer Wirtschaftsdialog der IHK Offenbach am Main; 2026 Mitte August mit rund 130 Teilnehmenden. 2027 noch nicht angekündigt, Turnus unklar (frühere Ausgabe 2019)."
+        "ja": "オッフェンバッハ商工会議所と市が主催する日独経済交流会。2025年から日本祭り「Main Matsuri」に合わせて開催（2025年は8月15日、2026年は8月14日）。2027年の日程は未発表。",
+        "de": "Deutsch-japanischer Wirtschaftsempfang der IHK Offenbach am Main mit der Stadt Offenbach, seit 2025 im Rahmen des Main Matsuri (2025 am 15.8. im Bernardbau mit rund 110 Gästen, 2026 am 14.8.). Main Matsuri 2027 ist vom 13. bis 15.8.; KAI KÔ 2027 noch nicht angekündigt."
       },
       "city": "Offenbach am Main",
       "category": "business",
       "japan": 3,
       "expected": "2027-08",
-      "url": "https://www.frankfurt-main.ihk.de/international/laender-und-maerkte/laenderliste-a-z/international-auslandsmaerkte-laenderkontakte-g-k-gb/japan-5272424"
+      "url": "https://www.frankfurt-main.ihk.de/international/laender-und-maerkte/laenderliste-a-z/international-auslandsmaerkte-laenderkontakte-g-k-gb/japan-5272424",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "jki-natsumatsuri-2027",
@@ -6818,7 +7605,8 @@
       "category": "culture",
       "japan": 3,
       "expected": "2027",
-      "url": "https://co.jpf.go.jp/veranstaltungen/kalender/"
+      "url": "https://co.jpf.go.jp/veranstaltungen/kalender/",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "tadaima-con-2027",
@@ -6850,7 +7638,8 @@
       "category": "culture",
       "japan": 3,
       "expected": "2027-03",
-      "url": "https://dkenb.de/events/event/dem-und-dmm-2027-in-frankfurt/"
+      "url": "https://dkenb.de/events/event/dem-und-dmm-2027-in-frankfurt/",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "japantag-frankfurt-2027",
@@ -6866,7 +7655,8 @@
       "category": "culture",
       "japan": 3,
       "expected": "2027-10",
-      "url": "https://japantag.djg-frankfurt.de/"
+      "url": "https://japantag.djg-frankfurt.de/",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "tengu-cup-frankfurt-2027",
@@ -6882,7 +7672,8 @@
       "category": "culture",
       "japan": 2,
       "expected": "2027-06",
-      "url": "https://dkenb.de/wp-content/uploads/2026/04/Tengu-Cup-2026-D.pdf"
+      "url": "https://dkenb.de/wp-content/uploads/2026/04/Tengu-Cup-2026-D.pdf",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "bierseidel-go-muenchen-2027",
@@ -6933,22 +7724,6 @@
       "url": "https://www.nuernberg.de/internet/international/markt_der_partnerstaedte_saitama.html"
     },
     {
-      "id": "japanisches-fruehlingsfest-augsburg-2027",
-      "title": {
-        "ja": "アウクスブルク植物園 日本の春祭り2027",
-        "de": "Großes Japanisches Frühlingsfest im Botanischen Garten Augsburg 2027"
-      },
-      "hint": {
-        "ja": "植物園と独日協会アウクスブルク・シュヴァーベンの共催。2026年は5月10日。2027年の年間プログラムは未発表。",
-        "de": "Botanischer Garten Augsburg mit der DJG in Augsburg und Schwaben; 2026 am 10.05. Jahresprogramm 2027 noch nicht veröffentlicht (2026er erschien im Januar)."
-      },
-      "city": "Augsburg",
-      "category": "culture",
-      "japan": 3,
-      "expected": "2027-05",
-      "url": "https://www.augsburg.de/fileadmin/user_upload/freizeit/ausflugsziele/botanischer_garten/download/260116_Jahresprogramm_2026_web.pdf"
-    },
-    {
       "id": "hanami-rostock-2027",
       "title": {
         "ja": "ロストック独日協会 花見祭り 2027（IGAパーク）",
@@ -6962,7 +7737,8 @@
       "category": "culture",
       "japan": 3,
       "expected": "2027-05",
-      "url": "https://www.visit-mv.com/event-search/e-hanami-festival"
+      "url": "https://www.visit-mv.com/event-search/e-hanami-festival",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "contaku-2027",
@@ -7026,7 +7802,8 @@
       "category": "pop",
       "japan": 3,
       "expected": "2027-03",
-      "url": "https://jrocknews.com/2026/07/despairsray-tours-europe-in-march-2027-as-part-of-revenant-world-tour.html"
+      "url": "https://jrocknews.com/2026/07/despairsray-tours-europe-in-march-2027-as-part-of-revenant-world-tour.html",
+      "last_checked": "2026-12-14"
     },
     {
       "id": "kokoro-cinema-lippstadt-2027",
@@ -7075,6 +7852,227 @@
       "japan": 3,
       "expected": "2027-06",
       "url": "https://int.rausgegangen.de/en/events/1-japanmarkt-leipzig-0"
+    },
+    {
+      "id": "maerzmusik-aki-onda-2027",
+      "title": {
+        "ja": "MaerzMusik 2027 恩田晃 出演",
+        "de": "Aki Onda bei MaerzMusik 2027"
+      },
+      "hint": {
+        "ja": "MaerzMusik（2027年3月10〜21日）に音響作家の恩田晃が出演予定。詳細プログラムは2027年1月28日発表。",
+        "de": "MaerzMusik vom 10. bis 21.3.2027; der japanische Klangkünstler Aki Onda steht im Line-up. Programm und Vorverkauf ab 28.1.2027."
+      },
+      "city": "Berlin",
+      "category": "stage",
+      "japan": 2,
+      "expected": "2027-03",
+      "url": "https://www.berlinerfestspiele.de/en/bfs-de/maerzmusik",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "shu-ha-ri-berlin-2027",
+      "title": {
+        "ja": "SHUHARIベルリン・フェスティバル 2027（トビタテ！留学JAPAN）",
+        "de": "SHUHARI Berlin Festival 2027 (Tobitate!-Stipendiaten am JDZB)"
+      },
+      "hint": {
+        "ja": "トビタテ！留学JAPANの奨学生グループSHUHARIによる展示・フェスティバル。2025年・2026年（5月23〜24日）はJDZBで5月に開催。2027年は未発表。",
+        "de": "Ausstellung und Festival der Tobitate!-Stipendiatengruppe SHUHARI am JDZB, 2025 und 2026 (23. und 24.5.2026) im Mai. Ausgabe 2027 noch nicht angekündigt."
+      },
+      "city": "Berlin",
+      "category": "culture",
+      "japan": 3,
+      "expected": "2027-05",
+      "url": "https://jdzb.de/en/events/tobitate-event-shuhari-berlin-festival-2026",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "hayato-sumino-rsb-berlin-2027",
+      "title": {
+        "ja": "角野隼斗×ベルリン放送交響楽団（指揮：マティアス・ピンチャー）",
+        "de": "Hayato Sumino mit dem Rundfunk-Sinfonieorchester Berlin unter Matthias Pintscher"
+      },
+      "hint": {
+        "ja": "日本の旅行会社によると2027年6月24日20:00、ラヴェル《スペイン狂詩曲》とピアノ協奏曲ト長調、バーンスタイン交響曲第2番。会場とRSB公式での確認待ち。",
+        "de": "Laut japanischem Reiseveranstalter am 24.06.2027, 20 Uhr: Ravel Rapsodie espagnole und Klavierkonzert G-Dur, Bernstein Sinfonie Nr. 2; Spielort und Bestätigung durch RSB, berlin.de oder Ticketportal fehlen."
+      },
+      "city": "Berlin",
+      "category": "stage",
+      "japan": 2,
+      "expected": "2027-06",
+      "url": "https://www.german-ex.com/tour/item/23980/2016.html",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "kokoro-cup-hamburg-2027",
+      "title": {
+        "ja": "心カップ2027 女性・女子剣道大会（ハンブルク）",
+        "de": "Kokoro-Cup 2027: Kendo-Turnier für Frauen und Mädchen (Hamburg)"
+      },
+      "hint": {
+        "ja": "女性・女子のための剣道大会。2026年は第4回が2月7・8日に開催。2027年の要項は未発表。",
+        "de": "Kendo-Turnier für Frauen und Mädchen; 2026 die 4. Ausgabe am 7./8.2. im Kōan-Ken Dōjō (SV Eidelstedt), 2025 ebenfalls im Winter. Ausschreibung 2027 noch nicht veröffentlicht."
+      },
+      "city": "Hamburg",
+      "category": "culture",
+      "japan": 3,
+      "expected": "2027-02",
+      "url": "https://dkenb.de/wp-content/uploads/2025/11/Ausschreibung_kokoro-cup-2026_deeng.pdf",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "waseda-symphony-bayreuth-2027",
+      "title": {
+        "ja": "早稲田大学交響楽団 ヨーロッパ公演（バイロイト）",
+        "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi (Bayreuth)"
+      },
+      "hint": {
+        "ja": "情報サイトによれば2027年3月3日19:30、バイロイトのフリードリヒスフォーラム。公式未確認。",
+        "de": "Laut Aggregator mvp.de Mi 3.3.2027, 19:30 Uhr, Friedrichsforum Bayreuth, Großer Saal (Reservix ab 33,50 €); Beleg bei Spielort oder Reservix fehlt."
+      },
+      "city": "Bayreuth",
+      "category": "stage",
+      "japan": 3,
+      "expected": "2027-03",
+      "url": "https://www.mvp.de/bayern/veranstaltungen/waseda-symphonie-orchester-tokyo-bayreuth/",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "fukushima-e-world-2027",
+      "title": {
+        "ja": "E-world 2027 福島県ブース",
+        "de": "Fukushima-Pavillon auf der E-world energy & water 2027"
+      },
+      "hint": {
+        "ja": "福島県は2014年からほぼ毎年エッセンのE-worldに再エネ企業と出展（2026年は4社）。2027年（2月16〜18日）の出展は未確認。",
+        "de": "Die Präfektur Fukushima stellt seit 2014 fast jedes Jahr Erneuerbare-Energien-Firmen auf der E-world in Essen aus (2026 vier Firmen in Halle 3). E-world 2027 läuft vom 16. bis 18.2.2027, eine Fukushima-Beteiligung ist noch nicht bestätigt."
+      },
+      "city": "Essen",
+      "category": "business",
+      "japan": 3,
+      "expected": "2027-02",
+      "url": "https://www.pref.fukushima.lg.jp/site/fukushima-saiene/global-nrw-en.html",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "munichiwa-2027",
+      "title": {
+        "ja": "Munichiwa! 日独（バイエルン）ビジネス交流会 2027",
+        "de": "Munichiwa! Japanese-Bavarian Business Dialogue 2027"
+      },
+      "hint": {
+        "ja": "独日経済人協会（DJW）がミュンヘンで開く交流会。2026年は5月7日。2027年は未発表。",
+        "de": "Business-Dialog des DJW in München, 2026 am 7. Mai (19 bis 22 Uhr). Termin 2027 noch nicht veröffentlicht."
+      },
+      "city": "München",
+      "category": "business",
+      "japan": 3,
+      "expected": "2027-05",
+      "url": "https://www.djw.de/de/infopool/infopool/djw-newsletter-42026",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "dj-wirtschaftsgespraeche-frankfurt-2027",
+      "title": {
+        "ja": "フランクフルト独日経済懇談会 2027",
+        "de": "Deutsch-Japanische Wirtschaftsgespräche Frankfurt 2027"
+      },
+      "hint": {
+        "ja": "フランクフルト独日協会、DJW、日本人商工会が総領事館と開く経済懇談会。2026年は5月8日と10月16日。2027年は未発表。",
+        "de": "Halbjährliche Gesprächsrunde von DJG Frankfurt, DJW und Hojinkai mit dem Generalkonsulat (2026: 84. Ausgabe am 8.5., weitere am 16.10.). Termine 2027 noch offen."
+      },
+      "city": "Frankfurt am Main",
+      "category": "business",
+      "japan": 3,
+      "expected": "2027-05",
+      "url": "https://www.frankfurt.de.emb-japan.go.jp/images_content/kultur/kalender/20261016Wirtschaftsgespräche.pdf",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "frankenmexx-2027",
+      "title": {
+        "ja": "フランケンメックス 2027（ニュルンベルク）",
+        "de": "FrankenMEXX 2027 (Nürnberg)"
+      },
+      "hint": {
+        "ja": "アニメックス協会主催のアニメ・マンガ即売イベント。messen.deによると2027年4月24日マイスタージンガーハレ。主催者サイト未確認。",
+        "de": "Eintägige Anime- und Manga-Convention von Animexx e.V.; messen.de nennt 24.04.2027 in der Meistersingerhalle (weiterer Termin 20.11.2027). Veranstalterseite animexx.de nur hinter Bot-Prüfung."
+      },
+      "city": "Nürnberg",
+      "category": "pop",
+      "japan": 3,
+      "expected": "2027-04",
+      "url": "https://www.messen.de/de/23621/nuernberg/frankenmexx/info",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "samt-siegen-2027",
+      "title": {
+        "ja": "SAMT 2027（ジーゲン）",
+        "de": "SAMT 2027 (Siegen)"
+      },
+      "hint": {
+        "ja": "物販、ワークショップ、イラスト・コスプレコンテスト、アニメクイズなど。messen.deでは2027年5月8・9日ジーガーラントハレ。主催者未確認。",
+        "de": "Anime- und Manga-Treffen mit Händlern, Künstlern, Workshops, Zeichen- und Cosplaywettbewerb und Animequiz; laut messen.de 08. und 09.05.2027 in der Siegerlandhalle, Veranstalter nicht genannt."
+      },
+      "city": "Siegen",
+      "category": "pop",
+      "japan": 2,
+      "expected": "2027-05",
+      "url": "https://www.messen.de/de/22481/siegen/samt/info",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "geekworld-mannheim-2027",
+      "title": {
+        "ja": "GEEKWORLD 2027（マンハイム）",
+        "de": "GEEKWORLD 2027 (Mannheim)"
+      },
+      "hint": {
+        "ja": "トレカ、コスプレ、マンガなどのポップカルチャー見本市。messen.deでは2027年6月12・13日マイマルクトハレ。",
+        "de": "Popkultur-Markt mit Trading Cards, Cosplay, Manga und Comics; laut messen.de 12. und 13.06.2027 in der Maimarkthalle, Veranstalter nicht genannt. Japan-Anteil gering."
+      },
+      "city": "Mannheim",
+      "category": "market",
+      "japan": 1,
+      "expected": "2027-06",
+      "url": "https://www.messen.de/de/24174/mannheim/geekworld/info",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "cmc-duesseldorf-2027",
+      "title": {
+        "ja": "コミック＆マンガ・コンベンション デュッセルドルフ 2027",
+        "de": "Comic und Manga Convention Düsseldorf 2027"
+      },
+      "hint": {
+        "ja": "BD Eventsによる小規模なコミック・マンガイベント（2023年には日本から漫画家を招聘）。messen.deは2027年1月頃と推定。",
+        "de": "Kleine Comic- und Manga-Convention von BD Events (zweimal jährlich, 2023 mit Mangaka Nishio Kami aus Japan); messen.de schätzt Januar 2027 in der Städtischen Dieter-Forte-Gesamtschule. Keine Veranstalterseite gefunden."
+      },
+      "city": "Düsseldorf",
+      "category": "pop",
+      "japan": 2,
+      "expected": "2027-01",
+      "url": "https://www.messen.de/de/17544/duesseldorf/comic-und-manga-convention-duesseldorf/info",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "hessen-crash-2027",
+      "title": {
+        "ja": "Hessen Crash 2027（格闘ゲーム大会、バート・ホンブルク）",
+        "de": "Hessen Crash 2027 (Fighting-Game-Turnier, Bad Homburg)"
+      },
+      "hint": {
+        "ja": "鉄拳やストリートファイターなどの格闘ゲーム大会。第23回は2026年6月5〜7日にバート・ホンブルクのクアハウスで開催。2027年の日程は未発表。",
+        "de": "Großes Turnier für japanische Fighting Games (Tekken, Street Fighter u. a.); Ausgabe XXIII lief vom 5. bis 7.6.2026 im Kurhaus Bad Homburg. Termin 2027 noch nicht gefunden."
+      },
+      "city": "Bad Homburg vor der Höhe",
+      "category": "pop",
+      "japan": 1,
+      "expected": "2027-06",
+      "url": "https://www.start.gg/tournament/hessen-crash-xxiii",
+      "last_checked": "2026-12-14"
     }
   ],
   "permanent": [

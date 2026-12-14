@@ -98,7 +98,7 @@
       "city": "Berlin",
       "typical": "offen",
       "status": "radar:mangafest-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_note": "Weiter ohne Datum (berlin.de)."
     },
     {
@@ -138,7 +138,7 @@
       "city": "München",
       "typical": "Juli (dritter Sonntag)",
       "status": "radar:japanfest-muenchen-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_note": "2027 noch ohne Datum, voraussichtlich Juli (dritter Sonntag = 18.07.2027)."
     },
     {
@@ -147,9 +147,9 @@
       "kind": "sonstiges",
       "city": "Berlin",
       "typical": "Juli und Dezember",
-      "status": "radar:jlpt-2027",
-      "last_checked": "2026-12-13",
-      "last_note": "JDZB 2027 noch ohne Termine; 2026 Juli und Dezember."
+      "status": "event:jlpt-berlin-2027-07",
+      "last_checked": "2026-12-14",
+      "last_note": "JDZB nennt 4.7. und 5.12.2027 (2026-12-14)."
     },
     {
       "id": "hanami-gaerten-der-welt",
@@ -383,7 +383,7 @@
       "city": "Düsseldorf",
       "typical": "November",
       "status": "radar:medica-japan-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_note": "MEDICA 15. bis 18.11.2027; 2026 JETRO-Ausstellerförderung und Chiba-Stand"
     },
     {
@@ -770,7 +770,7 @@
       "kind": "festival",
       "name": "Berlin Ramen Festival (Berlin Ramen Society)",
       "status": "radar:berlin-ramen-festival-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "city": "Berlin",
       "typical": "September/Oktober",
       "note": "BRF26 im Oktober 2026 (rausgegangen-Slugs 10.10. bis 11.10.).",
@@ -1187,7 +1187,7 @@
       "kind": "convention",
       "name": "YumeKai",
       "status": "radar:yumekai-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "city": "Memmingen",
       "typical": "August",
       "url": "https://www.yumekai.de/",
@@ -1374,12 +1374,13 @@
       "kind": "artist",
       "name": "Hayato Sumino (角野隼斗)",
       "status": "event:hayato-sumino-ndr-elbphilharmonie-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "city": "Hamburg",
       "typical": "Gastsolist, Europa-Tourneen",
       "note": "im nächsten Lauf an elbphilharmonie.de bestätigen",
       "url": "https://ebravo.jp/archives/216711",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Elbphilharmonie 11./12.2.2027 ausverkauft; Wiesbaden 26.5.2027 neu; RSB Berlin 24.6.2027 Radar (2026-12-14)."
     },
     {
       "id": "social-pokishi-con",
@@ -1554,7 +1555,7 @@
       "kind": "konferenz",
       "name": "KAI KÔ Deutsch-Japanischer Wirtschaftsdialog (IHK Offenbach)",
       "status": "radar:kai-ko-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "city": "Offenbach am Main",
       "typical": "August (2026), früher November",
       "note": "Anmeldeseite ihkof.de/kaiko war nicht abrufbar",
@@ -1600,13 +1601,14 @@
       "id": "djw-munichiwa",
       "kind": "reihe",
       "name": "Japanese-Bavarian Business Dialogue: Munichiwa! (DJW)",
-      "status": "none:djw.de listet bis Februar 2027 keinen Termin, 2026-12-13",
-      "last_checked": "2026-12-13",
+      "status": "radar:munichiwa-2027",
+      "last_checked": "2026-12-14",
       "city": "München",
       "typical": "monatlich im Frühjahr, JAPATAPA TOSHIBAR",
       "note": "Quelle JETRO-Newsletter März 2026 (9.4. und 14.5.2026)",
       "url": "https://www.djw.de/de/veranstaltungen",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "2026 am 7.5.; 2027 noch ohne Termin (2026-12-14)."
     },
     {
       "id": "djw-nippon-bw",
@@ -1648,12 +1650,13 @@
       "kind": "artist",
       "name": "Waseda Symphony Orchestra Tokyo",
       "status": "event:waseda-symphony-koeln-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "city": "Deutschlandweit",
       "typical": "Europatournee etwa alle drei Jahre, 2027 im März",
       "note": "2027 mit Eitetsu Hayashi und Eitetsu Fu-un no Kai; Termine in Köln, München, Berlin, Braunschweig, Wiesbaden, Frankfurt.",
       "url": "https://www.regioactive.de/waseda-symphony-orchestra/tour-termine-tickets",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Tour März 2027: Stuttgart, Köln, München, Berlin, Braunschweig, Wiesbaden, Frankfurt belegt; Bayreuth Radar (2026-12-14)."
     },
     {
       "id": "tee-und-planten-un-blomen",
@@ -1755,13 +1758,14 @@
       "id": "fruehlingsfest-augsburg",
       "kind": "festival",
       "name": "Großes Japanisches Frühlingsfest, Botanischer Garten Augsburg",
-      "status": "radar:japanisches-fruehlingsfest-augsburg-2027",
-      "last_checked": "2026-12-13",
+      "status": "event:fruehlingsfest-augsburg-2027",
+      "last_checked": "2026-12-14",
       "city": "Augsburg",
       "typical": "Mai",
       "note": "mit DJG Augsburg und Schwaben",
       "url": "https://www.augsburg.de/fileadmin/user_upload/freizeit/ausflugsziele/botanischer_garten/download/260116_Jahresprogramm_2026_web.pdf",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "20. Frühlingsfest am 9.5.2027 auf djg-augsburg.de bestätigt (2026-12-14)."
     },
     {
       "id": "japantag-frankfurt",
@@ -1898,13 +1902,14 @@
       "id": "hessen-crash",
       "kind": "sonstiges",
       "name": "Hessen Crash (Fighting-Game-Turnier)",
-      "status": "none:Termin 2027 nicht angekündigt; Japanbezug nur über Spieletitel (Street Fighter, Tekken, Guilty Gear), 2026-12-13",
-      "last_checked": "2026-12-13",
+      "status": "radar:hessen-crash-2027",
+      "last_checked": "2026-12-14",
       "city": "Bad Homburg vor der Höhe",
       "typical": "Juni",
       "note": "2026: Hessen Crash XXIII, 5. bis 7.06.2026, Kurhaus Bad Homburg.",
       "url": "https://www.start.gg/tournament/hessen-crash-xxiii",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": ""
     },
     {
       "id": "play-pokemon-regionals-de",
@@ -1922,13 +1927,14 @@
       "id": "yokaiwai-con",
       "kind": "convention",
       "name": "Yokaiwai Con",
-      "status": "none:kein Termin ab 14.12.2026 belegbar, yokaiwai.com nicht abrufbar, 2026-12-13",
-      "last_checked": "2026-12-13",
+      "status": "none:nur Ausgabe Mai 2025 belegt, keine neue angekündigt, 2026-12-14",
+      "last_checked": "2026-12-14",
       "city": "Berlin",
       "typical": "unregelmäßig",
       "note": "Veranstalter Yokai Universal; 2025 in Die Weisse Rose (Schöneberg), messen.de nennt Freizeitforum Marzahn.",
       "url": "https://ra.co/events/2126391",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": ""
     },
     {
       "id": "artist-rei-nakamura",
@@ -2042,7 +2048,7 @@
       "kind": "social",
       "name": "Berlin Ramen Society",
       "status": "radar:berlin-ramen-festival-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "city": "Berlin",
       "typical": "Ramen-Pop-ups und Berlin Ramen Festival (Oktober)",
       "note": "Veranstalterseite auf rausgegangen; verweist auf Instagram (URL nicht genannt).",
@@ -2084,6 +2090,211 @@
       "note": "Deutsche Anime-Titelsongs ohne japanische Beteiligung; ggf. japan 1.",
       "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/anime-songs-in-concert-asic-2027/",
       "added": "2026-12-13"
+    },
+    {
+      "id": "bonsaigarten-ferch",
+      "name": "Japanischer Bonsaigarten Ferch (Schwielowsee)",
+      "kind": "natur",
+      "city": "Schwielowsee",
+      "typical": "Saison Ende April bis Oktober, Laternenfest im Herbst",
+      "status": "none:Saisontermine 2027 und Laternenfest noch ohne Datum, Öffnungszeiten nur Stand 2024; als Dauerort prüfen, 2026-12-14",
+      "note": "Fercher Straße 61, 14548 Schwielowsee; Anbieter bonsai-haus.de; brandenburg-tourism.com.",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "shuhari-berlin-festival",
+      "name": "SHUHARI Berlin Festival (Tobitate!, JDZB)",
+      "kind": "festival",
+      "city": "Berlin",
+      "typical": "Mai",
+      "status": "radar:shu-ha-ri-berlin-2027",
+      "note": "2025 und 2026 am JDZB; Website shuhariberlin.github.io.",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "ongaku-matsuri-berlin",
+      "name": "Ongaku Matsuri Berlin",
+      "kind": "reihe",
+      "city": "Berlin",
+      "typical": "zweimal jährlich, etwa Januar/Februar und Juli, Fontane-Haus",
+      "status": "event:ongaku-matsuri-2027-01",
+      "note": "Website ongakumatsuri.de, Facebook OngakuMatsuriBerlin (robots-gesperrt); Sommerausgabe 2027 vormerken",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "japanese-culture-club-berlin",
+      "name": "Japanese Culture Club Berlin (Meetup-Gruppe)",
+      "kind": "social",
+      "city": "Berlin",
+      "typical": "mehrmals im Monat Workshops (Kalligrafie, Taiko-Schnupperkurs) im Shumei Berlin Center, Kaiserdamm 113",
+      "status": "event:jcc-kalligrafie-weihnachten-2026",
+      "note": "meetup.com/de-DE/meetup-group-pyGrxiTS; Detailseiten teils nicht abrufbar",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "hanabira-berlin",
+      "name": "Hanabira (japanischer Feinkostladen, Colbestraße 5, Friedrichshain)",
+      "kind": "social",
+      "city": "Berlin",
+      "typical": "Kochkurse, Teilnahme an Mangafest, Sonderführungen Japanischer Garten 2027",
+      "status": "none:Kochkurse sind Kursbetrieb; Gartenführungen 2027 ohne Ort, offen, 2026-12-14",
+      "note": "Kalender hanabira.eu/calendar-2/",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "neth-priere-cain",
+      "name": "NETH PRIERE CAIN (japanische Band)",
+      "kind": "artist",
+      "city": "Berlin",
+      "typical": "Europatour Februar 2027 (Berlin Bi Nuu, Köln Artheater)",
+      "status": "none:nur Tourliste Tokyo Noizu, offiziell unbestätigt, 2026-12-14",
+      "note": "n-p-cain.com",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "japanischer-garten-kaiserslautern",
+      "name": "Japanischer Garten Kaiserslautern: Saisonfeste",
+      "kind": "natur",
+      "city": "Kaiserslautern",
+      "typical": "Saison Ende Februar bis Herbst: Hanami, Tanabata, Tsukimi, Cosplay-Tage, Japan Classics",
+      "status": "none:Termine 2027 noch nicht veröffentlicht, 2026-12-14",
+      "note": "offizielle Seite nicht abrufbar, nur Presse",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "technik-museum-sinsheim-nippon",
+      "name": "The Spirit of Nippon (Technik Museum Sinsheim)",
+      "kind": "sonstiges",
+      "city": "Sinsheim",
+      "typical": "24.10.2026 bis 10.9.2028",
+      "status": "event:spirit-of-nippon-sinsheim",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "tokyo-pavillon-e-world",
+      "name": "Tokio-Pavillon auf der E-world energy & water (Essen)",
+      "kind": "messeauftritt",
+      "city": "Essen",
+      "typical": "Februar, jährlich",
+      "status": "event:tokyo-pavillon-e-world-2027",
+      "note": "Ausschreibung jeweils Juni bis August über metro.tokyo.lg.jp",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "fukushima-e-world",
+      "name": "Fukushima-Pavillon auf der E-world (Essen)",
+      "kind": "messeauftritt",
+      "city": "Essen",
+      "typical": "Februar, fast jährlich seit 2014",
+      "status": "radar:fukushima-e-world-2027",
+      "note": "Partnerschaft Fukushima und NRW; 2026 Halle 3",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "anime-legends-concert",
+      "name": "ANIME LEGENDS CONCERT / Tribute to Anime (Dreamlight Labs)",
+      "kind": "reihe",
+      "city": "Deutschlandweit",
+      "typical": "ganzjährig",
+      "status": "event:anime-legends-concert-tour-2027",
+      "note": "Tourseite listet alle Termine.",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "japan-saga-of-a-nation",
+      "name": "JAPAN: The Saga of a Nation (Dreamlight Labs)",
+      "kind": "reihe",
+      "city": "Deutschlandweit",
+      "typical": "ganzjährig",
+      "status": "event:japan-saga-of-a-nation-leverkusen-2027",
+      "note": "Weitere Termine in DE möglich, Reihenseite beobachten.",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "frankenmexx",
+      "name": "FrankenMEXX (Animexx e.V.)",
+      "kind": "convention",
+      "city": "Nürnberg",
+      "typical": "April und November",
+      "status": "radar:frankenmexx-2027",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "samt-siegen",
+      "name": "SAMT Siegen",
+      "kind": "convention",
+      "city": "Siegen",
+      "typical": "Mai",
+      "status": "radar:samt-siegen-2027",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "geekworld-mannheim",
+      "name": "GEEKWORLD Mannheim",
+      "kind": "messe",
+      "city": "Mannheim",
+      "typical": "Juni",
+      "status": "radar:geekworld-mannheim-2027",
+      "note": "Japan-Anteil gering.",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "cmc-bd-events",
+      "name": "Comic und Manga Convention (BD Events)",
+      "kind": "convention",
+      "city": "Düsseldorf",
+      "typical": "zweimal jährlich",
+      "status": "radar:cmc-duesseldorf-2027",
+      "note": "Weitere Städte Hamburg, Münster, Oberhausen, Bremen, Bergheim, Hannover.",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "kdkasai",
+      "name": "KDKasai",
+      "kind": "convention",
+      "city": "Regensburg",
+      "typical": "jährlich",
+      "status": "none:keine Termine und keine Veranstalterseite, 2026-12-14",
+      "note": "marinaforum Regensburg",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "anime-festival-kassel",
+      "name": "ANIME FESTIVAL KASSEL",
+      "kind": "convention",
+      "city": "Kassel",
+      "typical": "jährlich",
+      "status": "none:keine Termine und keine Veranstalterseite, 2026-12-14",
+      "note": "Kongress Palais Kassel",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "eigakai",
+      "name": "EIGAKAI Anime & Matsuri Kinofestival",
+      "kind": "festival",
+      "city": "Deutschlandweit",
+      "typical": "Mai bis Juli",
+      "status": "none:nur Ausgabe 2025 belegt, eigakai.de nicht abrufbar, 2026-12-14",
+      "last_checked": "2026-12-14",
+      "added": "2026-12-14"
     }
   ]
 }

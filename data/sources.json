@@ -10,9 +10,9 @@
       "method": "search",
       "url": "https://www.visitberlin.de/de/veranstaltungen-berlin",
       "query": "site:visitberlin.de Japan | japanisch | Anime | Manga | Sake",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "Übersichtsseite ohne Japan-Treffer; Event-Detailseiten und Kalender teils robots_disallowed. Websuche nach 7 Anfragen wegen erschöpftem gemeinsamem Suchbudget nicht mehr möglich."
+      "last_note": "Treffer nur Bestand (Ginza-Tastings, Mio Okido, Kokubu); viele Nodes robots_disallowed"
     },
     {
       "id": "berlin-de",
@@ -48,9 +48,9 @@
       "cadence": "weekly",
       "method": "fetch",
       "url": "https://jdzb.de/en/events",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "jdzb.de/de/veranstaltungen client_error, Ersatz-URL jdzb.de/en/events funktioniert. Neu: Pop-up-Ausstellung Schrift in Bewegung bis 5.3.2027."
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "SHUHARI 2026 vorbei, 2027 nicht angekündigt."
     },
     {
       "id": "djg-berlin",
@@ -73,9 +73,9 @@
       "method": "fetch",
       "url": "https://www.de.emb-japan.go.jp/itpr_ja/kultur_vortraege.html",
       "note": "Auch die Schwesterseiten der Rubrik prüfen (Ausstellungen, Konzerte, Film) und die deutsche Fassung.",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "Alle Rubriken (Ausstellungen, Konzerte, Film, Theater, Vorträge) auf Japanisch gelesen; deutsche Fassung hat keine Veranstaltungsliste mehr (kultur_index nur Karte). 7 Ausstellungen, Dumb Type 2020."
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Ausstellungen, Konzerte, Theater, Film, Vorträge (itpr_de) geprüft: nur Bestandseinträge; itpr_ja-URL Provenienzsperre"
     },
     {
       "id": "smb-asiatische-kunst",
@@ -85,9 +85,9 @@
       "cadence": "biweekly",
       "method": "fetch",
       "url": "https://www.smb.museum/museen-einrichtungen/museum-fuer-asiatische-kunst/",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "Neu: Raum 318 Freunde der Kunst Ostasiens Teil 2 (16.12.2026 bis 1.3.2027)."
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Nur Freunde der Kunst Ostasiens (Bestand) mit Japanbezug"
     },
     {
       "id": "humboldt-forum",
@@ -98,9 +98,9 @@
       "method": "search",
       "url": "https://www.humboldtforum.org/de/programm/",
       "query": "site:humboldtforum.org Japan",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "Programmseite rendert keine Daten, Suche nach 2 Anfragen gesperrt. Chakai und Chanoyu (Urasenke) laufen weiter; Termine ab 14.12. nur bei tip-berlin (24.1. und 14.2.2027) und visitberlin, nicht offiziell belegt, daher in open. Raum 318 neu belegt über smb.museum."
+      "last_note": "Terminseite rendert keine Daten; DE-Seite und tickets.humboldtforum.org nicht abrufbar."
     },
     {
       "id": "samurai-museum",
@@ -110,9 +110,9 @@
       "cadence": "biweekly",
       "method": "fetch",
       "url": "https://www.samuraimuseum.de",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "samuraimuseum.de/events: 0 Events gefunden, keine anstehenden Events."
+      "last_note": "Teezeremonie-Termine nur bis 05.12.2026"
     },
     {
       "id": "babylon",
@@ -149,9 +149,9 @@
       "method": "search",
       "url": "https://www.berlinerfestspiele.de",
       "query": "site:berlinerfestspiele.de Japan | japanisch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "Okada weiterhin nur Februar 2027; Yoroboshi Frühjahr 2027; Planet [wanderer] 15. bis 17.1.2027 laut Seite (Konflikt, siehe open)."
+      "last_note": "MaerzMusik 10. bis 21.3.2027, Aki Onda, Programm ab 28.1.2027."
     },
     {
       "id": "hau",
@@ -161,9 +161,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "Japan japanisch Berlin HAU | Sophiensaele | Radialsystem | Volksbühne",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "HAU Startseite und Programmvorschau: all over you (Musik Tot Onyx) 18. bis 21.12.; Sophiensaele: Hanako Hayakawa Yugi no.3 14./15.12.; Radialsystem bis Mai 2027 ohne Japanbezug; Volksbühne: Mononoke bis 2.1.2027, Okada nicht im Spielplan bis 28.2.2027. Spielplan-URLs von HAU und Sophiensaele liefert"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Radialsystem CTM 2027 ohne japanische Künstler; HAU und Sophiensæle nicht in Treffern"
     },
     {
       "id": "klassik-berlin",
@@ -173,9 +173,9 @@
       "cadence": "monthly",
       "method": "search",
       "query": "japanische Pianistin | Geigerin | Dirigent Berlin Philharmonie | Konzerthaus | Boulez Saal",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "new_found",
-      "last_note": "Konzerthaus-Programm bis 27.2.2027 durchgesehen: Wataru Hisasue 21.1.2027. Philharmonie-Kalender lädt dynamisch (keine Daten), Boulez Saal client_error. Nächster Lauf: Philharmonie und Boulez Saal per Suche."
+      "last_note": "Junyan Chen 21.4.2027 (Karen Tanaka); Philharmoniker Serie U ohne weiteren Uchida-Termin."
     },
     {
       "id": "gaerten-der-welt",
@@ -223,9 +223,9 @@
       "cadence": "weekly",
       "method": "search",
       "query": "Berlin japanisch Event diese Woche | Japanese event Berlin",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "new_found",
-      "last_note": "tip-berlin Eventseite nicht abrufbar (client_error); über visitberlin/berlin.de gefunden: Sake Tasting Atelier Ginza 18.12.2026, Japanese Craft Gin Tasting 15.01.2027, KOKUBU Urania 31.01. und 17.03.2027. Exberliner, Mit Vergnügen, Berlin Food Stories nicht gezielt geprüft (Suchbudget erschöpft)."
+      "last_note": "Ongaku Matsuri 23.01.2027 (Fontane-Haus) neu"
     },
     {
       "id": "berlin-gastro",
@@ -236,9 +236,9 @@
       "method": "search",
       "query": "Berlin Sake Tasting | Matcha Workshop | Ramen Pop-up | Kintsugi Workshop | Ikebana Workshop | Japanese pop-up Berlin",
       "note": "Gefundene Läden mit regelmäßigen Events als eigene Quelle ergänzen (z. B. Atelier Ginza, claï Studio).",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "Atelier Ginza (Pfalzburger Str. 20): Sake Tasting 18.12.2026, Craft Gin Tasting 15.01.2027 (nur visitberlin). Atelier Kyō Matcha-Workshops 24.01., 31.01., 21.02.2027 = Kursbetrieb (als Quelle gemeldet). Weitere Läden als neue Quellen: Nihon Mono, MYCONBINI/MIBAP, Pop-Up Tea House Berlin."
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Sake und Craft-Gin-Tasting Ginza (Bestand); Kintsugi-Atelier verworfen"
     },
     {
       "id": "berlin-galerien",
@@ -248,9 +248,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "Berlin Galerie Ausstellung japanische Künstlerin | japanischer Künstler | Japanese artist solo show Berlin",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "Neu: Atsushi Kaga 'I lost you' bei Tanya Leighton bis 19.12.2026; Ryuichi Sakamoto 'seeing sound, hearing time' im Hamburger Bahnhof bis 20.06.2027. Viele weitere Japan-Ausstellungen 2026 bereits beendet (siehe discarded). Esther Schipper, Buchmann, König aktuell ohne japanische Position."
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Nur vergangene Galerieausstellungen japanischer Künstler gefunden"
     },
     {
       "id": "berlin-unis",
@@ -272,9 +272,9 @@
       "cadence": "monthly",
       "method": "search",
       "query": "Berlin Teezeremonie öffentlich | Kendo Turnier Berlin | Kyudo Berlin Vorführung",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "DKenB-Kalender (https://dkenb.de/kalender/): Open Berlin Youth Cup 16.01.2027 Berlin; 54. Kangeiko 26. bis 30.12.2026 in Lindow (Brandenburg, Verbandslehrgang, verworfen). Berlin Open Kendo 2026 war 05.09.2026 (Radar 2027). Teezeremonien: Humboldt Forum (A1) und Samurai Museum (A1) laufend. Kyudo/Ai"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Kampfkunst Berlin: nur Kinderkurs und vergangene Lehrgänge"
     },
     {
       "id": "potsdam-brandenburg",
@@ -284,9 +284,9 @@
       "cadence": "monthly",
       "method": "search",
       "query": "Potsdam Japan Veranstaltung | Brandenburg japanisch Fest",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "Anime Messe Babelsberg 2027 bestätigt 22. bis 25.07.2027 (animemesse.de). KOKUBU Stadttheater Luckenwalde 14.02.2027. Museum Barberini 2026/27 ohne Japan-Ausstellung. Filmmuseum Potsdam Startseite ohne Japan-Termin, Spielplan nicht mehr abrufbar (Abrufgrenze). potsdam.de Veranstaltungsseite ohne Tre"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Bonsaigarten Ferch Saisonbetrieb; Filmmuseum Potsdam nur über Aggregatoren, keine Japan-Filme."
     },
     {
       "id": "gk-duesseldorf",
@@ -296,9 +296,9 @@
       "cadence": "weekly",
       "method": "fetch",
       "url": "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "Startseite nur Stub; ergiebig sind itpr_de/veranst_nrw.html (Stand 11.12.2026) und ausst_nrw.html sowie eyesonjapan.html (20. Filmtage 8. bis 24.1.2027).",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "PDF nur Japan-Tag Aachen 27.6.2026",
       "note": "Kalender: https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html und ausst_nrw.html"
     },
     {
@@ -333,9 +333,9 @@
       "cadence": "weekly",
       "method": "fetch",
       "url": "https://www.muenchen.de.emb-japan.go.jp/itprtop_de/index.html",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "Startseite nur Redirect-Stub; itprtop_de/index.html mit Berichten; Veranstaltungskalender veranst_top_dt.html seit 2022 nicht gepflegt, verweist auf Facebook JGK.Muenchen."
+      "last_note": "Infoblatt Bayern-Japan, keine Termine"
     },
     {
       "id": "jki-koeln",
@@ -357,9 +357,9 @@
       "cadence": "weekly",
       "method": "fetch",
       "url": "https://www.japan.travel/de/de/news/",
-      "last_checked": "2026-12-13",
-      "last_status": "no_new",
-      "last_note": "Neuester Beitrag 5.11.2026; keine Veranstaltungen ab Dezember 2026 angekündigt (Technik Museum Sinsheim The Spirit of Nippon ohne Laufzeit geprüft, siehe open)."
+      "last_checked": "2026-12-14",
+      "last_status": "new_found",
+      "last_note": "Spirit of Nippon Sinsheim"
     },
     {
       "id": "vdjg",
@@ -383,10 +383,10 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "Deutsch-Japanische Gesellschaft in Bayern Veranstaltung",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
       "url": "https://djg-muenchen.de/collections/veranstaltungen",
-      "last_note": "djg-bayern.de leitet auf djg-muenchen.de um; Kalender collections/veranstaltungen bis 24.02.2027 (Nomikai, Haiku, Gesprächskreis); Japanfest 2027 und Shinnenkai 2027 ohne Datum"
+      "last_note": "Nomikai 16.12./20.1./24.2., Haiku, Gesprächskreis; Filmreihe 2027 noch nicht online; Shinnenkai nur Mitglieder"
     },
     {
       "id": "djg-hamburg",
@@ -459,9 +459,9 @@
       "method": "database",
       "url": "https://www.jetro.go.jp/en/database/j-messe/country/europe/de/",
       "note": "Alle Messen der nächsten 15 Monate durchgehen und je Messe nach Japan-Pavillon, JETRO-Stand und japanischen Schwerpunkt-Ausstellern suchen.",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "Länderseite Deutschland liefert nur Branchenzähler (Liste per JavaScript), Stadtseiten nur teilweise abrufbar (Hannover: 9 Messen, u. a. ITMA 2027, LIGNA 2027, DOMOTEX 2028). Ersatzweise JETRO-Liste aller Japan-Pavillons (events/tradefair.html) und Detailseiten geprüft: BIOFACH 2027 und Spielwarenme"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Detailseiten LASER 2027 (159114), transport logistic 2027 (159113), BAU 2027 (156163) und Kategorieseiten Agrar/Innovation (LIGNA 2027) ohne Japan-Pavillon; Länderseite selbst nicht abgerufen"
     },
     {
       "id": "jetro-de",
@@ -472,9 +472,9 @@
       "method": "search",
       "url": "https://www.jetro.go.jp/germany/",
       "query": "JETRO Düsseldorf Veranstaltung | ジェトロ ドイツ 商談会 | ジャパンパビリオン ドイツ 出展",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "JETRO-Eventliste Deutschland (eventstop/europe/de/events): ab 14.12.2026 in Deutschland nur BIOFACH 2027 (schon im Kalender) und Spielwaren-Begleitprogramm. jetro.go.jp/germany und Topics ohne Einträge nach Mai 2026. JETRO-Newsletter JI März 2026: 19. Deutsch-Japanisches Wirtschaftsforum auf der Han"
+      "last_note": "Neueste Topics 12.5.2026; Maschinenpavillonplan FY2026 nur electronica 2026; Spielwarenmesse-Programmseite bestätigt"
     },
     {
       "id": "djw",
@@ -521,9 +521,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "IHK Japan Veranstaltung Markteintritt | Japan Sprechtag IHK",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "Geprüft: IHK Berlin (Liste externer Veranstaltungen lädt dynamisch, keine Einträge lesbar), IHK München Japan-Seite (nur Japan Desk ohne Termine), IHK Frankfurt Japan-Seite (nur Rückblicke KAI KÔ 2026 Offenbach, DJW-Jubiläum), IHK Region Stuttgart Asien-Seite (nur EU Business Hub Smart Energy Week 2"
+      "last_note": "IHK Frankfurt Japan-Seite nur Rückblicke; IHK Berlin externe Liste weiterhin nicht lesbar"
     },
     {
       "id": "ahk-japan",
@@ -545,9 +545,9 @@
       "cadence": "biweekly",
       "method": "fetch",
       "url": "https://www.oav.de/veranstaltungen",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "Seite 2 der Veranstaltungsliste geprüft: nur Online-Einkaufsinitiativen Indien und ASEAN, kein Japanbezug."
+      "last_note": "Nur Empfang 11.2.2027 Dortmund mit Japanbezug (im Bestand)"
     },
     {
       "id": "nrw-global",
@@ -557,9 +557,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "NRW.Global Business Japan Veranstaltung | Wirtschaftstag Japan",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "Japan-Business-Day-Seite weiter nur mit Ausgabe 27.5.2026 (Hotel Kö59); 2027 nicht angekündigt."
+      "last_note": "2027 nicht angekündigt"
     },
     {
       "id": "wirtschaftsfoerderung",
@@ -595,9 +595,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "JNTO ITB Japan Stand | JTB ITB Berlin | Japan Roadshow Reiseveranstalter Deutschland | 日本政府観光局 ドイツ 商談会",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "JNTO-Messeplan (Stand 1.11.2026): ITB Berlin 2027 und CMT Fahrrad & WanderReisen 2027 mit JNTO; f.re.e und CMT-Hauptmesse ohne. Keine Roadshow/商談会 in Deutschland gelistet."
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Suche nach ITB-Mitausstellern ohne neue JNTO-Mitteilung"
     },
     {
       "id": "food-sake-business",
@@ -607,9 +607,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "Sake ProWein Japan | JFOODO Deutschland | 日本酒 ドイツ プロモーション | 日本食 商談会 ドイツ",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "JETRO-Kurznachricht: Japan-Pavillon des Nationalen Steueramts (国税庁) auf der Bar Convent Berlin 2026 mit 15 Ausstellern; BCB 2027 laut JETRO am 4. und 5.10.2027 (als Radar). KaDeWe-Reispromotion JETRO/Botschaft 12. bis 24.10.2026 vorbei. JFOODO: keine Deutschland-Aktion gefunden. NTA-Sake-Konsortium-"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "JFOODO, NTA, Präfekturen: keine Deutschland-Promotion Dez 2026 bis Mär 2027 gefunden"
     },
     {
       "id": "praefekturen",
@@ -619,9 +619,9 @@
       "cadence": "monthly",
       "method": "search",
       "query": "県 ドイツ プロモーション 2027 | 市 姉妹都市 ドイツ 訪問団 | Partnerstadt Japan Jubiläum Fest",
-      "last_checked": "2026-12-13",
-      "last_status": "no_new",
-      "last_note": "Suchen 県 ドイツ プロモーション 2027, 市 姉妹都市 ドイツ 訪問団 2027, Partnerstadt Japan Jubiläum 2027 Fest ausgeführt. Präfektur Mie: Ausschreibung Deutschland-Promotion bis 26.3.2027 nur Studienreisen und Webinar, kein Termin in Deutschland. Fukushima: Auslandsseite ohne Deutschland-Termin 2026/27 (zuletzt COMPAMED 202"
+      "last_checked": "2026-12-14",
+      "last_status": "new_found",
+      "last_note": "Tokio-Pavillon E-world 2027 gefunden (über Tokioter Pressemitteilung); Fukushima E-world-Historie als Radar"
     },
     {
       "id": "startups",
@@ -631,9 +631,9 @@
       "cadence": "monthly",
       "method": "search",
       "query": "Japan startup event Berlin | Japanese startups pitch Germany | JETRO startup Berlin",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "Gefunden nur vergangene Formate: SusHi Tech Tokyo Europe Connect (30.6.2026, Tokio-Pavillon GITEX AI Europe Berlin), Shibuya x Berlin Creative Tech Founders Night (29.10.2026), Scaling Innovation Across Germany & Japan (Start2 Group München mit STEP Sapporo, 25.9.2026). JETRO Germany Topics ohne Ein"
+      "last_note": "GITEX AI Europe Berlin 2027 abgesagt, damit kein Tokio-Pavillon in Berlin"
     },
     {
       "id": "visitduesseldorf",
@@ -644,9 +644,9 @@
       "method": "search",
       "url": "https://www.visitduesseldorf.de",
       "query": "site:visitduesseldorf.de Japan",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "Japan-Tag 2027 am 22.05.2027 bestätigt (vorhandenes Event). Little-Tokyo-Seite ohne datierte Termine; Stadtführungen 'Manga, Mochi & mehr' und 'Sushi, Sake & japanischer Lifestyle' ohne Termine. Über die Attraktionsseite EKŌ-Haus gefunden (6 Kandidaten). site:-Suche selbst wegen erschöpftem Suchbudg"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Ghibli 22.1.2027 19 Uhr (Update); ASIA POP 18.9.2026 bis 23.5.2027"
     },
     {
       "id": "staedte-portale",
@@ -657,9 +657,9 @@
       "method": "search",
       "query": "<Stadt> Japan Veranstaltung | <Stadt> japanisch Fest",
       "note": "Pro Lauf alle zehn Städte mit den Kernbegriffen.",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "new_found",
-      "last_note": "stuttgart.de: deutsche Eventseiten client_error, englische Variante (/en/veranstaltungskalender/...) abrufbar, Treffer aber vergangen; nuernberg.de Saitama-Stand (bis 10.12.); muenchen.de Japanfest-Seite: 30. Japanfest im Juli 2027 erwartet. Japanisches Palais Dresden: japanisches-palais.skd.museum:"
+      "last_note": "Waseda 13.3. und Hayato Sumino 26.5.2027; dazu stuttgart-tourist.de Waseda 4.3."
     },
     {
       "id": "museen-japan",
@@ -669,9 +669,9 @@
       "cadence": "monthly",
       "method": "search",
       "query": "<Museum> Japan Ausstellung 2027",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "München: Haus der Kunst (Lilly Lulay), Pinakothek der Moderne (Raku X Wols) neu; Lenbachhaus-Ausstellungsseiten nur als veralteter Cache, keine Kaihō-Seite abrufbar; GRASSI Leipzig (grassimak.de) client_error; Japanisches Palais Dresden ohne Japanprogramm"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Lenbachhaus nur veraltete Stände; Kaihō-Daten über e-flux/Mudam"
     },
     {
       "id": "japanische-gaerten",
@@ -681,9 +681,9 @@
       "cadence": "monthly",
       "method": "search",
       "query": "Japanischer Garten Fest | Teehaus Planten un Blomen Programm | Japanischer Garten Kaiserslautern Veranstaltung",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "Augsburg Botanischer Garten Jahresprogramm 2026 (Großes Japanisches Frühlingsfest 10.05.2026, Programm 2027 noch nicht veröffentlicht); Teehaus Kanshoan (urasenke-muenchen.de) nur Termine 2026"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Kaiserslautern, Leverkusen, Bonn, Augsburg, Nordpark: keine Termine 2027; hamburg-tourism Teehaus-Seiten client_error"
     },
     {
       "id": "staedte-rotation",
@@ -705,10 +705,10 @@
       "cadence": "weekly",
       "method": "fetch",
       "url": "https://www.animexx.de/events/",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "unreachable",
       "unreachable_since": "2026-12-13",
-      "last_note": "animexx.de/events/ zeigt nur eine Bot-Sicherheitsprüfung (JavaScript), keine Termine lesbar. Ersatz: messen.de Branche Anime und Manga (3 Seiten, 70 Einträge) plus Veranstalterseiten direkt geprüft. Braucht Browser mit JavaScript."
+      "last_note": "Weiter nur Bot-Prüfung, auch /events/kalender/."
     },
     {
       "id": "conventions",
@@ -718,9 +718,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "Anime Convention 2027 Deutschland | Manga Convention 2027 | Cosplay Convention Deutschland 2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "new_found",
-      "last_note": "Krönchen Con 24./25.07.2027 bestätigt, Chisaii Hamburg 2027 (6 Termine), HIKARI 7./8.08.2027 bestätigt. KAIDAN Con nur Radar (Seite nicht abrufbar). Animany Vol. 5 19./20.06.2027 weiter ohne Ort. Yokaiwai, Comic und Manga Convention (BD Events), Mangafest, Polaris, Anime-Marathon weiter offen."
+      "last_note": "Keine bestätigten neuen Cons; Radar-Vorschläge FrankenMEXX, SAMT, GEEKWORLD, CMC Düsseldorf (nur messen.de)."
     },
     {
       "id": "anime-kino",
@@ -730,9 +730,9 @@
       "cadence": "weekly",
       "method": "search",
       "query": "Anime Kino Event Deutschland | Anime Night Kino | Ghibli Kino Reihe | Crunchyroll Kino Deutschland",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "kino.de Jan./Feb. 2027 ohne Anime-Starts außer Witch on the Holy Night (26.01.2027). Umamusume CineAnime bei CineStar nur 12./13.12.2026. Kazé-Seite (harpercollins.de) ohne Kino-Events. Keine offiziellen Crunchyroll-Kinotermine für Deutschland gefunden."
+      "last_note": "Keine Event-Screenings Dez. bis Feb.; Witch on the Holy Night regulärer Start 26.01.2027."
     },
     {
       "id": "anime-konzerte",
@@ -742,9 +742,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "Studio Ghibli Konzert 2027 | Joe Hisaishi Konzert Deutschland | Final Fantasy Konzert 2027 Deutschland | Anime Konzert Orchester 2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "new_found",
-      "last_note": "Neu: Ghibli Masson/Ishii Düsseldorf 22.01.2027, Sound of Epic Anime München 23.01.2027, The Animesy Berlin 10.03.2027, Attack on Titan Symphony Berlin 26./27.05.2027, Zelda 40th Anniversary Frankfurt 10./11.09.2027. Joe Hisaishi: deutsche Termine nur Nov./Dez. 2026 (DG-Live-Seite ohne DE 2027). FFXI"
+      "last_note": "Animesy Hamburg 23.01.2027, Anime Legends Concert Tour (23 DE-Termine), JAPAN: The Saga of a Nation (3 DE-Termine)."
     },
     {
       "id": "gaming",
@@ -754,9 +754,9 @@
       "cadence": "monthly",
       "method": "search",
       "query": "gamescom 2027 japanische Publisher | Fighting Game Turnier Deutschland 2027",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "gamescom: JETRO und VIPO betrieben 2025 einen Japan-Pavillon im Indie-Bereich (jetro.go.jp biznews), daher Radar gamescom-japan-pavilion-2027. gamescom 2027 laut Promo-Material 23. bis 29.08.2027 (gameswelt.de), auf gamescom.global nicht lesbar. Fighting Games: keine deutschen Majors 2027 mit Termin"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "gamescom.global nicht abrufbar; Hessen Crash 2027 ohne Termin; Pokémon Regionals DE vorbei."
     },
     {
       "id": "nippon-connection",
@@ -852,10 +852,9 @@
       "method": "search",
       "url": "https://www.news-digest.co.uk/newsde/component/eventlist/?responsivizer_template=desktop",
       "query": "site:newsdigest.de イベント",
-      "last_checked": "2026-12-13",
-      "last_status": "unreachable",
-      "unreachable_since": "2026-12-13",
-      "last_note": "newsdigest.de: robots.txt nicht lesbar, WebFetch verweigert (Startseite und /newsde/component/eventlist/eventlist/). Ersatz geprüft: Schwesterseite news-digest.co.uk/newsde/component/eventlist zeigt keine Veranstaltungen. Zusätzlich site:-Suche ohne brauchbare Treffer."
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Suche liefert keine Eventliste der Ausgabe Deutschland"
     },
     {
       "id": "ja-suche",
@@ -865,9 +864,9 @@
       "cadence": "weekly",
       "method": "search",
       "query": "ベルリン 公演 | ドイツ 公演 2027 | ベルリン 個展 | ドイツ 展覧会 日本人作家 | デュッセルドルフ イベント | ミュンヘン 日本 イベント | ハンブルク 日本 イベント | フランクフルト 日本 イベント",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "new_found",
-      "last_note": "Japanische Suche ergiebig über ぶらあぼ (ebravo.jp) 海外公演情報〈ドイツ〉 und japanische Pressemitteilungen (Dumb Type, HIMARI). Suchbudget des Laufs (gemeinsames Limit) nach 22 Anfragen erschöpft, daher nicht alle Matrix-Begriffe ausgeführt."
+      "last_note": "Über german-ex.com: Hayato Sumino mit RSB 24.06.2027 (Radar-Vorschlag)"
     },
     {
       "id": "japan-club-duesseldorf",
@@ -877,9 +876,9 @@
       "cadence": "monthly",
       "method": "search",
       "query": "日本クラブ デュッセルドルフ イベント | ハンブルク日本人会 | ミュンヘン日本人会 | フランクフルト日本人国際学校 祭り",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "jc-duesseldorf.de/ja/new-info/ abgerufen: nur Mitgliederangebote, Japan-Tag-2027-Basarspenden. Über djw.de/ja zahlreiche Business-Termine gefunden. Hamburg/München Japaner-Vereine: Websuche wegen Budget nicht möglich, geratene URLs nicht erreichbar."
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "Nur vergangenes DJW-Seminar Januar 2026"
     },
     {
       "id": "travelvoice",
@@ -927,9 +926,9 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "site:meetup.com Japan Berlin | Japanese Germany event",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "new_found",
-      "last_note": "Gruppenseiten abrufbar, Meetup-Suche nicht (Abruflimit). Fund: Wanowa-Workshop 16.01.2027. Sprachgruppen nur regulär."
+      "last_note": "Japanese Culture Club: Kalligrafie 16.12. und 19.12.2026"
     },
     {
       "id": "rausgegangen-de",
@@ -939,9 +938,9 @@
       "cadence": "weekly",
       "method": "search",
       "query": "site:rausgegangen.de Japan | japanisch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "Stadtseiten Berlin und Hamburg ohne Japan-Treffer; rausgegangen-Suche und Eventseiten liefern client_error. Hamburg, München, Köln, Frankfurt, Leipzig nicht vollständig geprüft (Such- und Abrufbudget erschöpft)."
+      "last_note": "Organisationsseiten JAPAN EVENTS ohne Termine; Einzelseiten client_error"
     },
     {
       "id": "facebook-events",
@@ -951,10 +950,10 @@
       "cadence": "weekly",
       "method": "social",
       "query": "site:facebook.com/events Japan Berlin | japanisch | Matsuri | Anime",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "unreachable",
       "unreachable_since": "2026-12-13",
-      "last_note": "facebook.com robots_disallowed, Suche mit site:facebook.com/events liefert keine Facebook-Treffer; nach 16 Suchen war das gemeinsame Suchbudget des Laufs (200) erschöpft."
+      "last_note": "robots_disallowed; Seitennamen führten zu ongakumatsuri.de"
     },
     {
       "id": "instagram",
@@ -964,10 +963,9 @@
       "cadence": "weekly",
       "method": "social",
       "query": "site:instagram.com Japan Event Berlin 2027 | #japanberlin | #matsuri Deutschland | #japantag",
-      "last_checked": "2026-12-13",
-      "last_status": "unreachable",
-      "unreachable_since": "2026-12-13",
-      "last_note": "instagram.com robots_disallowed; Suchbudget erschöpft, bevor site:instagram.com-Suchen liefen. Social Media nur indirekt (Konten über Veranstalterseiten gefunden)."
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "last_note": "site:-Suche liefert keine Instagram-Treffer"
     },
     {
       "id": "tchoban-foundation",
@@ -989,10 +987,10 @@
       "url": "https://www.volksbuehne-berlin.de/en/productions/mononoke/",
       "region": "Berlin",
       "method": "fetch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
       "added": "2026-12-13",
-      "last_note": "Okada-Produktionsseite ohne Termine."
+      "last_note": "Okada weiterhin ohne Termine, Besetzung neu."
     },
     {
       "id": "q-gallery-berlin",
@@ -1038,10 +1036,10 @@
       "url": "https://en.ginza-berlin.com/collections/tastings",
       "region": "Berlin",
       "method": "fetch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
       "added": "2026-12-13",
-      "last_note": "Kollektion Tastings vollständig gelesen: 10 Produkte, eine Seite, keine Paginierung. 9 datierte Tastings 18.12.2026 bis 20.3.2027 plus Speed Tasting (Samstage, 35 €, Ladenangebot). Alle im Serien-Eintrag enthalten; Korrektur siehe existing_checked."
+      "last_note": "Sake Tasting 18.12.2026 und Japanese Craft Gin Tasting 15.01.2027 bestätigen Bestand ginza-berlin-tastings-2026-27"
     },
     {
       "id": "atelier-kyo",
@@ -1077,10 +1075,10 @@
       "url": "https://www.govb.de/e107_plugins/calendar_menu/calendar.php",
       "region": "Berlin",
       "method": "fetch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
       "added": "2026-12-13",
-      "last_note": "Kalender Dezember 2026: nur Vorstandssitzung 7.12. Monats- und Jahresnavigation 2027 nicht abrufbar (Parameter liefert wieder Dezember)."
+      "last_note": "Nur Baduk-Cup (koreanisch); eurogofed-Kalender client_error."
     },
     {
       "id": "ema-riichi-kalender",
@@ -1116,10 +1114,10 @@
       "query": "Nihon Mono Berlin Kintsugi Workshop Termin",
       "region": "Berlin",
       "method": "search",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
       "added": "2026-12-13",
-      "last_note": "Kein eigener Kalender gefunden. rausgegangen-Seite Kintsugi Workshop (Ort Nihon Mono, Potsdamer Str. 93) ohne Datum."
+      "last_note": "Kein Termin auffindbar."
     },
     {
       "id": "myconbini-mibap",
@@ -1239,10 +1237,10 @@
       "url": "https://djg-dresden.de/",
       "region": "Dresden",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
       "added": "2026-12-13",
-      "last_note": "Ikebana-Workshop 10.04.2027 neu; Neujahrsempfang 20.01. und Ikebana 31.01.2027 bestätigt"
+      "last_note": "Reception 20.1., Ikebana 31.1. und 10.4.2027 (Bestand)"
     },
     {
       "id": "djg-augsburg",
@@ -1252,9 +1250,10 @@
       "url": "https://www.djg-augsburg.de/",
       "region": "Augsburg",
       "method": "fetch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "new_found",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Shinnenkai 19.1.2027 Stadtbergen"
     },
     {
       "id": "djg-trier",
@@ -1312,9 +1311,10 @@
       "query": "海外見本市ジャパンパビリオン出展計画 農水分野 ジェトロ",
       "region": "bundesweit",
       "method": "search",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Neue Datei mihonichi2027_261125 (Stand 25.11.2026): FY2027 keine Messe in Deutschland; FY2026 (mihonichi_261111) nur BIOFACH 2027"
     },
     {
       "id": "jnto-messeplan",
@@ -1336,9 +1336,10 @@
       "url": "https://www.jnto.go.jp/news/nf20260710_3.pdf",
       "region": "bundesweit",
       "method": "search",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "ITB 2027 weiterhin rund 30 Mitaussteller ohne Namen und Halle"
     },
     {
       "id": "lmu-japanzentrum",
@@ -1424,10 +1425,10 @@
       "url": "https://kunst-aus-japan.de/aktuelle-ausstellungen-japanische-kunst/",
       "region": "bundesweit",
       "method": "fetch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
       "added": "2026-12-13",
-      "last_note": "Ausstellungsseite: nur Sakamoto (Hamburger Bahnhof) und Kabuki (Museum Fünf Kontinente), beide vorhanden"
+      "last_note": "Nur Sakamoto und KABUKI München (Bestand prüfen durch Block D)"
     },
     {
       "id": "messen-de-anime-manga",
@@ -1437,9 +1438,10 @@
       "url": "https://www.messen.de/de/1563/branche/anime-und-manga",
       "region": "bundesweit",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Info-Seiten FrankenMEXX, SAMT, GEEKWORLD, CMC Düsseldorf, YumeKai, KDKasai, Anime Festival Kassel gelesen."
     },
     {
       "id": "filmkunstkinos-duesseldorf-anime",
@@ -1569,10 +1571,10 @@
       "url": "https://ebravo.jp/archives/217894",
       "region": "bundesweit",
       "method": "search",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
       "added": "2026-12-13",
-      "last_note": "archives/217894 deckt nur März 2027 ab; japanische Mitwirkende (Yamada DSO 26.3., Ott Baden-Baden 26.3.) schon im Kalender"
+      "last_note": "Januar (215453), Februar (216711), März (217894) 2027 geprüft: alle japanischen Mitwirkenden bereits im Bestand oder verworfen"
     },
     {
       "id": "jc-duesseldorf-news",
@@ -1630,9 +1632,10 @@
       "url": "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/",
       "region": "Berlin",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Nur Holzuntersetzer-Workshop 16.01.2027 (Bestand)"
     },
     {
       "id": "berlin-de-tickets-party",
@@ -1702,9 +1705,10 @@
       "query": "site:berlin.de/tickets Japan OR japanisch OR Taiko OR Butoh OR Anime",
       "region": "Berlin",
       "method": "search",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "new_found",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Koki Nakano 27.2.2027; Chanoyu, Waseda, HAGANE, AoT bestätigt."
     },
     {
       "id": "bphil-kalender-gastveranstaltungen",
@@ -1738,9 +1742,10 @@
       "url": "https://www.jetro.go.jp/biznewstop/biznews/foods/europe/de/",
       "region": "bundesweit",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Neueste Meldung 17.11.2026 (BCB 2026), nur vergangene Aktionen"
     },
     {
       "id": "jetro-berlin-newsletter",
@@ -1750,9 +1755,10 @@
       "url": "https://www.jetro.go.jp/ext_images/germany/JI032026.pdf",
       "region": "bundesweit",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Neueste Ausgabe weiterhin März 2026"
     },
     {
       "id": "nta-sake-consortium",
@@ -1762,9 +1768,10 @@
       "url": "https://sake-consortium.nta.go.jp/event-schedule?year=2025",
       "region": "bundesweit",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Deutschland nur BCB 2025; kein Plan 2027"
     },
     {
       "id": "sendesaal-bremen",
@@ -1786,9 +1793,10 @@
       "url": "https://www.hannover.de/Veranstaltungskalender",
       "region": "Hannover",
       "method": "search",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Zischler-Lesung verworfen; Messina-Seite nicht abrufbar"
     },
     {
       "id": "fesa-shogi-kalender",
@@ -1798,9 +1806,10 @@
       "url": "https://fesashogi.eu/calendar",
       "region": "bundesweit",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Groitzsch Shogi Open 2027 im Bestand, Löwen-Cup vorbei"
     },
     {
       "id": "auslandsgesellschaft-dortmund",
@@ -1810,9 +1819,10 @@
       "url": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/",
       "region": "Dortmund",
       "method": "search",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Kokubu 25.2.2027 Westfalenhalle 2 (Tourneeeintrag); termin_147022 robots"
     },
     {
       "id": "dkenb-ausschreibungen",
@@ -1822,9 +1832,10 @@
       "url": "https://dkenb.de/",
       "region": "Deutschland",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Kokoro-Cup 2027 noch ohne Ausschreibung (Radar)"
     },
     {
       "id": "urasenke-muenchen",
@@ -1918,9 +1929,10 @@
       "url": "https://www.deutschegrammophon.com/de/kuenstler/joe-hisaishi/live-termine",
       "region": "bundesweit",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "2027 keine Deutschland-Termine."
     },
     {
       "id": "natsu-hikari",
@@ -1990,9 +2002,10 @@
       "url": "https://jrocknews.com/japanese-rock-tours-events-calendar",
       "region": "Europa",
       "method": "fetch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Nur SiM-Tour Februar 2027 (Bestand)"
     },
     {
       "id": "regioactive-tour",
@@ -2014,9 +2027,10 @@
       "url": "https://rausgegangen.de/en/organizations/wwwjapaneventsshop/",
       "region": "Deutschland",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Nur Reihenbeschreibung (Japandult, Japanmarkt, Japandom, Kampai), keine Termine"
     },
     {
       "id": "tickettailor-officenilo",
@@ -2029,6 +2043,177 @@
       "last_checked": "2026-12-13",
       "last_status": "new_found",
       "added": "2026-12-13"
+    },
+    {
+      "id": "ongaku-matsuri",
+      "name": "Ongaku Matsuri Berlin (J-Music- und Anime-Event, Fontane-Haus)",
+      "block": "A",
+      "region": "Berlin",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://ongakumatsuri.de/",
+      "last_checked": "2026-12-14",
+      "last_status": "new_found",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "sumikai-veranstaltungen",
+      "name": "Sumikai: Japan-Veranstaltungen in Deutschland",
+      "block": "H",
+      "region": "bundesweit",
+      "cadence": "weekly",
+      "method": "fetch",
+      "url": "https://sumikai.com/japan-in-deutschland/veranstaltungen/",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "sumikai-conventions",
+      "name": "Sumikai: Japan in Deutschland entdecken (Convention-Kalender)",
+      "block": "H",
+      "region": "bundesweit",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://sumikai.com/japan-in-deutschland-entdecken/",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "tokyonoizu-tours",
+      "name": "Tokyo Noizu: Japanese Band Tours (Europa)",
+      "block": "H",
+      "region": "bundesweit",
+      "cadence": "biweekly",
+      "method": "fetch",
+      "url": "https://tokyonoizu.com/japanese-band-tours",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "hanabira-kalender",
+      "name": "Hanabira Berlin (japanischer Laden und Kochkurse): Kalender",
+      "block": "A",
+      "region": "Berlin",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://hanabira.eu/calendar-2/",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "japanese-culture-club-meetup",
+      "name": "Japanese Culture Club Berlin (Meetup): Workshops Kalligrafie, Taiko u. a.",
+      "block": "A",
+      "region": "Berlin",
+      "cadence": "biweekly",
+      "method": "fetch",
+      "url": "https://meetup.com/de-DE/meetup-group-pyGrxiTS",
+      "last_checked": "2026-12-14",
+      "last_status": "new_found",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "berlin-ramen-society",
+      "name": "Berlin Ramen Society (Website)",
+      "block": "A",
+      "region": "Berlin",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://berlinramensociety.de/",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "wiesbaden-meisterkonzerte",
+      "name": "Meisterkonzerte Wiesbaden (Stadtportal)",
+      "block": "D",
+      "region": "Hessen",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://www.wiesbaden.de/en/kultur/kultur-erleben/musik/meisterkonzerte",
+      "last_checked": "2026-12-14",
+      "last_status": "new_found",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "staatstheater-braunschweig-extras",
+      "name": "Staatstheater Braunschweig Extras/Meisterkonzerte",
+      "block": "D",
+      "region": "Niedersachsen",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://staatstheater-braunschweig.de/programm/extras/repertoire",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "alteoper-programm",
+      "name": "Alte Oper Frankfurt Programm",
+      "block": "D",
+      "region": "Hessen",
+      "cadence": "monthly",
+      "method": "search",
+      "url": "https://www.alteoper.de/de/programm/",
+      "query": "site:alteoper.de Japan OR japanisch OR Taiko",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "dsk-go-serie",
+      "name": "DenkSportKultur Go-Serie (DSK Cup Mülheim)",
+      "block": "D",
+      "region": "NRW",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://www.solarsiedlung.org/dsk/index.html",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "tmg-overseas-exhibitions",
+      "name": "Tokyo Metropolitan Government: Tokio-Pavillons auf Auslandsmessen (Pressemitteilungen 産業労働局, 出展企業の募集)",
+      "block": "C",
+      "region": "bundesweit",
+      "cadence": "monthly",
+      "method": "search",
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/06/2026060212",
+      "query": "東京都 東京パビリオン 出展企業の募集 ドイツ | 東京都 海外展示会 出展 ドイツ 2027",
+      "last_checked": "2026-12-14",
+      "last_status": "new_found",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "dreamlight-labs-concerts",
+      "name": "Dreamlight Labs Konzertübersicht (Anime Legends Concert, JAPAN: The Saga of a Nation, HIKARI)",
+      "block": "E",
+      "region": "bundesweit",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://www.dreamlight-labs.com/en/concerts",
+      "last_checked": "2026-12-14",
+      "last_status": "new_found",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "elbphilharmonie-laeiszhalle",
+      "name": "Elbphilharmonie und Laeiszhalle Veranstaltungen (Anime- und Game-Konzerte, japanische Solisten)",
+      "block": "E",
+      "region": "Hamburg",
+      "cadence": "monthly",
+      "method": "search",
+      "url": "https://www.elbphilharmonie.de/en/whats-on/",
+      "query": "site:elbphilharmonie.de Anime OR Japan 2027",
+      "last_checked": "2026-12-14",
+      "last_status": "no_new",
+      "added": "2026-12-14"
     }
   ]
 }
