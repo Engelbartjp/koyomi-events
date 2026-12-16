@@ -26,6 +26,7 @@ Cloudflare Pages: engelbart.digital/events/index.html lädt die Daten live
 | `data/watchlist.json` | Stammliste: wiederkehrende Events, Messeauftritte, Künstler, Social-Konten; muss jede Woche aufgelöst sein |
 | `data/runs/` | Protokoll jedes Laufs (Abdeckung, Suchanfragen, Kandidaten, Verworfenes, Offenes) |
 | `scripts/validate.py` | Prüft Schema, Daten, Highlight-Regeln, verbotene Gedankenstriche |
+| `scripts/check_map.py` | Prüft, ob jedes kommende Event eine Position auf der Karte (Reiter 地図) hat |
 | `scripts/coverage.py` | Prüft, ob alle Quellen im Rhythmus geprüft und alle Stammlisten-Einträge aufgelöst sind; blockiert sonst die Veröffentlichung |
 | `scripts/page.template.html` | Vorlage der Seite |
 | `scripts/build_page.py` | Baut `site/events/index.html` (nur bei Änderungen am Layout nötig) |
@@ -48,3 +49,19 @@ python3 scripts/coverage.py --due --today 2026-12-14   # was ist fällig
 python3 -m http.server   # dann http://localhost:8000/site/events/?today=2026-12-14
 ```
 Der Parameter `?today=` simuliert ein Datum.
+
+## Stand der Seite (16.12.2026)
+
+Die Vorlage `scripts/page.template.html` entspricht der Live-Seite auf engelbart.digital/events:
+
+- Schriften lokal (`/fonts.css`, `/fonts-mincho.css`), kein Google Fonts (Datenschutz).
+- Farben der Hauptseite (Indigo `#2148c0`, kühle Grautöne), Favicon `/favicon.svg` (Engel).
+- Fußzeile mit Impressum, Datenschutz und プライバシーポリシー. Jede Seite braucht diese Links.
+- Reiter 図 地図 / Karte: Deutschlandkarte (Städte, Großereignisse markiert), Balken nach Stadt,
+  Liste der Großereignisse und Berlin-Karte mit Bezirksgrenzen, Spree, Havel und Seen.
+  Koordinaten stecken in der Vorlage (`CITY_LL`, `BEZ_LL`, `BLN`); neue Städte brauchen `lat`/`lon` im Event.
+  Keine externen Kartendienste.
+
+Die Fonts und das Favicon liegen nur im Cloudflare-Projekt, nicht in diesem Repository.
+Darum die fertige Seite nie allein hochladen, sondern immer als Teil des kompletten
+Website-Pakets (aktuellen Live-Stand als Basis nehmen).
