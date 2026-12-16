@@ -178,55 +178,78 @@ body.l-de .ja{display:none!important}
   .ev{font-size:10px}
 }
 footer .legal a{color:inherit;text-decoration:underline;text-underline-offset:3px}footer .legal a:hover{color:var(--shu)}/* map */
-.mapgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;margin-top:22px;align-items:start}
-.mapde{width:100%;height:auto;display:block}
+#p-map{position:relative}
+.mapgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px;margin-top:22px;align-items:start;position:relative}
+.mapde,.mapbe{width:100%;height:auto;display:block}
 .mapde .land{fill:var(--wash);stroke:var(--ink-3);stroke-width:1;stroke-linejoin:round}
-.mapde .dot,.mapbe .dot{cursor:pointer;outline:none}
+.dot{cursor:pointer;outline:none}
 .dot .hit{fill:transparent}
-.dot .m{fill:var(--shu);fill-opacity:.82;stroke:#fff;stroke-width:2;transition:fill-opacity .15s}
+.dot .m{fill:var(--shu);fill-opacity:.78;stroke:#fff;stroke-width:2;transition:fill-opacity .15s}
 .dot:hover .m,.dot:focus-visible .m{fill-opacity:1}
-.dot.on .m{fill:var(--ink);fill-opacity:1}
-.dot .n{fill:#fff;font:600 11px var(--sans);pointer-events:none}
-.mapde .dot .n{font-size:14px}
-.lb{fill:var(--ink);font:500 13px var(--sans);paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
-.mapde .lb{font-size:18px}
-.lb.on{font-weight:700}
-.mapnote{font-size:12.5px;color:var(--ink-3);margin:10px 0 0}
-.maph{font-family:var(--mincho);font-size:22px;margin:34px 0 12px}
-.maph small{font-family:var(--sans);font-size:13px;color:var(--ink-3);font-weight:400;margin-left:6px}
-
-.mapchips{display:flex;flex-wrap:wrap;gap:7px}
-.mapchips .chip small{color:var(--ink-3);font-size:11px}
-.mapchips .chip.on{border-color:var(--shu);color:var(--shu);background:var(--shu-soft)}
-@media(max-width:900px){.mapgrid{grid-template-columns:1fr;gap:20px}.mapde{max-height:none;max-width:520px;margin:0 auto}}
-#d-map{margin:0 0 22px}
-.mapde .mj{fill:none;stroke:var(--shu);stroke-width:1.6;stroke-dasharray:2 2.5;pointer-events:none}
-.mapbars{display:flex;flex-direction:column;gap:2px}
-.mbar{display:grid;grid-template-columns:150px 1fr 34px;align-items:center;gap:10px;border:0;background:none;padding:5px 6px;border-radius:6px;font:inherit;font-size:13.5px;color:var(--ink);cursor:pointer;text-align:left}
-.mbar:hover{background:var(--wash)}
-.mbar.on{background:var(--shu-soft)}
-.mbar.on .mbn{color:var(--shu);font-weight:600}
-.mbt{height:10px;background:transparent;display:block}
-.mbt i{display:block;height:100%;background:var(--shu);border-radius:0 4px 4px 0;min-width:3px}
-.mbc{font-variant-numeric:tabular-nums;color:var(--ink-2);text-align:right}
-.mjhead{margin-top:30px}
-.berlinmap{margin-top:44px;padding-top:30px;border-top:1px solid var(--line)}
-.mapbe{width:100%;height:auto;display:block;max-width:900px;margin:8px auto 0}
-.mapbe .bz{fill:var(--shu);stroke:#fff;stroke-width:2;cursor:pointer;transition:fill-opacity .15s}
-.mapbe path.bz{paint-order:stroke}
+.dot:focus-visible .hit{stroke:var(--shu);stroke-width:2;stroke-dasharray:3 3}
+.dot.on .m{fill-opacity:1}
+.dot .halo{fill:none;stroke:var(--shu);stroke-width:2.5;opacity:.45}
+.dot .n{fill:#fff;font:700 14px var(--sans);pointer-events:none}
+.dot .star{fill:#e0a400;font-size:15px;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.lb{fill:var(--ink);font:500 18px var(--sans);paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.lb.on{font-weight:700;fill:var(--shu)}
+.mapbe .lb{font-size:22px;stroke-width:5px}
+.mapbe .dot .n{font-size:17px}
+.mapbe .bzbase{fill:var(--wash)}
+.mapbe .bz{fill:var(--shu);stroke:#fff;stroke-width:2.5;cursor:pointer;transition:fill-opacity .15s}
 .mapbe .bz:hover{stroke:var(--ink-3)}
-.mapbe .bz.on{stroke:var(--ink);stroke-width:2.5}
-.mapbe .lake{fill:#cfe2ee;stroke:none;pointer-events:none}
-.mapbe .riv{fill:none;stroke:#b4d0e2;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
-.mapbe .bzl{font:500 11px var(--sans);fill:var(--ink-3);letter-spacing:.03em;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px}
-.mapbe .lb{font-size:14px}
-.mapbe .bzbase{fill:var(--wash);stroke:none}
-.mjl{border-top:1px solid var(--line)}
-.mji{display:grid;grid-template-columns:120px 1fr auto;gap:12px;align-items:baseline;padding:9px 6px;border-bottom:1px solid var(--line);cursor:pointer;font-size:13.5px}
-.mji:hover{background:var(--wash)}
-.mji .mjd{color:var(--ink-2);font-size:12px}
-.mji b{font-weight:600;font-family:var(--mincho)}
-.mji .mjc{color:var(--shu);font-size:12px;white-space:nowrap}
+.mapbe .bz.on{stroke:var(--shu);stroke-width:3.5}
+.mapbe .lake{fill:#cfe2ee;pointer-events:none}
+.mapbe .riv{fill:none;stroke:#b4d0e2;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.mapbe .bzl{font:500 14px var(--sans);fill:var(--ink-3);pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.mapnote{font-size:12.5px;color:var(--ink-3);margin:12px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.mapnote .lg{display:inline-flex;align-items:center;gap:6px}
+.lgd{width:10px;height:10px;border-radius:50%;background:var(--shu);opacity:.8;display:inline-block}
+.lgs{color:#e0a400;font-weight:400}
+.mback{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.mback .mbt{font-family:var(--mincho);font-size:18px;font-weight:700}
+.crumb{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;color:var(--shu);cursor:pointer}
+.crumb:hover{background:var(--shu-soft)}
+.mapr{position:sticky;top:16px;max-height:calc(100vh - 32px);display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+.mphead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding:18px 20px 12px;border-bottom:1px solid var(--line)}
+.mphead h3{font-family:var(--mincho);font-size:24px;margin:2px 0 2px;line-height:1.3}
+.mphead .mpn{font-size:13px;color:var(--ink-3)}
+.crumbs{font-size:13px;color:var(--ink-3);margin-bottom:4px}
+.crumbs .crumb{padding:2px 10px}
+.mpx{border:0;background:var(--wash);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:14px;color:var(--ink-2);flex:none}
+.mpx:hover{background:var(--line)}
+.mphint{margin:0;padding:8px 20px;font-size:12.5px;color:var(--ink-3);background:var(--wash)}
+.mplist{overflow:auto;padding:4px 0 12px;-webkit-mask-image:linear-gradient(#000 calc(100% - 24px),transparent);mask-image:linear-gradient(#000 calc(100% - 24px),transparent)}
+.mgh{margin:14px 20px 4px;font-size:11.5px;letter-spacing:.08em;color:var(--ink-3);font-weight:600}
+.mr{display:grid;grid-template-columns:92px 1fr auto;gap:12px;align-items:start;padding:11px 20px;border-left:3px solid transparent;cursor:pointer;outline:none}
+.mr:hover,.mr:focus-visible{background:var(--wash)}
+.mr.open{background:var(--shu-soft)}
+.mr.mj{border-left-color:var(--shu)}
+.mrd{font-size:12px;color:var(--ink-2);line-height:1.45}
+.mrt b{display:block;font-family:var(--mincho);font-weight:700;font-size:15px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mr.mj .mrt b{font-size:16px}
+.mrp{display:block;font-size:12px;color:var(--ink-3);margin-top:2px}
+.mrp em{font-style:normal;color:var(--shu);font-weight:600;margin-right:4px}
+.mjtag{display:inline-block;font-size:10.5px;font-weight:700;color:#fff;background:var(--shu);border-radius:3px;padding:0 6px;margin-bottom:3px}
+.mrc{font-size:11px;white-space:nowrap}
+.mrx{padding:4px 16px 14px}
+.mrx .card{max-width:none}
+.mempty{padding:20px;color:var(--ink-3);font-size:14px}
+.mpall{display:block;margin:14px 20px 0;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;color:var(--shu);cursor:pointer}
+.mtip{position:absolute;z-index:5;background:var(--ink);color:#fff;font-size:12.5px;line-height:1.5;padding:7px 11px;border-radius:8px;pointer-events:none;max-width:260px;box-shadow:0 4px 14px rgba(17,20,28,.18)}
+.mtip span{opacity:.7;font-size:11.5px}
+.grab{display:none}
+@media(max-width:900px){
+ .mapgrid,.mapgrid.inb{grid-template-columns:1fr;gap:18px}
+ .mapde{max-width:520px;margin:0 auto}
+ .mapr{position:static;max-height:none}
+ .mapgrid.sel .mapr{position:fixed;left:0;right:0;bottom:0;top:auto;height:64vh;max-height:64vh;z-index:40;border-radius:16px 16px 0 0;box-shadow:0 -8px 30px rgba(17,20,28,.18)}
+ .mapgrid.sel .grab{display:block;width:44px;height:5px;border-radius:3px;background:var(--line);margin:8px auto 0;cursor:pointer}
+ .mr{grid-template-columns:80px 1fr;padding:11px 16px}
+ .mrc{grid-column:2}
+ .mtip{display:none}
+}
+.mapgrid.inb{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px}
 </style>
 <link rel="stylesheet" href="/fonts.css">
 <link rel="stylesheet" href="/fonts-mincho.css">
@@ -614,12 +637,13 @@ var BEZ_JA={"Mitte":"ミッテ","Tiergarten":"ティーアガルテン","Schöne
 var BLN={"W":880,"H":723,"L0":13.07,"LA1":52.685,"K":0.6087614290087207,"sc":2035.9972900000473,"bez":{"Mitte":"M413.4,294.8L414.8,294.8L418.3,306.0L419.4,306.7L417.0,310.8L415.9,316.3L428.1,320.7L438.4,327.8L441.9,329.2L441.9,330.0L440.7,330.3L445.2,333.4L444.2,336.8L442.4,336.5L441.1,339.2L442.2,340.1L437.2,351.8L445.5,359.2L442.7,365.1L437.6,366.5L433.1,365.2L430.8,368.2L427.5,366.6L426.5,368.4L423.3,366.7L421.4,362.6L419.0,364.1L415.6,359.9L414.5,360.8L409.3,357.6L408.1,360.2L382.9,362.5L381.3,360.4L378.0,369.8L376.3,368.2L373.5,373.5L372.9,376.9L371.0,379.2L370.3,379.1L362.6,377.3L336.5,366.6L333.5,366.3L333.0,364.6L328.8,364.6L326.9,363.0L328.1,358.9L322.3,356.1L327.2,352.8L323.7,351.6L322.9,350.5L329.5,349.6L329.7,348.9L329.9,347.4L327.5,342.5L324.5,342.4L321.8,340.1L321.1,338.1L321.3,332.2L317.0,327.3L314.2,326.4L310.5,327.2L308.5,329.7L308.3,333.7L307.1,335.2L305.7,334.0L301.6,315.0L305.8,313.7L306.8,310.7L301.2,311.8L299.2,304.1L321.2,298.8L318.8,295.9L318.9,292.3L307.3,278.4L287.0,277.3L297.1,259.1L307.1,255.0L315.9,252.9L317.5,251.7L318.3,249.6L323.4,250.1L324.5,251.1L331.1,245.4L345.9,250.6L359.1,250.7L359.6,253.5L365.0,252.1L365.8,258.3L367.7,258.1L372.9,253.4L380.7,253.2L382.5,241.9L385.7,241.4L389.6,238.8L394.0,239.6L395.0,238.9L395.3,240.2L400.8,245.5L404.3,251.9L406.6,269.1L405.1,273.4L407.7,273.1L409.5,282.2L413.4,294.8Z","Friedrichshain-Kreuzberg":"M445.5,359.2L437.2,351.8L442.2,340.1L441.1,339.2L442.4,336.5L444.2,336.8L445.2,333.5L440.7,330.3L441.9,330.0L441.9,329.2L433.5,324.6L438.3,319.8L455.5,316.5L457.0,318.1L461.4,313.5L467.5,322.9L473.7,320.1L478.6,330.9L477.5,333.3L486.7,336.1L498.9,334.9L501.0,337.7L503.9,345.8L505.4,346.7L505.1,347.4L503.1,346.4L502.5,349.3L503.5,355.4L499.6,362.2L500.0,362.6L497.2,366.2L494.0,377.4L499.6,378.7L513.3,393.6L514.3,393.8L518.7,397.2L519.1,398.6L522.4,400.6L521.4,402.2L518.7,401.4L516.5,401.8L511.8,405.1L510.3,401.8L507.5,401.2L506.5,403.1L505.3,399.5L503.4,397.1L500.5,394.9L497.0,394.0L488.6,389.4L487.3,388.4L487.6,386.1L476.0,381.6L473.6,381.8L471.8,382.9L468.1,387.4L464.8,388.0L458.6,395.5L457.7,397.8L456.4,396.3L434.3,385.1L440.5,400.9L438.4,404.4L434.8,402.8L418.8,399.3L419.6,402.8L418.3,404.9L414.5,407.2L410.9,407.2L409.5,409.8L401.9,409.5L401.9,405.6L392.0,405.5L392.0,407.5L373.8,407.3L376.8,406.9L377.0,401.7L376.2,401.1L377.7,398.3L378.5,398.2L379.8,393.6L369.6,390.2L370.2,382.0L376.3,368.2L378.0,369.8L381.3,360.4L382.9,362.5L408.1,360.2L409.3,357.6L414.5,360.8L415.6,359.9L419.0,364.1L421.4,362.6L423.3,366.7L426.5,368.4L427.5,366.6L430.8,368.2L433.1,365.2L437.6,366.5L442.7,365.1L445.5,359.2Z","Pankow":"M395.7,237.7L393.9,235.9L394.5,235.2L388.0,229.4L387.0,230.0L383.8,229.0L382.9,227.1L378.2,222.7L373.3,219.3L364.4,210.8L363.7,210.9L349.7,198.4L346.8,195.6L346.9,195.0L346.0,195.0L344.0,193.3L349.2,191.8L360.2,190.8L372.5,174.1L379.5,157.3L379.6,150.4L378.3,144.1L368.0,120.4L369.0,120.1L370.0,120.9L372.8,117.3L373.7,117.7L377.5,116.5L378.6,114.6L379.7,115.2L379.0,113.9L380.1,114.2L379.7,113.5L380.3,113.7L380.5,112.3L379.1,108.7L382.7,103.1L383.5,104.1L384.2,103.0L387.8,101.4L386.5,99.1L387.9,99.2L388.4,98.4L390.5,99.3L395.6,96.5L395.5,95.4L396.5,94.4L396.0,92.9L397.2,91.6L396.2,88.6L397.1,88.6L397.4,87.1L396.8,86.7L397.7,86.7L398.2,84.4L399.4,85.0L399.5,84.3L398.5,84.3L399.5,84.1L398.8,83.9L399.4,83.5L398.7,83.1L399.0,82.0L401.2,79.2L402.2,76.3L404.5,76.5L406.5,74.7L413.0,81.1L417.2,83.8L418.8,86.1L424.3,84.5L425.9,86.6L427.3,86.8L426.7,89.1L429.5,92.8L439.2,100.9L443.3,96.7L449.6,97.0L451.5,95.8L450.4,88.6L451.2,82.9L457.9,80.9L459.6,72.8L460.5,72.5L460.6,73.2L467.8,71.2L470.3,71.3L473.6,71.9L473.6,73.9L483.1,75.2L486.0,73.6L487.2,71.4L490.5,68.9L492.2,67.9L495.7,67.5L500.6,62.9L501.1,59.5L500.1,58.0L486.3,55.9L475.9,47.0L472.0,45.5L482.8,32.6L490.7,36.4L502.6,20.3L504.7,22.7L507.6,19.4L508.3,20.6L503.5,28.3L501.6,33.5L502.7,37.5L502.8,38.0L506.2,35.6L518.5,29.4L514.8,52.1L521.5,61.5L538.8,72.1L548.9,80.6L556.8,77.5L558.2,81.7L561.5,81.4L560.8,90.1L555.0,112.9L540.2,120.6L539.7,132.4L538.8,133.1L539.7,132.9L537.1,134.4L531.1,151.3L528.8,162.8L531.7,162.5L539.4,180.3L518.6,193.9L515.6,197.5L512.6,205.5L510.6,205.6L510.2,207.0L508.8,206.6L508.2,209.2L507.8,214.6L508.8,218.5L508.2,218.5L507.5,228.7L511.6,228.8L511.4,230.8L517.6,235.7L512.6,242.0L513.3,242.2L512.7,245.5L515.7,246.0L514.9,251.3L521.6,254.3L526.8,262.8L527.6,267.0L526.1,273.3L515.8,270.0L510.9,275.6L507.9,275.6L507.4,276.3L508.7,278.7L507.7,279.9L495.7,279.5L492.5,278.3L492.1,278.8L495.6,294.3L492.4,298.3L491.3,302.0L493.1,303.1L494.2,306.0L487.6,310.2L484.2,316.9L478.7,319.1L482.3,324.2L486.8,326.8L494.0,329.2L498.4,334.5L486.7,336.1L477.5,333.3L478.6,330.9L473.7,320.1L467.5,322.9L461.4,313.5L457.0,318.1L455.5,316.5L438.3,319.8L433.5,324.6L428.1,320.7L415.9,316.3L417.0,310.8L419.4,306.7L418.3,306.0L414.8,294.8L413.4,294.8L409.5,282.2L407.7,273.1L405.1,273.4L406.6,269.1L404.3,251.9L400.8,245.5L395.3,240.2L394.6,238.9L395.7,237.7Z","Charlottenburg-Wilmersdorf":"M300.9,310.9L301.2,311.8L306.8,310.7L305.8,313.7L301.6,315.0L305.7,334.0L307.1,335.2L308.3,333.7L308.7,329.4L310.9,327.0L315.0,326.5L318.5,328.4L321.5,332.7L321.1,337.8L321.8,340.1L324.5,342.4L327.5,342.5L329.9,347.4L329.5,349.6L322.9,350.5L323.7,351.6L327.2,352.8L322.3,356.1L328.1,358.9L326.9,363.0L328.8,364.6L333.0,364.6L333.5,366.3L336.4,366.7L330.9,375.3L333.3,376.8L333.4,377.8L331.3,385.1L331.0,421.2L326.0,421.8L325.8,422.6L310.4,422.5L310.5,437.2L309.8,443.9L298.3,444.0L296.3,442.4L295.7,443.0L294.3,442.1L292.9,443.0L272.9,437.1L272.5,438.0L271.5,436.7L261.6,440.1L240.8,443.8L238.9,443.8L237.5,442.3L234.4,444.9L226.4,444.4L219.1,442.3L204.6,438.4L200.1,436.2L190.6,437.8L181.6,437.5L175.3,438.9L165.7,436.7L160.1,440.3L158.6,439.5L158.1,436.4L156.9,435.0L154.4,435.8L146.5,434.0L146.6,429.4L145.3,420.1L148.9,412.0L148.5,408.6L145.2,402.9L144.5,398.5L145.7,394.6L148.2,391.0L148.5,381.7L150.8,379.4L155.2,377.2L160.0,376.9L173.2,370.7L172.0,366.4L175.8,357.6L180.4,358.0L179.7,357.3L181.2,353.6L184.0,349.4L185.2,348.2L185.6,349.0L187.1,348.9L185.7,344.5L185.2,333.0L188.4,323.4L195.0,324.5L196.1,323.7L199.9,324.2L210.7,323.5L220.0,327.2L219.5,321.1L218.6,320.3L219.0,319.0L222.9,321.3L231.6,321.4L236.6,320.6L241.9,318.1L252.8,318.0L258.1,315.2L261.3,315.4L263.0,307.3L255.7,304.1L254.4,299.9L250.7,297.5L252.2,290.7L247.8,277.8L248.6,276.0L307.3,278.4L318.9,292.3L318.8,295.9L321.2,298.8L299.2,304.1L300.9,310.9Z","Spandau":"M99.5,238.8L100.7,234.2L102.5,232.2L103.7,224.4L103.5,218.0L100.7,209.3L98.7,206.9L85.7,213.0L83.7,212.7L77.4,214.6L74.7,207.6L71.8,207.4L73.6,201.7L72.4,201.5L73.1,198.9L77.7,199.7L81.2,198.8L84.2,196.1L90.9,194.1L98.0,189.8L104.0,181.8L107.9,177.9L117.2,175.5L121.3,179.1L126.4,180.6L128.5,182.6L134.3,183.5L140.6,185.9L150.9,193.0L161.6,195.9L169.4,200.3L170.2,196.7L182.7,198.6L180.0,205.9L183.5,210.8L183.4,216.8L184.5,219.6L192.2,227.7L192.5,231.7L194.3,235.5L194.6,238.6L196.7,242.2L195.7,246.6L196.1,248.0L202.2,254.5L226.8,273.9L233.5,275.7L248.3,276.2L247.8,277.8L252.1,289.2L250.7,297.5L254.4,299.9L255.7,304.1L263.0,307.3L261.3,315.4L258.1,315.2L253.7,317.9L242.5,318.0L235.2,321.0L228.1,321.6L222.9,321.3L219.0,319.0L218.6,320.3L219.5,321.1L220.0,327.2L210.7,323.5L198.5,323.9L196.1,323.7L195.0,324.5L188.4,323.4L185.2,333.0L185.7,344.5L187.1,348.9L185.6,349.0L185.2,348.2L184.0,349.4L181.2,353.6L179.7,357.3L180.4,358.0L175.8,357.6L172.0,366.4L173.2,370.7L160.0,376.9L155.2,377.2L150.8,379.4L148.5,381.7L148.2,391.0L145.7,394.6L144.5,398.5L145.2,402.9L148.5,408.6L148.9,412.0L145.3,420.1L146.6,429.4L146.5,434.0L144.2,446.6L142.9,452.8L137.8,458.9L133.1,466.4L125.0,466.0L113.7,474.1L104.8,485.4L97.3,491.9L78.4,494.6L76.5,496.6L75.4,495.9L71.9,496.9L70.5,496.5L67.1,497.4L65.8,499.6L61.9,495.7L60.7,490.7L56.2,487.3L48.7,477.2L52.1,469.5L52.9,462.8L52.6,460.1L50.2,458.1L51.3,450.5L50.3,446.6L51.9,442.9L54.5,440.6L54.3,438.1L57.3,434.3L58.5,431.1L59.1,422.8L69.7,420.1L72.3,417.7L98.6,384.2L122.5,357.9L108.3,349.8L96.1,341.7L93.7,341.1L92.2,337.6L90.7,336.6L70.6,340.9L58.7,341.9L61.4,314.9L66.1,301.2L68.9,288.0L68.1,287.5L74.9,262.7L79.9,268.0L82.2,269.3L90.7,270.6L93.7,269.3L95.3,266.1L95.8,263.0L95.3,257.3L93.9,253.3L95.6,251.5L96.1,245.5L99.5,238.8Z","Steglitz-Zehlendorf":"M341.4,549.2L338.0,551.4L338.3,556.4L338.8,556.4L308.0,575.4L302.6,579.0L300.0,582.1L280.0,550.7L281.3,549.6L281.0,547.2L260.8,565.3L253.1,570.5L249.0,571.7L244.1,571.5L235.8,567.8L232.5,567.2L227.2,568.0L222.8,570.1L221.5,563.1L221.9,556.3L219.6,541.8L218.1,537.1L205.3,537.8L202.2,538.8L192.2,537.3L182.3,541.2L173.1,546.1L166.7,548.0L157.7,548.6L110.7,574.4L110.6,581.2L108.8,587.7L125.4,584.7L126.1,589.1L122.4,591.7L110.1,592.6L93.9,589.4L91.5,588.1L90.7,585.9L89.0,586.1L80.2,593.4L74.8,599.9L77.9,603.2L79.3,603.2L78.3,606.1L76.8,605.7L76.0,606.3L70.3,601.5L71.0,597.3L75.9,596.9L74.2,599.2L74.6,599.6L76.2,596.8L85.5,588.4L81.4,588.0L80.8,585.8L84.4,584.6L80.5,583.1L78.7,581.6L71.2,587.1L67.9,586.6L62.3,580.6L59.2,575.9L51.8,572.1L50.9,569.5L47.5,565.5L48.7,563.6L45.1,562.6L45.8,560.9L50.4,561.0L50.1,559.2L51.8,558.9L51.4,557.0L49.7,557.3L49.1,553.9L46.2,553.2L46.0,560.0L44.5,560.8L38.4,558.8L38.2,552.2L33.0,553.4L34.4,556.6L35.9,557.9L34.7,560.1L33.9,561.1L25.7,556.7L22.7,540.3L32.0,535.5L36.3,528.7L37.2,528.4L39.2,530.1L42.8,531.4L43.9,528.8L45.8,528.0L47.1,526.0L53.0,520.8L52.1,514.5L54.4,513.1L58.5,506.6L64.6,503.1L67.1,497.4L75.4,495.9L76.5,496.6L78.4,494.6L97.3,491.9L104.8,485.4L113.7,474.1L125.0,466.0L133.1,466.4L137.8,458.9L142.9,452.8L146.5,434.0L154.4,435.8L156.9,435.0L158.1,436.4L158.6,439.5L160.1,440.3L165.7,436.7L175.3,438.9L181.6,437.5L190.6,437.8L200.1,436.2L204.6,438.4L225.4,444.1L234.4,444.9L237.5,442.3L238.9,443.8L240.8,443.8L261.6,440.1L271.5,436.7L272.5,438.0L272.9,437.1L292.9,443.0L294.3,442.1L295.7,443.0L296.3,442.4L298.3,444.0L311.1,443.9L320.0,449.3L321.5,446.8L323.0,447.6L324.0,446.2L328.2,445.5L330.0,443.0L332.8,445.1L333.1,444.7L333.3,446.8L340.8,454.6L344.3,459.6L344.0,460.2L345.9,460.6L345.9,464.7L348.1,465.0L350.7,464.0L352.2,467.0L354.6,467.0L373.8,521.0L369.3,524.0L363.6,536.5L341.4,549.2Z","Tempelhof-Schöneberg":"M354.4,467.0L352.2,467.0L350.7,464.0L348.1,465.0L345.9,464.7L345.9,460.6L344.0,460.2L344.3,459.6L340.8,454.6L333.3,446.8L333.1,444.7L332.8,445.1L330.0,443.0L328.2,445.5L324.0,446.2L323.0,447.6L321.5,446.8L320.0,449.3L311.1,443.9L309.8,443.9L310.5,437.2L310.4,422.5L325.8,422.6L326.0,421.8L331.0,421.2L331.3,385.1L333.4,377.8L333.3,376.8L330.9,375.3L336.5,366.6L362.6,377.3L371.5,379.2L370.2,382.0L369.6,390.2L379.8,393.6L378.5,398.2L377.7,398.3L376.2,401.1L377.0,401.7L376.8,406.9L373.8,407.3L392.0,407.5L392.0,405.5L401.9,405.6L401.9,409.5L409.5,409.8L410.9,407.2L414.5,407.2L418.3,404.9L417.4,406.8L416.5,415.4L417.2,421.0L422.5,422.0L425.7,420.0L429.9,447.1L435.7,446.2L436.2,455.0L437.5,455.4L437.8,457.3L435.6,456.8L434.6,459.4L439.5,462.4L441.9,464.8L435.1,464.9L430.9,474.0L429.9,473.9L429.5,475.1L421.9,506.7L417.5,518.9L416.2,526.4L412.2,535.1L415.8,535.9L415.0,539.5L409.2,542.0L408.4,543.6L412.1,554.4L418.4,553.0L422.1,553.1L433.4,558.9L432.2,559.9L431.8,565.9L443.0,608.4L434.8,628.8L424.7,628.3L424.9,627.3L421.3,627.9L394.7,625.3L393.3,603.5L381.6,604.4L372.3,603.8L374.2,592.9L358.7,583.4L347.5,573.9L338.4,564.6L338.8,556.4L338.3,556.4L338.0,551.4L363.6,536.5L369.3,524.0L373.8,521.0L354.4,467.0Z","Neukölln":"M423.0,500.6L429.9,473.9L430.9,474.0L435.3,464.7L441.9,464.8L439.5,462.4L434.6,459.4L435.6,456.8L437.8,457.3L437.5,455.4L436.2,455.0L435.7,446.2L429.9,447.1L425.7,420.0L422.5,422.0L417.2,421.0L416.5,415.4L417.5,406.4L419.6,402.8L418.8,399.3L434.8,402.8L438.4,404.4L440.5,400.9L434.3,385.1L456.4,396.3L457.7,397.8L458.2,397.2L464.1,402.2L467.0,399.1L478.5,408.7L481.1,405.5L496.5,423.7L495.5,431.0L506.3,447.9L506.4,450.0L503.0,456.2L501.9,460.6L479.6,459.9L486.7,476.0L488.6,478.5L514.7,499.5L542.8,521.7L549.6,524.6L558.4,526.2L555.8,533.6L560.4,542.7L561.4,548.8L560.5,550.9L562.8,552.6L561.5,555.6L562.1,556.5L560.0,565.1L556.9,570.2L553.6,573.5L554.0,574.5L552.8,576.6L540.1,580.5L516.2,585.5L507.9,588.5L505.2,573.3L497.0,551.6L493.3,539.5L487.8,537.3L476.8,540.7L467.3,546.3L448.6,554.8L433.3,559.5L433.4,558.9L422.1,553.1L418.4,553.0L412.1,554.4L408.4,543.6L409.2,542.0L415.0,539.5L415.8,535.9L412.2,535.1L416.2,526.4L417.5,518.9L421.9,506.7L423.0,500.6Z","Treptow-Köpenick":"M819.8,540.0L817.9,548.0L822.4,555.7L823.1,558.4L826.6,560.6L828.8,565.5L824.7,568.0L823.1,573.1L823.4,576.0L818.4,580.9L817.3,579.9L816.6,580.7L814.9,579.8L813.6,581.1L812.4,580.9L811.4,582.6L809.0,584.0L805.5,582.2L803.2,582.7L801.8,580.9L800.5,580.9L791.7,589.7L789.0,590.3L786.5,593.5L783.2,594.5L781.1,598.3L779.3,599.4L779.6,596.8L778.7,597.1L777.8,600.9L769.6,609.5L767.3,610.4L766.0,608.6L765.5,610.4L764.5,610.2L763.7,613.1L764.8,613.1L765.9,615.0L768.1,614.4L774.9,619.0L779.4,617.9L777.4,626.2L780.0,625.6L781.3,626.1L780.8,630.0L774.8,639.9L772.0,643.0L772.3,645.5L770.0,645.9L771.2,647.0L768.4,645.7L765.0,646.8L761.9,643.8L758.7,642.1L755.1,642.5L750.4,646.1L745.1,648.5L743.7,652.0L741.8,653.1L739.5,656.9L738.4,662.5L739.0,665.6L737.3,665.5L735.8,667.0L733.8,673.5L730.7,675.3L730.0,677.3L727.7,678.8L726.5,686.5L723.0,691.1L720.3,697.1L721.0,703.5L719.7,704.8L716.1,706.0L713.3,704.9L712.1,702.6L710.0,702.5L703.0,692.8L701.9,688.5L702.4,685.8L703.7,685.7L704.2,667.6L705.3,659.7L707.9,655.4L714.0,651.0L715.4,647.4L714.9,641.0L709.1,639.7L710.0,636.1L709.8,626.1L698.1,628.6L692.2,618.2L664.1,634.0L665.3,629.1L663.7,625.1L664.8,622.8L660.6,615.2L656.1,610.0L652.1,608.8L651.1,607.2L651.0,603.2L649.9,602.8L649.1,600.7L649.7,595.6L647.8,592.9L635.7,597.6L612.5,604.4L576.9,602.7L576.1,599.0L576.5,593.5L578.4,585.9L578.0,584.7L579.1,584.3L580.6,579.0L569.8,585.8L560.0,579.1L552.8,576.6L554.0,574.5L553.6,573.5L556.9,570.2L560.0,565.1L562.1,556.5L561.5,555.6L562.8,552.6L560.5,550.9L561.4,548.8L560.4,542.7L555.8,533.6L558.4,526.2L547.6,524.0L540.4,520.0L491.0,480.8L486.7,476.0L479.7,459.7L501.9,460.6L503.0,456.2L506.4,450.0L506.3,447.9L495.5,431.0L496.5,423.7L481.1,405.5L478.5,408.7L467.0,399.1L464.1,402.2L458.2,397.2L458.6,395.5L464.9,387.9L468.1,387.4L472.8,382.1L476.0,381.6L487.3,385.9L488.0,386.4L487.3,388.4L488.6,389.4L502.5,396.4L505.3,399.5L506.5,403.1L507.5,401.2L510.3,401.8L511.8,405.1L516.5,401.8L518.7,401.4L521.4,402.2L524.0,405.5L525.7,411.0L530.3,410.7L535.3,412.1L538.3,421.2L542.7,427.8L550.9,426.1L558.1,429.5L559.7,427.1L571.1,441.9L582.3,427.6L585.1,429.6L593.0,431.0L592.4,429.9L606.9,431.1L613.7,429.7L614.4,430.4L615.5,430.2L616.9,428.4L623.5,424.2L624.5,424.5L626.1,418.4L631.8,415.3L634.4,417.4L640.0,415.1L660.7,432.1L667.3,431.9L667.0,435.5L675.6,438.3L678.1,435.3L683.1,436.8L683.0,440.8L684.1,440.8L684.2,441.7L683.4,444.6L685.1,445.0L685.9,444.4L684.9,441.7L685.3,440.2L688.1,440.3L687.5,439.7L688.3,430.2L691.8,430.5L695.4,427.5L701.7,425.2L710.5,419.0L716.8,420.0L725.6,424.2L729.2,427.6L734.6,430.1L736.6,430.2L740.2,429.0L740.6,430.1L743.8,431.4L754.4,439.3L759.5,445.7L764.2,447.6L775.2,449.6L777.8,457.1L779.2,465.3L778.8,467.8L786.6,468.8L787.8,462.8L787.4,458.4L785.0,458.0L783.4,449.2L779.7,441.2L782.4,441.4L787.9,446.8L795.0,451.3L800.6,452.2L806.3,464.7L816.9,476.9L821.4,477.7L824.9,477.2L825.0,477.9L827.6,479.2L841.9,481.2L847.5,483.7L849.5,486.6L850.8,486.3L848.2,492.1L851.6,492.8L849.4,502.0L856.4,503.1L855.2,506.6L848.3,505.6L850.6,495.5L843.5,495.8L835.5,502.8L834.0,513.2L828.3,512.5L828.2,513.2L819.8,511.4L814.9,508.9L809.1,504.6L813.5,508.6L817.7,511.1L830.5,514.1L829.1,521.5L832.6,522.9L832.0,525.8L831.4,526.5L827.5,525.9L819.3,538.5L819.8,540.0Z","Marzahn-Hellersdorf":"M556.0,347.1L557.0,326.7L556.1,310.1L553.9,304.3L561.5,302.8L572.1,298.1L571.7,297.5L572.9,296.6L566.7,270.2L564.4,264.0L575.0,253.7L584.0,242.3L587.4,241.0L589.5,238.7L612.8,229.7L615.3,228.2L616.9,225.0L617.9,227.8L625.9,226.3L628.4,228.2L629.5,231.8L634.0,231.9L636.3,238.9L636.0,243.9L637.0,246.8L637.6,254.8L641.5,263.4L641.7,268.1L640.0,275.3L680.1,286.6L699.5,289.5L700.8,290.5L703.0,290.6L703.6,293.3L699.7,299.4L699.0,300.0L696.1,299.3L694.8,300.1L692.7,299.3L691.0,300.3L687.7,299.1L688.3,303.7L688.8,307.4L687.7,308.3L688.7,315.2L696.0,314.4L707.3,314.7L714.2,316.2L727.5,315.9L729.4,323.8L725.4,327.7L709.5,338.9L701.2,347.7L698.0,352.8L693.1,364.1L690.1,378.6L686.7,388.5L693.7,390.8L675.4,415.8L673.7,426.3L677.3,427.9L670.9,436.8L667.0,435.5L667.3,431.9L660.7,432.1L640.0,415.1L634.4,417.4L631.8,415.3L626.1,418.4L624.5,424.5L623.5,424.2L616.9,428.4L615.5,430.2L614.4,430.4L613.7,429.7L606.9,431.1L597.5,430.1L596.0,423.5L593.0,417.8L592.3,417.8L592.3,412.3L594.8,408.3L595.1,406.2L590.3,393.4L588.4,390.5L587.6,384.4L585.2,380.2L581.9,379.6L576.6,365.4L578.0,363.6L577.8,356.3L579.9,356.5L579.2,352.0L577.2,349.9L575.1,348.9L557.7,348.7L556.0,348.3L556.0,347.1Z","Lichtenberg":"M535.3,412.1L530.3,410.7L525.7,411.0L524.0,405.5L521.4,402.2L522.4,400.6L519.1,398.6L518.7,397.2L514.3,393.8L513.3,393.6L499.6,378.7L494.0,377.4L497.2,366.2L500.0,362.6L499.6,362.2L503.5,355.4L502.5,349.3L503.1,346.4L505.1,347.4L505.4,346.7L503.9,345.8L501.0,337.7L495.7,330.6L492.2,328.2L486.8,326.8L483.0,324.7L478.7,319.1L484.2,316.9L487.6,310.2L494.2,306.0L493.1,303.1L491.3,302.0L492.4,298.3L495.6,294.3L492.1,278.8L492.5,278.3L495.7,279.5L507.7,279.9L508.7,278.7L507.4,276.3L507.9,275.6L510.9,275.6L515.8,270.0L526.1,273.3L527.6,267.0L526.8,262.8L521.6,254.3L514.9,251.3L515.7,246.0L512.7,245.5L513.3,242.2L512.6,242.0L517.6,235.7L511.4,230.8L511.6,228.8L507.5,228.7L508.2,218.5L508.8,218.5L507.8,211.6L508.8,206.6L510.2,207.0L510.6,205.6L512.6,205.5L516.8,195.8L519.3,193.3L531.3,185.6L539.4,180.3L543.1,189.0L561.3,187.8L567.3,188.9L591.5,197.5L591.2,198.2L601.7,205.3L608.0,211.2L612.9,217.4L616.9,225.0L615.3,228.2L612.8,229.7L589.5,238.7L587.4,241.0L584.0,242.3L575.0,253.7L564.6,263.8L566.7,270.2L572.9,296.6L571.7,297.5L572.1,298.1L561.5,302.8L553.9,304.3L556.1,310.1L557.0,326.7L556.0,348.3L575.1,348.9L577.2,349.9L579.2,352.0L579.9,356.5L577.8,356.3L578.0,363.6L576.6,365.4L581.9,379.6L585.2,380.2L587.6,384.4L588.4,390.5L590.3,393.4L595.1,406.2L594.8,408.3L592.3,412.3L592.3,417.8L593.0,417.8L596.0,423.5L597.5,430.1L598.1,430.3L592.4,429.9L593.0,431.0L585.1,429.6L582.3,427.6L571.1,441.9L559.7,427.1L558.1,429.5L550.9,426.1L542.7,427.8L538.3,421.2L535.3,412.1Z","Reinickendorf":"M344.0,193.3L346.0,195.0L346.9,195.0L346.8,195.6L349.7,198.4L363.7,210.9L364.4,210.8L373.3,219.3L378.2,222.7L382.9,227.1L383.8,229.0L387.0,230.0L388.0,229.4L394.5,235.2L393.9,235.9L395.7,237.7L394.0,239.6L389.6,238.8L385.7,241.4L382.5,241.9L380.7,253.2L372.9,253.4L367.7,258.1L365.8,258.3L365.0,252.1L359.6,253.5L359.1,250.7L345.9,250.6L331.1,245.4L324.5,251.1L323.4,250.1L318.3,249.6L317.5,251.7L315.9,252.9L307.1,255.0L297.1,259.1L287.0,277.3L233.5,275.7L228.4,274.6L223.8,272.1L202.2,254.5L196.0,247.9L196.7,242.2L194.6,238.6L194.3,235.5L192.5,231.7L192.2,227.7L184.5,219.6L183.4,216.8L183.5,210.8L180.0,205.9L185.0,190.6L184.5,188.6L180.1,183.3L175.1,179.5L171.3,175.1L164.0,164.4L163.1,160.5L163.8,158.2L169.7,154.5L179.5,133.9L181.9,132.0L185.6,123.3L186.6,115.4L192.3,115.2L193.2,115.5L193.3,116.3L198.8,117.3L210.3,116.4L213.7,115.5L218.2,117.5L235.9,116.6L240.7,118.4L241.9,102.8L238.5,93.5L238.2,90.2L247.4,92.2L265.0,89.3L265.5,74.4L266.0,74.7L266.7,65.9L262.7,65.7L263.7,49.4L269.9,51.2L277.2,52.2L288.2,52.5L293.9,51.7L295.8,55.0L297.6,56.2L285.6,64.1L295.5,83.9L296.5,83.6L296.7,86.1L295.3,91.1L292.9,92.4L293.8,96.6L292.2,97.0L292.6,98.2L296.6,106.3L297.7,110.7L297.1,111.8L297.8,112.0L296.0,113.7L288.9,116.5L288.3,117.7L301.2,115.7L308.5,118.5L314.6,119.4L320.6,121.3L330.5,127.0L332.7,126.4L333.1,125.5L337.4,125.8L339.6,124.7L348.4,124.5L348.9,126.8L352.9,125.0L356.5,126.3L357.0,125.6L358.4,125.7L359.0,124.1L360.1,124.5L364.0,122.0L364.5,122.9L366.0,121.2L368.4,121.5L378.3,144.1L379.6,150.4L379.5,157.3L372.5,174.1L360.2,190.8L349.2,191.8L344.0,193.3Z"},"lakes":"M790.0,589.1L777.4,597.0L777.4,600.5L770.0,608.9L765.4,608.3L761.5,615.0L755.6,617.1L748.0,625.4L738.5,625.7L730.6,630.0L726.9,628.2L724.2,616.5L728.1,619.9L732.3,616.6L732.6,611.6L735.8,616.2L742.9,616.6L746.5,609.3L753.3,607.5L752.0,602.4L758.9,594.5L769.5,591.5L773.5,584.8L778.2,582.5L790.0,589.1ZM672.8,566.3L658.7,558.3L644.8,556.8L637.1,552.4L634.9,540.2L640.1,537.4L639.6,547.7L645.0,552.3L656.8,549.6L675.6,559.0L690.7,559.3L694.4,565.5L693.8,568.9L702.9,576.7L704.4,583.5L706.0,580.6L713.7,588.3L717.8,599.1L716.9,609.0L724.2,616.5L727.2,626.8L724.3,631.0L721.2,623.9L722.0,620.0L717.2,620.7L708.5,610.9L707.8,606.1L710.2,600.3L706.9,592.8L689.9,581.8L684.9,564.3L672.8,566.3ZM170.0,294.6L178.7,276.5L180.9,264.0L184.6,265.1L190.5,250.8L193.5,247.6L192.1,246.0L194.7,241.8L193.3,239.4L207.1,237.4L211.3,225.7L217.6,222.6L220.1,213.0L229.4,207.5L229.8,201.1L234.1,200.8L232.9,203.2L235.1,204.4L237.9,196.4L248.7,193.6L254.7,203.5L252.9,208.9L253.9,217.3L247.2,216.1L234.2,226.5L227.7,244.3L212.8,250.7L209.5,256.0L200.6,253.6L192.7,255.1L189.7,270.1L190.8,277.7L187.0,293.4L175.8,289.2L170.0,294.6ZM84.6,513.5L78.2,519.8L66.8,522.1L64.8,520.0L57.3,528.8L49.1,527.4L44.1,515.1L45.6,509.7L46.1,509.0L49.8,507.6L50.2,503.8L63.9,495.0L75.7,493.2L79.7,485.5L91.3,485.7L97.5,474.1L111.0,467.8L116.0,459.7L136.3,452.0L136.1,444.6L142.1,433.0L140.6,421.2L144.2,408.9L139.0,397.8L142.7,389.3L140.7,380.8L150.1,366.4L166.5,371.5L174.9,369.1L175.1,372.6L156.0,389.8L157.4,383.4L154.4,384.1L153.6,391.2L150.1,395.5L149.7,402.2L154.3,410.1L149.9,423.7L156.2,445.7L149.0,451.4L145.5,471.8L148.9,474.6L148.0,479.0L146.4,479.1L145.3,480.2L135.9,481.2L130.8,488.1L132.9,509.0L140.1,515.0L140.0,519.5L128.7,537.8L117.7,534.4L113.6,528.8L120.0,522.2L120.9,513.6L118.3,508.3L108.6,499.9L101.3,498.5L89.5,513.5L84.6,513.5ZM-49.5,616.4L-53.1,622.9L-39.5,628.2L-42.1,636.8L-50.5,643.7L-52.6,654.2L-54.5,658.2L-61.6,659.0L-60.7,666.1L-66.8,675.3L-79.8,681.3L-96.7,680.4L-94.7,675.4L-91.4,674.3L-95.8,671.1L-90.2,664.7L-78.4,665.4L-75.4,655.0L-71.9,652.7L-72.0,643.6L-69.8,640.2L-66.4,640.8L-68.3,637.9L-66.8,631.3L-60.9,625.7L-57.6,613.7L-49.5,616.4ZM705.0,693.0L707.9,691.4L711.3,694.4L712.9,701.0L706.2,702.3L700.5,697.6L697.2,670.5L698.9,661.0L703.9,653.0L711.5,648.8L710.3,648.1L712.7,636.9L724.3,631.0L719.3,638.0L719.9,649.5L710.5,663.7L711.9,679.9L711.1,683.6L705.9,685.0L703.8,689.3L705.0,693.0ZM-22.1,495.7L-11.7,489.3L-24.7,476.1L-5.7,478.9L-2.3,483.2L-3.2,491.6L-6.2,494.6L-10.2,493.0L-13.1,497.1L-23.5,500.8L-27.0,495.6L-22.1,495.7ZM185.7,117.9L187.5,117.7L186.9,128.2L180.1,147.0L173.8,156.0L167.1,158.9L164.1,155.6L166.7,152.4L167.7,145.0L171.8,140.5L174.7,141.1L175.8,135.0L181.4,131.2L185.7,117.9ZM739.0,665.5L739.4,657.8L742.0,653.0L755.2,642.7L768.6,646.0L771.7,653.1L774.9,652.9L769.9,657.5L756.6,656.2L755.4,653.8L751.9,664.0L743.0,673.4L739.0,665.5ZM10.2,537.2L5.1,538.8L-0.3,535.0L0.2,527.1L-5.5,523.7L-6.0,519.2L-23.5,500.8L-16.8,500.7L-7.0,508.0L0.8,517.3L6.0,529.5L12.7,532.7L20.2,527.9L30.7,531.3L35.2,537.3L26.3,552.5L13.0,547.0L10.5,544.3L10.2,537.2ZM694.7,525.4L684.6,519.6L682.3,507.6L684.7,495.5L688.0,490.3L698.0,485.2L719.1,481.7L748.7,487.3L755.3,504.9L752.8,512.6L749.7,511.1L729.2,519.2L718.0,529.4L701.9,524.0L694.7,525.4ZM706.4,702.2L717.7,701.7L726.5,686.9L727.8,678.8L739.0,665.5L733.4,683.6L728.8,688.6L729.1,691.5L733.9,691.1L727.0,703.0L726.0,709.7L722.9,710.4L720.8,707.1L715.9,709.2L706.4,702.2ZM43.7,488.1L39.2,493.2L37.5,499.8L32.8,502.6L33.0,508.0L28.8,512.6L29.5,515.8L25.9,515.3L28.1,520.4L25.9,521.9L20.5,517.8L30.9,499.4L26.7,493.1L31.1,494.2L36.7,484.2L36.6,475.6L44.3,475.0L45.4,479.8L43.7,488.1ZM-47.3,463.7L-50.9,492.4L-71.3,488.3L-73.8,480.1L-71.5,461.1L-49.6,461.2L-47.3,463.7Z","riv":"M623.3,482.0L621.4,494.3L627.7,504.3L626.2,520.3L633.6,528.5L639.4,550.6L687.1,562.4L692.0,574.1L710.0,590.8L713.5,610.2L728.9,623.2L715.7,638.3L714.4,650.6L704.9,661.5L701.8,688.2L709.4,712.2L708.4,735.8L712.9,741.5L711.0,767.5M-75.4,668.7L-58.0,625.6L-44.6,606.5L-30.2,597.1L-18.1,603.2L3.1,586.4L23.5,559.1L24.6,537.5L50.5,523.2L60.5,500.5L105.7,482.1L142.1,453.7L146.6,434.7L148.5,391.1L159.0,374.2L168.7,337.3L161.6,313.5L171.9,301.6L171.9,289.8L195.6,249.8L192.3,228.4L183.3,215.6L182.5,188.1L162.0,160.4L173.3,145.8L182.1,117.0L182.4,54.7L220.3,-4.6L225.1,-23.8L216.8,-58.4M952.8,669.4L926.2,665.0L909.6,644.6L897.6,642.6L898.7,633.7L890.2,615.4L881.9,615.6L861.0,597.6L836.4,598.1L839.8,587.6L835.7,578.4L837.6,571.3L817.5,548.0L824.4,535.9L808.1,538.1L798.2,527.6L760.3,521.0L748.6,508.6L679.2,490.3L660.1,479.8L634.7,485.6L619.7,480.0L611.8,469.7L582.2,465.5L564.7,470.7L536.8,449.6L527.8,430.7L528.3,414.8L523.5,401.9L507.9,399.9L437.1,351.0L417.7,345.9L407.8,333.1L395.6,331.2L383.7,337.6L373.8,329.8L355.8,341.5L337.9,330.1L325.6,342.2L315.2,326.0L305.1,335.7L282.8,331.3L276.8,314.2L225.1,320.7L200.3,306.8L170.1,304.2","lab":{"Mitte":[366.8,309.7],"Friedrichshain-Kreuzberg":[444.1,368.8],"Pankow":[458.9,178.7],"Charlottenburg-Wilmersdorf":[248.2,374.5],"Spandau":[134.9,324.1],"Steglitz-Zehlendorf":[209.6,509.3],"Tempelhof-Schöneberg":[385.2,496.4],"Neukölln":[477.1,496.6],"Treptow-Köpenick":[670.8,520.0],"Marzahn-Hellersdorf":[630.7,333.7],"Lichtenberg":[545.1,305.6],"Reinickendorf":[274.3,181.9]}};
 var BZJA={"Mitte":"ミッテ区","Friedrichshain-Kreuzberg":"フリードリヒスハイン＝クロイツベルク区","Pankow":"パンコウ区","Charlottenburg-Wilmersdorf":"シャルロッテンブルク＝ヴィルマースドルフ区","Spandau":"シュパンダウ区","Steglitz-Zehlendorf":"シュテーグリッツ＝ツェーレンドルフ区","Tempelhof-Schöneberg":"テンペルホーフ＝シェーネベルク区","Neukölln":"ノイケルン区","Treptow-Köpenick":"トレプトウ＝ケーペニック区","Marzahn-Hellersdorf":"マルツァーン＝ヘラースドルフ区","Lichtenberg":"リヒテンベルク区","Reinickendorf":"ライニケンドルフ区"};
 var OT2BEZ={};(function(){var m={"Mitte":"Mitte,Tiergarten,Moabit,Wedding,Gesundbrunnen,Hansaviertel","Friedrichshain-Kreuzberg":"Friedrichshain,Kreuzberg","Pankow":"Prenzlauer Berg,Pankow,Weißensee,Heinersdorf,Buch","Charlottenburg-Wilmersdorf":"Charlottenburg,Westend,Wilmersdorf,Grunewald,Halensee,Schmargendorf","Spandau":"Spandau,Siemensstadt,Haselhorst,Kladow,Gatow","Steglitz-Zehlendorf":"Dahlem,Lichterfelde,Steglitz,Zehlendorf,Wannsee,Lankwitz,Nikolassee,Schlachtensee","Tempelhof-Schöneberg":"Schöneberg,Friedenau,Tempelhof,Mariendorf","Neukölln":"Neukölln,Britz,Buckow,Rudow,Gropiusstadt","Treptow-Köpenick":"Treptow,Alt-Treptow,Köpenick,Adlershof,Plänterwald,Oberschöneweide,Niederschöneweide,Johannisthal","Marzahn-Hellersdorf":"Marzahn,Hellersdorf,Biesdorf,Kaulsdorf,Mahlsdorf","Lichtenberg":"Lichtenberg,Karlshorst,Rummelsburg,Hohenschönhausen,Friedrichsfelde","Reinickendorf":"Reinickendorf,Märkisches Viertel,Tegel,Frohnau,Hermsdorf,Wittenau"};Object.keys(m).forEach(function(k){m[k].split(",").forEach(function(o){OT2BEZ[o]=k;});});})();
-var BL={"Mitte":"t","Tiergarten":"b","Schöneberg":"b","Kreuzberg":"r","Dahlem":"l","Prenzlauer Berg":"r","Moabit":"t","Wedding":"t","Westend":"t","Charlottenburg":"bl","Wilmersdorf":"l","Marzahn":"t","Neukölln":"r","Friedrichshain":"r","Spandau":"l","Lichterfelde":"r","Märkisches Viertel":"r","Reinickendorf":"l"};
+var BL={"Mitte":"tl","Tiergarten":"bl","Schöneberg":"b","Kreuzberg":"r","Dahlem":"l","Prenzlauer Berg":"r","Moabit":"l","Wedding":"t","Westend":"l","Charlottenburg":"bl","Wilmersdorf":"l","Marzahn":"t","Neukölln":"r","Friedrichshain":"tr","Spandau":"l","Lichterfelde":"r","Märkisches Viertel":"r","Reinickendorf":"l"};
+var BOUT={"Marzahn":1,"Märkisches Viertel":1,"Spandau":1,"Reinickendorf":1,"Lichterfelde":1,"Neukölln":1,"Friedrichshain":1};
 var BZOFF={"Lichtenberg":[28,52]};
 var JA2={"Offenbach am Main":"オッフェンバッハ","Braunschweig":"ブラウンシュヴァイク","Chemnitz":"ケムニッツ","Augsburg":"アウクスブルク","Bielefeld":"ビーレフェルト","Rostock":"ロストック","Münster":"ミュンスター","Schwerte":"シュヴェルテ","Willich":"ヴィリッヒ","Wiesloch":"ヴィースロッホ","Bad Kissingen":"バート・キッシンゲン","Weikersheim":"ヴァイカースハイム","Osnabrück":"オスナブリュック","Erfurt":"エアフルト","Lübeck":"リューベック","Polling":"ポリング","Groitzsch":"グロイチュ","Baden-Baden":"バーデン＝バーデン","Fürstenfeldbruck":"フュルステンフェルトブルック","Trier":"トリーア","Jena":"イェーナ","Bochum":"ボーフム","Flörsheim am Main":"フレールスハイム","Siegen":"ジーゲン","Sinsheim":"ジンスハイム","Stadtbergen":"シュタットベルゲン","Mülheim an der Ruhr":"ミュールハイム・アン・デア・ルール","Leverkusen":"レーバークーゼン","Saarbrücken":"ザールブリュッケン","Mannheim":"マンハイム","Dortmund":"ドルトムント","Essen":"エッセン","Bremen":"ブレーメン","Nürnberg":"ニュルンベルク","Potsdam":"ポツダム","Dresden":"ドレスデン","Neuss":"ノイス","Leipzig":"ライプツィヒ"};
 function cja(c){return CITY_JA[c]||JA2[c]||c;}
 function cbi(c){return bi({ja:cja(c),de:c});}
-var mapSel={city:"Berlin",bez:null};
+var mapSel={city:null,bez:null,bz:null},mapOpen=null;
 function bezOf(ev){
   var d=ev.district||"";if(BEZ_LL[d])return d;
   var m=d.match(/\(([^)]+)\)/);if(m&&BEZ_LL[m[1]])return m[1];
@@ -635,8 +659,29 @@ function svgName(ja,de,x,y,anchor,cls){
   var a=' x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" text-anchor="'+anchor+'"';
   return '<text class="ja '+cls+'"'+a+'>'+esc(ja)+'</text><text class="de '+cls+'"'+a+'>'+esc(de)+'</text>';
 }
+function mapTodayIso(){return iso(TODAY);}
+function mapRow(e){
+  var t=mapTodayIso(),mj=e.scale==="major";
+  var place=[e.venue,e.city==="Berlin"?(e.district||""):""].filter(Boolean).join(" · ");
+  return '<div class="mr'+(mj?' mj':'')+(mapOpen===e.id?' open':'')+'" data-mid="'+esc(e.id)+'" tabindex="0" role="button" aria-expanded="'+(mapOpen===e.id)+'">'+
+    '<div class="mrd">'+bi(when(e))+'</div>'+
+    '<div class="mrt">'+(mj?'<span class="mjtag">'+bi({ja:"大型",de:"Groß"})+'</span>':'')+'<b>'+bi(e.title)+'</b><span class="mrp">'+esc(place)+'</span></div>'+
+    '<div class="mrc">'+catTag(e.category)+'</div></div>'+
+    (mapOpen===e.id?'<div class="mrx" id="mrx"></div>':'');
+}
+function mapList(list){
+  var t=mapTodayIso(),mj=list.filter(function(e){return e.scale==="major";}),rest=list.filter(function(e){return e.scale!=="major";});
+  var now=rest.filter(function(e){return String(e.start)<=t;}),next=rest.filter(function(e){return String(e.start)>t;});
+  var h='';
+  if(mj.length)h+='<h5 class="mgh">'+bi({ja:"大型イベント",de:"Großereignisse"})+'</h5>'+mj.map(mapRow).join("");
+  if(now.length)h+='<h5 class="mgh">'+bi({ja:"開催中",de:"Läuft gerade"})+'</h5>'+now.map(mapRow).join("");
+  if(next.length)h+='<h5 class="mgh">'+bi({ja:"今後",de:"Demnächst"})+'</h5>'+next.map(mapRow).join("");
+  if(!list.length)h='<p class="mempty">'+bi({ja:"この条件ではイベントがありません。上のフィルターを変えてみてください。",de:"Mit diesen Filtern gibt es hier keine Termine."})+'</p>';
+  return h;
+}
 function renderMap(){
   var p=document.getElementById("p-map");if(!p)return;
+  var keepScroll=p.querySelector(".mplist");var sc=keepScroll?keepScroll.scrollTop:0;
   var evs=mapEvents(),by={},bez={},none=[];
   evs.forEach(function(e){
     if(!CITY_LL[e.city]&&typeof e.lat==="number"&&typeof e.lon==="number")CITY_LL[e.city]=[e.lon,e.lat];
@@ -645,66 +690,99 @@ function renderMap(){
     if(e.city==="Berlin"){var z=bezOf(e);if(z)(bez[z]=bez[z]||[]).push(e);}
   });
   var cities=Object.keys(by).sort(function(a,b){return by[a].length-by[b].length;});
-  if(mapSel.city&&!by[mapSel.city]&&mapSel.city!=="*")mapSel={city:cities.length?cities[cities.length-1]:null,bez:null};
+  if(mapSel.city&&mapSel.city!=="*"&&!by[mapSel.city])mapSel={city:null,bez:null,bz:null};
+  var major={};evs.forEach(function(e){if(e.scale==="major")major[e.city]=1;});
+  var inB=mapSel.city==="Berlin";
+  /* ---- Germany ---- */
   var G=MAPG,P=function(ll){return[(ll[0]-G.L0)*G.K*G.sc,(G.L1-ll[1])*G.sc];};
-  var R=function(n){return 3.5+3.1*Math.sqrt(n);};
-  var LBL={"Köln":"l","Bonn":"l","Essen":"l","Dortmund":"r","Düsseldorf":"l","Wiesbaden":"l","Frankfurt am Main":"r","Offenbach am Main":"b","Mannheim":"l","Leipzig":"r","Hannover":"r","Potsdam":"b","Bielefeld":"r"};
-  var s='<svg class="mapde" viewBox="-150 -10 '+(G.W+230)+' '+(G.H+20)+'" role="img" aria-label="Deutschland"><path class="land" d="'+G.d+'"/>';
+  var R=function(n){return 4.5+3.1*Math.sqrt(n);};
+  var LBL={"Köln":"l","Bonn":"l","Essen":"l","Düsseldorf":"l","Wiesbaden":"l","Frankfurt am Main":"r","Offenbach am Main":"b","Mannheim":"l","Leipzig":"r","Hannover":"r","Potsdam":"b","Bielefeld":"r","Dortmund":"r"};
+  var s='<svg class="mapde" viewBox="-150 -10 '+(G.W+230)+' '+(G.H+20)+'" role="group" aria-label="'+bi({ja:"ドイツ地図",de:"Deutschlandkarte"}).replace(/<[^>]+>/g,"")+'"><path class="land" d="'+G.d+'"/>';
   var labs='';
-  var major={};evs.forEach(function(e){if(e.scale==="major")(major[e.city]=major[e.city]||[]).push(e);});
   cities.slice().reverse().forEach(function(c){
-    var n=by[c].length,xy=P(CITY_LL[c]),r=R(n),on=mapSel.city===c;
-    s+='<g class="dot'+(on?' on':'')+'" data-city="'+esc(c)+'" tabindex="0" role="button"><title>'+esc((cja(c))+' / '+c+' · '+n)+'</title><circle class="hit" cx="'+xy[0].toFixed(1)+'" cy="'+xy[1].toFixed(1)+'" r="'+Math.max(r,11).toFixed(1)+'"/><circle class="m" cx="'+xy[0].toFixed(1)+'" cy="'+xy[1].toFixed(1)+'" r="'+r.toFixed(1)+'"/>';
-    if(n>=4)s+='<text class="n" x="'+xy[0].toFixed(1)+'" y="'+(xy[1]+5).toFixed(1)+'" text-anchor="middle">'+n+'</text>';
-    if(major[c])s+='<circle class="mj" cx="'+xy[0].toFixed(1)+'" cy="'+xy[1].toFixed(1)+'" r="'+(r+4).toFixed(1)+'"/>';
-    if(n>=3||on||major[c]){var dd=LBL[c]||"r",lx=dd==="l"?xy[0]-r-5:dd==="r"?xy[0]+r+5:xy[0],ly=dd==="b"?xy[1]+r+20:xy[1]+6;labs+=svgName(cja(c),c,lx,ly,dd==="l"?"end":dd==="r"?"start":"middle","lb"+(on?" on":""));}
+    var n=by[c].length,xy=P(CITY_LL[c]),r=R(n),on=mapSel.city===c,x=xy[0].toFixed(1),y=xy[1].toFixed(1);
+    s+='<g class="dot'+(on?' on':'')+'" data-city="'+esc(c)+'" tabindex="0" role="button" aria-label="'+esc(cja(c)+' '+c+' '+n)+'"><circle class="hit" cx="'+x+'" cy="'+y+'" r="'+Math.max(r,12).toFixed(1)+'"/>'+(on?'<circle class="halo" cx="'+x+'" cy="'+y+'" r="'+(r+6).toFixed(1)+'"/>':'')+'<circle class="m" cx="'+x+'" cy="'+y+'" r="'+r.toFixed(1)+'"/>';
+    if(n>=4)s+='<text class="n" x="'+x+'" y="'+(xy[1]+5).toFixed(1)+'" text-anchor="middle">'+n+'</text>';
+    if(major[c])s+='<text class="star" x="'+(xy[0]+r*.72).toFixed(1)+'" y="'+(xy[1]-r*.55).toFixed(1)+'" text-anchor="middle">★</text>';
     s+='</g>';
+    if(n>=3||on||major[c]){var dd=LBL[c]||"r",lx=dd==="l"?xy[0]-r-6:dd==="r"?xy[0]+r+6:xy[0],ly=dd==="b"?xy[1]+r+21:xy[1]+6;labs+=svgName(cja(c),c,lx,ly,dd==="l"?"end":dd==="r"?"start":"middle","lb"+(on?" on":""));}
   });
   s+='<g class="labs">'+labs+'</g></svg>';
-  /* Berlin */
-  var BG=BLN,PB=function(ll){return[(ll[0]-BG.L0)*BG.K*BG.sc,(BG.LA1-ll[1])*BG.sc];};
-  var bzc={};Object.keys(bez).forEach(function(z){var k=OT2BEZ[z];if(k)bzc[k]=(bzc[k]||0)+bez[z].length;});
-  var bmax=Math.max.apply(null,Object.keys(bzc).map(function(k){return bzc[k];}).concat([1]));
-  var b='<svg class="mapbe" viewBox="0 0 '+BG.W+' '+BG.H+'" role="img" aria-label="Berlin">';
-  b+='<path class="bzbase" d="'+Object.keys(BG.bez).map(function(k){return BG.bez[k];}).join('')+'"/>';
-  Object.keys(BG.bez).forEach(function(k){var n=bzc[k]||0,on=mapSel.bz===k;
-    b+='<path class="bz'+(on?' on':'')+'" data-bz="'+esc(k)+'" d="'+BG.bez[k]+'" style="fill-opacity:'+(n?(0.07+0.2*n/bmax).toFixed(3):0)+'"><title>'+esc(BZJA[k]+' / '+k+' · '+n)+'</title></path>';});
-  b+='<clipPath id="bclip"><path d="'+Object.keys(BG.bez).map(function(k){return BG.bez[k];}).join('')+'"/></clipPath><g clip-path="url(#bclip)"><path class="lake" d="'+BG.lakes+'"/><path class="riv" d="'+BG.riv+'"/></g>';
-  var used={};Object.keys(bez).forEach(function(z){used[z]=1;});
-  Object.keys(BG.lab).forEach(function(k){if(bzc[k])return;var p=BG.lab[k],o=BZOFF[k]||[0,0];b+=svgName(BZJA[k],k,p[0]+o[0],p[1]+o[1],"middle","bzl");});
-  var blabs='';
-  Object.keys(bez).sort(function(a,c){return bez[c].length-bez[a].length;}).forEach(function(z){
-    var n=bez[z].length,xy=PB(BEZ_LL[z]),r=4+3*Math.sqrt(n),on=mapSel.bez===z;
-    b+='<g class="dot'+(on?' on':'')+'" data-bez="'+esc(z)+'" tabindex="0" role="button"><title>'+esc((BEZ_JA[z]||z)+' / '+z+' · '+n)+'</title><circle class="hit" cx="'+xy[0].toFixed(1)+'" cy="'+xy[1].toFixed(1)+'" r="'+Math.max(r,12).toFixed(1)+'"/><circle class="m" cx="'+xy[0].toFixed(1)+'" cy="'+xy[1].toFixed(1)+'" r="'+r.toFixed(1)+'"/>';
-    if(n>=2)b+='<text class="n" x="'+xy[0].toFixed(1)+'" y="'+(xy[1]+4).toFixed(1)+'" text-anchor="middle">'+n+'</text>';
-    var d=BL[z]||"r",lx=d==="l"?xy[0]-r-5:d==="r"?xy[0]+r+5:d==="bl"?xy[0]+r*.8:d==="tr"?xy[0]+r*.5:xy[0],ly=(d==="t"||d==="tr")?xy[1]-r-6:(d==="b"||d==="bl")?xy[1]+r+15:xy[1]+4.5,an=(d==="l"||d==="bl")?"end":(d==="r"||d==="tr")?"start":"middle";
-    blabs+=svgName(BEZ_JA[z]||z,z,lx,ly,an,"lb"+(on?" on":""));
-    b+='</g>';
-  });
-  b+='<g class="labs">'+blabs+'</g><g class="leg" transform="translate(14,'+(BG.H-18)+')"><rect width="22" height="10" class="lake"/>'+svgName("川・湖","Gewässer",30,9,"start","bzl")+'</g></svg>';
-  /* list */
-  var list=[],head;
-  if(mapSel.bz){list=evs.filter(function(e){var z=e.city==="Berlin"&&bezOf(e);return z&&OT2BEZ[z]===mapSel.bz;});head=bi({ja:"ベルリン・"+BZJA[mapSel.bz],de:"Berlin-"+mapSel.bz});}
-  else if(mapSel.bez){list=bez[mapSel.bez]||[];head=bi({ja:"ベルリン・"+(BEZ_JA[mapSel.bez]||mapSel.bez),de:"Berlin-"+mapSel.bez});}
-  else if(mapSel.city==="*"){list=none;head=bi({ja:"ドイツ全国",de:"Deutschlandweit"});}
-  else if(mapSel.city){list=by[mapSel.city]||[];head=cbi(mapSel.city);}
-  var top=cities.slice().reverse().filter(function(c){return by[c].length>=2||mapSel.city===c;});
-  var chips_unused='<div class="mapchips">'+top.map(function(c){return '<button class="chip'+(mapSel.city===c&&!mapSel.bez?' on':'')+'" data-city="'+esc(c)+'">'+city(c)+' <small>'+by[c].length+'</small></button>';}).join("")+(none.length?'<button class="chip'+(mapSel.city==="*"?' on':'')+'" data-city="*">'+bi({ja:"全国",de:"Bundesweit"})+' <small>'+none.length+'</small></button>':'')+'</div>';
+  /* ---- Berlin ---- */
+  var b='';
+  if(inB){
+    var BG=BLN,PB=function(ll){return[(ll[0]-BG.L0)*BG.K*BG.sc,(BG.LA1-ll[1])*BG.sc];};
+    var bzc={};Object.keys(bez).forEach(function(z){var k=OT2BEZ[z];if(k)bzc[k]=(bzc[k]||0)+bez[z].length;});
+    var bmax=Math.max.apply(null,Object.keys(bzc).map(function(k){return bzc[k];}).concat([1]));
+    var all=Object.keys(BG.bez).map(function(k){return BG.bez[k];}).join('');
+    b='<svg class="mapbe" viewBox="0 0 '+BG.W+' '+BG.H+'" role="group" aria-label="Berlin"><path class="bzbase" d="'+all+'"/>';
+    Object.keys(BG.bez).forEach(function(k){var n=bzc[k]||0,on=mapSel.bz===k;
+      b+='<path class="bz'+(on?' on':'')+'" data-bz="'+esc(k)+'" data-tip="'+esc(BZJA[k]+'|'+k+'|'+n)+'" d="'+BG.bez[k]+'" style="fill-opacity:'+(n?(0.08+0.22*n/bmax).toFixed(3):0)+'"/>';});
+    b+='<clipPath id="bclip"><path d="'+all+'"/></clipPath><g clip-path="url(#bclip)"><path class="lake" d="'+BG.lakes+'"/><path class="riv" d="'+BG.riv+'"/></g>';
+    Object.keys(BG.lab).forEach(function(k){if(bzc[k])return;var q=BG.lab[k],o=BZOFF[k]||[0,0];b+=svgName(BZJA[k],k,q[0]+o[0],q[1]+o[1],"middle","bzl");});
+    var blabs='';
+    Object.keys(bez).sort(function(a,c){return bez[c].length-bez[a].length;}).forEach(function(z){
+      var n=bez[z].length,xy=PB(BEZ_LL[z]),r=8+3.6*Math.sqrt(n),on=mapSel.bez===z,x=xy[0].toFixed(1),y=xy[1].toFixed(1);
+      b+='<g class="dot'+(on?' on':'')+'" data-bez="'+esc(z)+'" tabindex="0" role="button" aria-label="'+esc((BEZ_JA[z]||z)+' '+z+' '+n)+'"><circle class="hit" cx="'+x+'" cy="'+y+'" r="'+Math.max(r,16).toFixed(1)+'"/>'+(on?'<circle class="halo" cx="'+x+'" cy="'+y+'" r="'+(r+7).toFixed(1)+'"/>':'')+'<circle class="m" cx="'+x+'" cy="'+y+'" r="'+r.toFixed(1)+'"/><text class="n" x="'+x+'" y="'+(xy[1]+5.5).toFixed(1)+'" text-anchor="middle">'+n+'</text></g>';
+      if(n>=3||on||BOUT[z]){var d=BL[z]||"r",lx=d==="l"?xy[0]-r-6:d==="r"?xy[0]+r+6:d==="bl"?xy[0]+r*.8:d==="tr"?xy[0]+r*.5:d==="tl"?xy[0]-r*.4:xy[0],ly=(d==="t"||d==="tr"||d==="tl")?xy[1]-r-8:(d==="b"||d==="bl")?xy[1]+r+20:xy[1]+6,an=(d==="l"||d==="bl"||d==="tl")?"end":(d==="r"||d==="tr")?"start":"middle";
+        blabs+=svgName(BEZ_JA[z]||z,z,lx,ly,an,"lb"+(on?" on":""));}
+    });
+    b+='<g class="labs">'+blabs+'</g></svg>';
+  }
+  /* ---- panel ---- */
+  var list,title,crumbs='';
+  if(mapSel.city==="*"){list=none;title=bi({ja:"全国・ツアー",de:"Bundesweit und Tourneen"});}
+  else if(inB&&mapSel.bez){list=bez[mapSel.bez]||[];title=bi({ja:BEZ_JA[mapSel.bez]||mapSel.bez,de:mapSel.bez});}
+  else if(inB&&mapSel.bz){list=evs.filter(function(e){var z=e.city==="Berlin"&&bezOf(e);return z&&OT2BEZ[z]===mapSel.bz;});title=bi({ja:BZJA[mapSel.bz],de:mapSel.bz});}
+  else if(mapSel.city){list=by[mapSel.city]||[];title=cbi(mapSel.city);}
+  if(inB&&(mapSel.bez||mapSel.bz))crumbs='<button class="crumb" data-up="1">'+bi({ja:"ベルリン",de:"Berlin"})+'</button> › ';
+  var panel;
+  if(list){
+    panel='<div class="mphead"><div>'+(crumbs?'<div class="crumbs">'+crumbs+'</div>':'')+'<h3>'+title+'</h3><span class="mpn">'+bi({ja:list.length+"件のイベント",de:list.length+" Termine"})+'</span></div><button class="mpx" data-clear="1" aria-label="close">✕</button></div>'+
+      (inB&&!mapSel.bez&&!mapSel.bz?'<p class="mphint">'+bi({ja:"左の地図で区や地区を選ぶと絞り込めます。",de:"Bezirk oder Ortsteil links antippen, um die Liste einzugrenzen."})+'</p>':'')+
+      '<div class="mplist">'+mapList(list)+'</div>';
+  }else{
+    var mjl=evs.filter(function(e){return e.scale==="major";});
+    panel='<div class="mphead"><div><h3>'+bi({ja:"注目の大型イベント",de:"Großereignisse"})+'</h3><span class="mpn">'+bi({ja:"地図の都市を押すと、その街のイベントが表示されます。",de:"Stadt auf der Karte antippen, um ihre Termine zu sehen."})+'</span></div></div>'+
+      '<div class="mplist">'+mjl.map(function(e){return mapRow(e).replace('<span class="mrp">','<span class="mrp"><em>'+esc(cja(e.city))+'</em> ');}).join("")+
+      (none.length?'<button class="mpall" data-city="*">'+bi({ja:"全国・ツアー ("+none.length+")",de:"Bundesweit und Tourneen ("+none.length+")"})+' →</button>':'')+'</div>';
+  }
+  var left=inB?'<div class="mback"><button class="crumb" data-clear="1">← '+bi({ja:"ドイツ全体",de:"Ganz Deutschland"})+'</button><span class="mbt">'+bi({ja:"ベルリン　区と地区",de:"Berlin nach Bezirk und Ortsteil"})+'</span></div>'+b+'<p class="mapnote">'+bi({ja:"区の色が濃いほどイベントが多い。数字＝イベント数。",de:"Je dunkler der Bezirk, desto mehr Termine. Zahl = Anzahl der Termine."})+'</p>'
+    :s+'<p class="mapnote"><span class="lg"><i class="lgd"></i>'+bi({ja:"円の大きさ＝イベント数",de:"Kreisgröße = Anzahl"})+'</span><span class="lg"><b class="lgs">★</b>'+bi({ja:"大型イベントあり",de:"mit Großereignis"})+'</span><span class="lg">'+bi({ja:"ベルリンを押すと区ごとの地図に切り替わります",de:"Berlin antippen öffnet die Bezirkskarte"})+'</span></p>';
   var h='<div class="weekhead"><h2>'+bi({ja:"ドイツの日本、地図で見る",de:"Japan in Deutschland auf der Karte"})+'</h2><span class="sub">'+bi({ja:"今後のイベント "+evs.length+"件・"+cities.length+"都市",de:evs.length+" kommende Termine in "+cities.length+" Städten"})+'</span></div>'+filtersHTML();
-  var cmax=top.length?by[top[0]].length:1;
-  var bars='<div class="mapbars">'+top.map(function(c){var n=by[c].length;return '<button class="mbar'+(mapSel.city===c&&!mapSel.bez&&!mapSel.bz?' on':'')+'" data-city="'+esc(c)+'"><span class="mbn">'+cbi(c)+'</span><span class="mbt"><i style="width:'+(100*n/cmax).toFixed(1)+'%"></i></span><span class="mbc">'+n+'</span></button>';}).join("")+(none.length?'<button class="mbar'+(mapSel.city==="*"?' on':'')+'" data-city="*"><span class="mbn">'+bi({ja:"全国",de:"Bundesweit"})+'</span><span class="mbt"><i style="width:'+(100*none.length/cmax).toFixed(1)+'%"></i></span><span class="mbc">'+none.length+'</span></button>':'')+'</div>';
-  h+='<div class="mapgrid"><div class="mapl">'+s+'<p class="mapnote">'+bi({ja:"円の大きさ＝イベント数。点を押すと一覧が表示されます。",de:"Kreisgröße = Anzahl der Termine. Punkt antippen für die Liste."})+'</p></div>';
-  var mjl=evs.filter(function(e){return e.scale==="major";});
-  var mjh=mjl.length?'<h4 class="blockhead mjhead">'+bi({ja:"大型イベント",de:"Großereignisse"})+'</h4><div class="mjl">'+mjl.map(function(e){return '<div class="mji" data-id="'+esc(e.id)+'" tabindex="0"><span class="mjd">'+bi(when(e))+'</span><b>'+bi(e.title)+'</b><span class="mjc">'+cbi(e.city)+'</span></div>';}).join("")+'</div>':'';
-  h+='<div class="mapr"><h4 class="blockhead">'+bi({ja:"都市別のイベント数",de:"Termine nach Stadt"})+'</h4>'+bars+mjh+'</div></div>';
-  h+='<div class="berlinmap"><h4 class="blockhead">'+bi({ja:"ベルリン詳細　区と地区",de:"Berlin nach Bezirk und Ortsteil"})+'</h4>'+b+'<p class="mapnote">'+bi({ja:"区の色が濃いほどイベントが多い。区または地区を押すと一覧が絞り込まれます。",de:"Je dunkler der Bezirk, desto mehr Termine. Bezirk oder Ortsteil antippen filtert die Liste."})+'</p></div>';
-  h+='<h3 class="maph">'+(head||"")+' <small>'+list.length+'</small></h3><div class="detail" id="d-map"></div><div class="rows maprows">'+list.map(rowHTML).join("")+'</div>';
+  h+='<div class="mapgrid'+(list?' sel':'')+(inB?' inb':'')+'"><div class="mapl">'+left+'</div><aside class="mapr" aria-live="polite">'+(list?'<div class="grab" data-clear="1"></div>':'')+panel+'</aside></div><div class="mtip" hidden></div>';
   p.innerHTML=h;
   wireFilters(p);
-  var pick=function(el){if(el.dataset.bz){mapSel={city:"Berlin",bz:el.dataset.bz===mapSel.bz?null:el.dataset.bz};}else if(el.dataset.bez){mapSel={city:"Berlin",bez:el.dataset.bez===mapSel.bez?null:el.dataset.bez};}else{mapSel={city:el.dataset.city,bez:null};}renderMap();var t=document.querySelector("#p-map .maph");if(t&&window.innerWidth<900)t.scrollIntoView({behavior:"smooth",block:"start"});};
-  p.querySelectorAll("[data-city],[data-bez],[data-bz]").forEach(function(el){el.onclick=function(){pick(el);};el.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(el);}};});
-  wireRows(p,document.getElementById("d-map"));
+  if(keepScroll&&sc){var nl=p.querySelector(".mplist");if(nl)nl.scrollTop=sc;}
+  var go=function(sel){mapSel=sel;mapOpen=null;renderMap();};
+  var pick=function(el){
+    if(el.dataset.clear){go({city:null});return;}
+    if(el.dataset.up){go({city:"Berlin"});return;}
+    if(el.dataset.bz){go(mapSel.bz===el.dataset.bz?{city:"Berlin"}:{city:"Berlin",bz:el.dataset.bz});return;}
+    if(el.dataset.bez){go(mapSel.bez===el.dataset.bez?{city:"Berlin"}:{city:"Berlin",bez:el.dataset.bez});return;}
+    if(el.dataset.city){go(mapSel.city===el.dataset.city&&!mapSel.bez&&!mapSel.bz?{city:null}:{city:el.dataset.city});}
+  };
+  p.querySelectorAll("[data-city],[data-bez],[data-bz],[data-clear],[data-up]").forEach(function(el){
+    el.onclick=function(ev){ev.stopPropagation();pick(el);};
+    el.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(el);}};
+  });
+  p.querySelectorAll("[data-mid]").forEach(function(el){
+    var tog=function(){mapOpen=mapOpen===el.dataset.mid?null:el.dataset.mid;renderMap();var x=document.getElementById("mrx");if(x)x.scrollIntoView({behavior:"smooth",block:"nearest"});};
+    el.onclick=tog;el.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();tog();}};
+  });
+  var x0=document.getElementById("mrx");if(x0&&mapOpen)x0.innerHTML=cardHTML(BYID[mapOpen],null,null,BYID[mapOpen].city==="Berlin");
+  /* tooltip */
+  var tip=p.querySelector(".mtip"),grid=p.querySelector(".mapgrid");
+  var show=function(el,e){var txt;
+    if(el.dataset.city&&by[el.dataset.city]){var c=el.dataset.city,l=by[c];txt='<b>'+esc(cja(c))+'</b> <span>'+esc(c)+'</span><br>'+bi({ja:l.length+"件",de:l.length+" Termine"})+' · '+bi({ja:"次回 ",de:"nächster "})+bi(when(l.filter(function(v){return String(v.end||v.start)>=mapTodayIso();})[0]||l[0]));}
+    else if(el.dataset.bez){var z=el.dataset.bez;txt='<b>'+esc(BEZ_JA[z]||z)+'</b> <span>'+esc(z)+'</span><br>'+bi({ja:bez[z].length+"件",de:bez[z].length+" Termine"});}
+    else if(el.dataset.tip){var q=el.dataset.tip.split("|");txt='<b>'+esc(q[0])+'</b> <span>'+esc(q[1])+'</span><br>'+bi({ja:q[2]+"件",de:q[2]+" Termine"});}
+    if(!txt)return;tip.innerHTML=txt;tip.hidden=false;var r=grid.getBoundingClientRect();tip.style.left=(e.clientX-r.left+14)+"px";tip.style.top=(e.clientY-r.top+grid.offsetTop+14)+"px";};
+  p.querySelectorAll(".mapl [data-city],.mapl [data-bez],.mapl [data-bz]").forEach(function(el){
+    el.addEventListener("mousemove",function(e){show(el,e);});el.addEventListener("mouseleave",function(){tip.hidden=true;});
+  });
 }
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&mapSel.city){var pm=document.getElementById("p-map");if(pm&&!pm.hidden){mapSel={city:null};mapOpen=null;renderMap();}}});
 
 /* ---------- tabs and language ---------- */
 document.querySelectorAll(".tabs button").forEach(function(b){
