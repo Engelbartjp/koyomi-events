@@ -163,6 +163,8 @@ body.l-both .row .d .de{display:block;color:var(--ink-2);font-weight:400}
 /* language modes */
 body.l-ja .de{display:none!important}
 body.l-de .ja{display:none!important}
+body:not(.l-en) .en{display:none!important}
+body.l-en .ja,body.l-en .de{display:none!important}
 
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;gap:6px;padding-top:24px}
@@ -263,6 +265,7 @@ footer .legal a{color:inherit;text-decoration:underline;text-underline-offset:3p
       <button data-lang="ja" aria-pressed="true">日本語</button>
       <button data-lang="de" aria-pressed="false">Deutsch</button>
       <button data-lang="both" aria-pressed="false">日本語＋DE</button>
+      <button data-lang="en" aria-pressed="false">English</button>
     </div>
   </div>
 
@@ -359,7 +362,21 @@ function add(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x;}
 function monday(d){var x=new Date(d);var wd=(x.getDay()+6)%7;return add(x,-wd);}
 function days(a,b){return Math.round((b-a)/864e5);}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
-function bi(o,tag){tag=tag||"span";if(!o)return "";return "<"+tag+" class=\"ja\">"+esc(o.ja)+"</"+tag+"><"+tag+" class=\"de\">"+esc(o.de)+"</"+tag+">";}
+function bi(o,tag){tag=tag||"span";if(!o)return "";return "<"+tag+" class=\"ja\">"+esc(o.ja)+"</"+tag+"><"+tag+" class=\"de\">"+esc(o.de)+"</"+tag+"><"+tag+" class=\"en\">"+esc(o.en!=null?o.en:enOf(o.de))+"</"+tag+">";}
+var EN_UI={" Immer da": " Always on", " Jahr": " Year", " Karte": " Map", " Monat": " Month", " Radar": " Radar", " Woche": " Week", "Alle Termine im Monat": "All events this month", "Ausstellung": "Exhibition", "Außerdem diese Woche": "Also this week", "Berlin": "Berlin", "Berlin antippen öffnet die Bezirkskarte": "Tap Berlin to open the district map", "Berlin nach Bezirk und Ortsteil": "Berlin by district", "Berlin-Highlight": "Berlin highlight", "Bezirk oder Ortsteil links antippen, um die Liste einzugrenzen.": "Tap a district on the map to narrow the list.", "Bundesweit und Tourneen": "Nationwide and tours", "Bühne & Musik": "Stage & music", "Community & Lernen": "Community & learning", "Das Jahr als Bildrolle": "The year as a picture scroll", "Demnächst": "Coming up", "Deutschland": "Germany", "Deutschlandkarte": "Map of Germany", "Drei für diese Woche": "Three picks this week", "Erwartet, aber noch ohne festen Termin. Sobald ein Datum feststeht, wandert es in den Kalender.": "Expected, but no fixed date yet. As soon as a date is confirmed, it moves into the calendar.", "Essen & Trinken": "Food & drink", "Film": "Film", "Für diese Woche automatisch nach Japanbezug und Laufzeit ausgewählt.": "Picked automatically for this week by Japan relevance and timing.", "Für diese Woche ist noch nichts eingetragen.": "Nothing listed for this week yet.", "Ganz Deutschland": "All of Germany", "Groß": "Major", "Großereignisse": "Major events", "Heute": "Today", "Horizontal scrollen. Rotes Siegel = Berlin, gestrichelt = Termin noch offen, rote Kanji = die 24 Jahresabschnitte.": "Scroll sideways. Seal = Berlin, dashed = date not confirmed, kanji = the 24 solar terms.", "Japan in Berlin, das ganze Jahr": "Japan in Berlin, all year round", "Japan in Deutschland auf der Karte": "Japan in Germany on the map", "Japan-Kalender für Berlin und Deutschland": "Japan calendar for Berlin and Germany", "Je dunkler der Bezirk, desto mehr Termine. Zahl = Anzahl der Termine.": "The darker the district, the more events. Number = events.", "Keine Einträge": "No entries", "Klein": "Small", "Kreisgröße = Anzahl": "Circle size = number of events", "Kulturfest": "Cultural festival", "Laufend in diesem Monat": "Running this month", "Läuft gerade": "On now", "Markt & Handwerk": "Markets & crafts", "Messe & Business": "Trade fairs & business", "Mit diesen Filtern gibt es hier keine Termine.": "No events here with these filters.", "Mittel": "Medium", "Nach Monaten": "By month", "Natur & Jahreszeit": "Nature & seasons", "Nur Berlin": "Berlin only", "Popkultur": "Pop culture", "Quelle →": "Source →", "Radar: Termine folgen": "Radar: dates to follow", "Stadt auf der Karte antippen, um ihre Termine zu sehen.": "Tap a city on the map to see its events.", "Termin folgt": "Date TBA", "Von der großen Messe bis zum kleinen Markt: Veranstaltungen mit Japanbezug, Schwerpunkt Berlin, jeden Montag aktualisiert.": "From big trade fairs to small markets: events with a Japan connection, focused on Berlin, updated every Monday.", "Website": "Website", "Wird jeden Montag früh automatisch aktualisiert.": "Updated automatically every Monday morning.", "Zeitraum": "Period", "Zur Website →": "Visit website →", "mit Großereignis": "with major event", "vorläufig": "provisional", "Deutschlandweit": "Nationwide", "Bundesweit": "Nationwide", "München": "Munich", "Köln": "Cologne", "Nürnberg": "Nuremberg", "Frankfurt am Main": "Frankfurt", "Hannover": "Hanover"};
+var MON_EN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+var WD_EN={So:"Sun",Mo:"Mon",Di:"Tue",Mi:"Wed",Do:"Thu",Fr:"Fri",Sa:"Sat"};
+function enOf(s){if(s==null)return "";s=String(s);if(EN_UI[s]!=null)return EN_UI[s];
+  var r=s.replace(/(\d{1,2})\.(\d{1,2})\.(\d{4})?/g,function(m,d,mo,y){return d+" "+MON_EN[+mo-1].slice(0,3)+(y?" "+y:"");})
+   .replace(/^(So|Mo|Di|Mi|Do|Fr|Sa), /,function(m,w){return WD_EN[w]+", ";})
+   .replace(/ bis /g," to ").replace(/^bis /,"until ").replace(/\(Termin folgt\)/,"(date TBA)")
+   .replace(/^KW /,"Week ").replace(/^Stand /,"As of ").replace(/^Letzte Aktualisierung: /,"Last updated: ").replace(/^Nächster Abschnitt: /,"Next term: ")
+   .replace(/^voraussichtlich /,"expected ").replace(/^Die nächsten 12 Monate ab /,"The next 12 months from ").replace(/^nächster /,"next ")
+   .replace(/ kommende Termine in /," upcoming events in ").replace(/ Städten$/," cities").replace(/ Termine$/," events").replace(/^Bundesweit und Tourneen/,"Nationwide and tours");
+  MON_DE.forEach(function(m,i){r=r.replace(new RegExp(m,"g"),MON_EN[i]);});
+  return r;}
+function addEn(root){(root||document).querySelectorAll("span.de,b.de,div.de,p.de").forEach(function(s){var n=s.nextElementSibling;if(n&&n.classList.contains("en"))return;var e=document.createElement(s.tagName);e.className="en";e.textContent=enOf(s.textContent);s.after(e);});}
+
 function isoWeek(d){var t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));var dn=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-dn+3);var fy=new Date(Date.UTC(t.getUTCFullYear(),0,4));return 1+Math.round(((t-fy)/864e5-3+((fy.getUTCDay()+6)%7))/7);}
 function fmtDE(d,withYear){return d.getDate()+"."+(d.getMonth()+1)+"."+(withYear?d.getFullYear():"");}
 function fmtJA(d,withYear){return (withYear?d.getFullYear()+"年":"")+(d.getMonth()+1)+"月"+d.getDate()+"日";}
@@ -525,7 +542,7 @@ function renderMonth(){
     h+="<div class=\"cell"+(out?" out":"")+(isT?" today":"")+"\"><span class=\"n\">"+d.getDate()+"</span>"+(sk?"<span class=\"sk\" title=\""+sk[2]+"\">"+sk[1]+"</span>":"");
     var dd=d;
     shorts.filter(function(e){return D(e.start)<=dd&&D(e.end)>=dd;}).forEach(function(e){
-      h+="<button class=\"ev"+(e.city==="Berlin"?" berlin":"")+"\" data-id=\""+esc(e.id)+"\" style=\"background:"+catColor(e.category)+"\" title=\""+esc(e.title.ja+" / "+e.title.de)+"\">"+esc(state.lang==="de"?e.title.de:e.title.ja)+"</button>";
+      h+="<button class=\"ev"+(e.city==="Berlin"?" berlin":"")+"\" data-id=\""+esc(e.id)+"\" style=\"background:"+catColor(e.category)+"\" title=\""+esc(e.title.ja+" / "+e.title.de)+"\">"+esc(state.lang==="de"?e.title.de:state.lang==="en"?(e.title.en||e.title.de):e.title.ja)+"</button>";
     });
     h+="</div>";
   }
@@ -547,8 +564,8 @@ function renderYear(){
   evs.forEach(function(e){
     var s=D(e.start)<y0?y0:D(e.start), en=D(e.end)>y1?y1:D(e.end);
     var bx=x(s), bw=Math.max(DW*(days(s,en)+1),6);
-    var label=state.lang==="de"?e.title.de:e.title.ja;
-    var lw=Math.min(label.length*(state.lang==="de"?6.4:11.5),320);
+    var label=state.lang==="de"?e.title.de:state.lang==="en"?(e.title.en||e.title.de):e.title.ja;
+    var lw=Math.min(label.length*(state.lang==="de"||state.lang==="en"?6.4:11.5),320);
     var inside=bw>lw+16;
     var occEnd=inside?bx+bw:bx+bw+6+lw;
     var lane=0;while(lanes[lane]!=null&&lanes[lane]>bx-8)lane++;
@@ -657,7 +674,7 @@ function mapEvents(){
 }
 function svgName(ja,de,x,y,anchor,cls){
   var a=' x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" text-anchor="'+anchor+'"';
-  return '<text class="ja '+cls+'"'+a+'>'+esc(ja)+'</text><text class="de '+cls+'"'+a+'>'+esc(de)+'</text>';
+  return '<text class="ja '+cls+'"'+a+'>'+esc(ja)+'</text><text class="de '+cls+'"'+a+'>'+esc(de)+'</text><text class="en '+cls+'"'+a+'>'+esc(typeof enOf==="function"?enOf(de):de)+'</text>';
 }
 function mapTodayIso(){return iso(TODAY);}
 function mapRow(e){
@@ -796,7 +813,7 @@ document.querySelectorAll(".tabs button").forEach(function(b){
 });
 function applyLang(){
   document.body.className="l-"+state.lang;
-  document.documentElement.lang=state.lang==="de"?"de":"ja";
+  document.documentElement.lang=state.lang==="de"?"de":state.lang==="en"?"en":"ja";addEn(document);
   document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lang===state.lang?"true":"false");});
 }
 document.querySelectorAll(".lang button").forEach(function(b){

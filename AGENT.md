@@ -350,7 +350,8 @@ Titel, Link, was fehlt. Der nächste Lauf klärt das zuerst.
 ## Datenregeln
 
 - `id`: kebab-case, mit Jahr bei wiederkehrenden Events (`dokomi-2027`).
-- `title`, `summary`, `time`, `price`, `note`: immer `{ "ja": ..., "de": ... }`.
+- `title`, `summary`, `time`, `price`, `note`, `hint`, `season_label`: immer `{ "ja": ..., "de": ..., "en": ... }`.
+  Englisch knapp und natürlich (Stadtmagazin-Stil), Eigennamen und offizielle Titel unverändert. Die Seite hat einen Reiter English.
   Japanisch natürlich und knapp (wie ein japanisches Stadtmagazin), Deutsch sachlich.
 - **Keine Gedankenstriche** (– — ―) in Texten. Datumsbereiche schreibt die Seite selbst.
   Für Uhrzeiten `"12 bis 19 Uhr"` bzw. `"12:00〜19:00"`.

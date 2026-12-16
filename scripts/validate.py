@@ -44,9 +44,9 @@ def check_text(obj, where, required=True):
             err(f"{where}: missing")
         return
     if not isinstance(obj, dict):
-        err(f"{where}: must be an object with 'ja' and 'de'")
+        err(f"{where}: must be an object with 'ja', 'de' and 'en'")
         return
-    for lang in ("ja", "de"):
+    for lang in ("ja", "de", "en"):
         text = obj.get(lang)
         if not text or not isinstance(text, str):
             err(f"{where}.{lang}: missing or empty")
