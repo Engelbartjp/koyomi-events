@@ -191,6 +191,7 @@ footer .legal a{color:inherit;text-decoration:underline;text-underline-offset:3p
 .dot:focus-visible .hit{stroke:var(--shu);stroke-width:2;stroke-dasharray:3 3}
 .dot.on .m{fill-opacity:1}
 .dot .halo{fill:none;stroke:var(--shu);stroke-width:2.5;opacity:.45}
+.lbgo{cursor:pointer}.lbgo .lb{pointer-events:auto}
 .dot .n{fill:#fff;font:700 14px var(--sans);pointer-events:none}
 .dot .star{fill:#e0a400;font-size:15px;pointer-events:none;paint-order:stroke;stroke:#fff;stroke-width:3px}
 .lb{fill:var(--ink);font:500 18px var(--sans);paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
@@ -439,7 +440,7 @@ function filtersHTML(){
 }
 function wireFilters(root){
   root.querySelectorAll("[data-cat]").forEach(function(b){b.onclick=function(){state.cats[b.dataset.cat]=!(state.cats[b.dataset.cat]!==false);renderAll();};});
-  root.querySelectorAll("[data-berlin]").forEach(function(b){b.onclick=function(){state.berlinOnly=!state.berlinOnly;renderAll();};});
+  root.querySelectorAll("[data-berlin]").forEach(function(b){b.onclick=function(){state.berlinOnly=!state.berlinOnly;mapSel=state.berlinOnly?{city:"Berlin"}:{city:null};mapOpen=null;renderAll();};});
 }
 
 /* ---------- cards ---------- */
@@ -697,6 +698,8 @@ function mapList(list){
   if(!list.length)h='<p class="mempty">'+bi({ja:"この条件ではイベントがありません。上のフィルターを変えてみてください。",de:"Mit diesen Filtern gibt es hier keine Termine."})+'</p>';
   return h;
 }
+/* zurueck zur Deutschlandkarte; hebt auch den Filter "Nur Berlin" auf */
+function mapToGermany(){mapSel={city:null};mapOpen=null;if(state.berlinOnly){state.berlinOnly=false;renderAll();}else renderMap();}
 function renderMap(){
   var p=document.getElementById("p-map");if(!p)return;
   var keepScroll=p.querySelector(".mplist");var sc=keepScroll?keepScroll.scrollTop:0;
@@ -723,7 +726,7 @@ function renderMap(){
     if(n>=4)s+='<text class="n" x="'+x+'" y="'+(xy[1]+5).toFixed(1)+'" text-anchor="middle">'+n+'</text>';
     if(major[c])s+='<text class="star" x="'+(xy[0]+r*.72).toFixed(1)+'" y="'+(xy[1]-r*.55).toFixed(1)+'" text-anchor="middle">★</text>';
     s+='</g>';
-    if(n>=3||on||major[c]){var dd=LBL[c]||"r",lx=dd==="l"?xy[0]-r-6:dd==="r"?xy[0]+r+6:xy[0],ly=dd==="b"?xy[1]+r+21:xy[1]+6;labs+=svgName(cja(c),c,lx,ly,dd==="l"?"end":dd==="r"?"start":"middle","lb"+(on?" on":""));}
+    if(n>=3||on||major[c]){var dd=LBL[c]||"r",lx=dd==="l"?xy[0]-r-6:dd==="r"?xy[0]+r+6:xy[0],ly=dd==="b"?xy[1]+r+21:xy[1]+6;var nm=svgName(cja(c),c,lx,ly,dd==="l"?"end":dd==="r"?"start":"middle","lb"+(on?" on":""));labs+=c==="Berlin"?'<g class="lbgo" data-city="Berlin">'+nm+'</g>':nm;}
   });
   s+='<g class="labs">'+labs+'</g></svg>';
   /* ---- Berlin ---- */
@@ -774,7 +777,7 @@ function renderMap(){
   if(keepScroll&&sc){var nl=p.querySelector(".mplist");if(nl)nl.scrollTop=sc;}
   var go=function(sel){mapSel=sel;mapOpen=null;renderMap();};
   var pick=function(el){
-    if(el.dataset.clear){go({city:null});return;}
+    if(el.dataset.clear){mapToGermany();return;}
     if(el.dataset.up){go({city:"Berlin"});return;}
     if(el.dataset.bz){go(mapSel.bz===el.dataset.bz?{city:"Berlin"}:{city:"Berlin",bz:el.dataset.bz});return;}
     if(el.dataset.bez){go(mapSel.bez===el.dataset.bez?{city:"Berlin"}:{city:"Berlin",bez:el.dataset.bez});return;}
@@ -800,7 +803,7 @@ function renderMap(){
     el.addEventListener("mousemove",function(e){show(el,e);});el.addEventListener("mouseleave",function(){tip.hidden=true;});
   });
 }
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&mapSel.city){var pm=document.getElementById("p-map");if(pm&&!pm.hidden){mapSel={city:null};mapOpen=null;renderMap();}}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&mapSel.city){var pm=document.getElementById("p-map");if(pm&&!pm.hidden){mapToGermany();}}});
 
 /* ---------- tabs and language ---------- */
 document.querySelectorAll(".tabs button").forEach(function(b){
