@@ -282,6 +282,9 @@ Bereits gesetzte Wochen prüfst Du und ersetzt abgesagte Termine. Fehlt eine Woc
   dürfen große schlagen.
 - Eine kurze `note` in Japanisch und Deutsch (ein Satz, Stimmung der Woche).
 
+**Texte im Radar (`hint`) sind für Besucher.** Was erwartet die Leute, wann ungefähr, wo. Rechercheinterna (Aggregator, Seite nicht
+abrufbar, Veranstalterseite nicht gefunden) gehören in `note_internal`, das nicht angezeigt wird.
+
 ### 11. Prüfen
 
 1. `python3 scripts/validate.py` muss mit `OK` enden.
