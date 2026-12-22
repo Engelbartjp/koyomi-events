@@ -8306,6 +8306,384 @@
       "lat": 51.179,
       "lon": 7.189,
       "last_checked": "2026-12-22"
+    },
+    {
+      "id": "dorian-bracht-tools-2027-01-28",
+      "title": {
+        "ja": "鉋・鑿・鋸入門（ドリアン・ブラハト）",
+        "de": "Umgang mit japanischem Handwerkzeug mit Dorian Bracht",
+        "en": "Japanese Hand Tools with Dorian Bracht"
+      },
+      "summary": {
+        "ja": "鉋、鑿、鋸の使い方と研ぎを二日間で学び、小さな吊り棚を作る。初心者向け。ドイツ語・英語、道具込み。",
+        "de": "Zwei Tage mit Hobel (Kanna), Stemmeisen (Nomi) und Zugsäge (Nokogiri): schärfen, führen und ein kleines Hängeregal bauen. Für Einsteiger. Auf Deutsch und Englisch, Werkzeug wird gestellt, höchstens 7 Personen. Buchbar über Craftkai.",
+        "en": "Two days with the plane (kanna), chisels (nomi) and pull saw (nokogiri): sharpening, handling and building a small hanging shelf. For beginners. In German and English, tools provided, 7 people at most. Book through Craftkai."
+      },
+      "start": "2027-01-28",
+      "end": "2027-01-29",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "2日間、各7時間",
+        "de": "2 Tage à 7 Stunden",
+        "en": "2 days, 7 hours each"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Tischlerei Bracht",
+      "address": "Lahnstraße 95, 12055 Berlin",
+      "category": "market",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "390ユーロ",
+        "de": "390 €",
+        "en": "€390"
+      },
+      "url": "https://craftkai.com/workshop/japanese-hand-tools-dorian-bracht-berlin",
+      "source": "craftkai.com",
+      "organizer": "Dorian Bracht und Craftkai",
+      "tags": [
+        "Workshop",
+        "Holz",
+        "Craftkai"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "dorian-bracht-int-2027-02-25",
+      "title": {
+        "ja": "木組み集中講座（ドリアン・ブラハト）",
+        "de": "Holzverbindungen Intensivkurs mit Dorian Bracht",
+        "en": "Wood Joinery Intensive with Dorian Bracht"
+      },
+      "summary": {
+        "ja": "簡単な仕口から複雑な仕口まで、四日間作業台で木組みを学ぶ。研ぎと鉋がけは毎日。ドイツ語・英語、道具込み。",
+        "de": "Vier Tage an der Hobelbank, von einfachen bis zu komplexen Verbindungen. Schärfen und Hobeln gehören täglich dazu. Auf Deutsch und Englisch, Werkzeug wird gestellt, höchstens 7 Personen. Buchbar über Craftkai.",
+        "en": "Four days at the bench, from simple to complex joints. Sharpening and planing are part of every day. In German and English, tools provided, 7 people at most. Book through Craftkai."
+      },
+      "start": "2027-02-25",
+      "end": "2027-02-28",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:00〜17:00",
+        "de": "9 bis 17 Uhr",
+        "en": "9:00 to 17:00"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Tischlerei Bracht",
+      "address": "Lahnstraße 95, 12055 Berlin",
+      "category": "market",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "780ユーロ",
+        "de": "780 €",
+        "en": "€780"
+      },
+      "url": "https://craftkai.com/workshop/wood-joinery-intensive-dorian-bracht-berlin",
+      "source": "craftkai.com",
+      "organizer": "Dorian Bracht und Craftkai",
+      "tags": [
+        "Workshop",
+        "Holz",
+        "Craftkai"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "dorian-bracht-app-2027-03-18",
+      "title": {
+        "ja": "日本の木組みを家具に生かす（ドリアン・ブラハト）",
+        "de": "Japanische Verbindungen anwenden mit Dorian Bracht",
+        "en": "Applying Japanese Joinery with Dorian Bracht"
+      },
+      "summary": {
+        "ja": "接着剤を使わない仕口を実際の家具に組み込み、棚を一つ仕上げて持ち帰る。ドイツ語・英語、道具込み。",
+        "de": "Leimfreie Verbindungen in ein echtes Möbelstück einbauen. Am Ende nimmst Du Dein eigenes Regal mit nach Hause. Auf Deutsch und Englisch, Werkzeug wird gestellt, höchstens 7 Personen. Buchbar über Craftkai.",
+        "en": "Build glue-free joints into a real piece of furniture. At the end you take your own shelf home. In German and English, tools provided, 7 people at most. Book through Craftkai."
+      },
+      "start": "2027-03-18",
+      "end": "2027-03-21",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:00〜17:00",
+        "de": "9 bis 17 Uhr",
+        "en": "9:00 to 17:00"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Tischlerei Bracht",
+      "address": "Lahnstraße 95, 12055 Berlin",
+      "category": "market",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "780ユーロ",
+        "de": "780 €",
+        "en": "€780"
+      },
+      "url": "https://craftkai.com/workshop/applying-japanese-joinery-dorian-bracht-berlin",
+      "source": "craftkai.com",
+      "organizer": "Dorian Bracht und Craftkai",
+      "tags": [
+        "Workshop",
+        "Holz",
+        "Craftkai"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "dorian-bracht-int-2027-04-20",
+      "title": {
+        "ja": "木組み集中講座（ドリアン・ブラハト）",
+        "de": "Holzverbindungen Intensivkurs mit Dorian Bracht",
+        "en": "Wood Joinery Intensive with Dorian Bracht"
+      },
+      "summary": {
+        "ja": "簡単な仕口から複雑な仕口まで、四日間作業台で木組みを学ぶ。研ぎと鉋がけは毎日。ドイツ語・英語、道具込み。",
+        "de": "Vier Tage an der Hobelbank, von einfachen bis zu komplexen Verbindungen. Schärfen und Hobeln gehören täglich dazu. Auf Deutsch und Englisch, Werkzeug wird gestellt, höchstens 7 Personen. Buchbar über Craftkai.",
+        "en": "Four days at the bench, from simple to complex joints. Sharpening and planing are part of every day. In German and English, tools provided, 7 people at most. Book through Craftkai."
+      },
+      "start": "2027-04-20",
+      "end": "2027-04-23",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:00〜17:00",
+        "de": "9 bis 17 Uhr",
+        "en": "9:00 to 17:00"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Tischlerei Bracht",
+      "address": "Lahnstraße 95, 12055 Berlin",
+      "category": "market",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "780ユーロ",
+        "de": "780 €",
+        "en": "€780"
+      },
+      "url": "https://craftkai.com/workshop/wood-joinery-intensive-dorian-bracht-berlin",
+      "source": "craftkai.com",
+      "organizer": "Dorian Bracht und Craftkai",
+      "tags": [
+        "Workshop",
+        "Holz",
+        "Craftkai"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "dorian-bracht-int-2027-05-27",
+      "title": {
+        "ja": "木組み集中講座（ドリアン・ブラハト）",
+        "de": "Holzverbindungen Intensivkurs mit Dorian Bracht",
+        "en": "Wood Joinery Intensive with Dorian Bracht"
+      },
+      "summary": {
+        "ja": "簡単な仕口から複雑な仕口まで、四日間作業台で木組みを学ぶ。研ぎと鉋がけは毎日。ドイツ語・英語、道具込み。",
+        "de": "Vier Tage an der Hobelbank, von einfachen bis zu komplexen Verbindungen. Schärfen und Hobeln gehören täglich dazu. Auf Deutsch und Englisch, Werkzeug wird gestellt, höchstens 7 Personen. Buchbar über Craftkai.",
+        "en": "Four days at the bench, from simple to complex joints. Sharpening and planing are part of every day. In German and English, tools provided, 7 people at most. Book through Craftkai."
+      },
+      "start": "2027-05-27",
+      "end": "2027-05-30",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:00〜17:00",
+        "de": "9 bis 17 Uhr",
+        "en": "9:00 to 17:00"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Tischlerei Bracht",
+      "address": "Lahnstraße 95, 12055 Berlin",
+      "category": "market",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "780ユーロ",
+        "de": "780 €",
+        "en": "€780"
+      },
+      "url": "https://craftkai.com/workshop/wood-joinery-intensive-dorian-bracht-berlin",
+      "source": "craftkai.com",
+      "organizer": "Dorian Bracht und Craftkai",
+      "tags": [
+        "Workshop",
+        "Holz",
+        "Craftkai"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "dorian-bracht-app-2027-06-24",
+      "title": {
+        "ja": "日本の木組みを家具に生かす（ドリアン・ブラハト）",
+        "de": "Japanische Verbindungen anwenden mit Dorian Bracht",
+        "en": "Applying Japanese Joinery with Dorian Bracht"
+      },
+      "summary": {
+        "ja": "接着剤を使わない仕口を実際の家具に組み込み、棚を一つ仕上げて持ち帰る。ドイツ語・英語、道具込み。",
+        "de": "Leimfreie Verbindungen in ein echtes Möbelstück einbauen. Am Ende nimmst Du Dein eigenes Regal mit nach Hause. Auf Deutsch und Englisch, Werkzeug wird gestellt, höchstens 7 Personen. Buchbar über Craftkai.",
+        "en": "Build glue-free joints into a real piece of furniture. At the end you take your own shelf home. In German and English, tools provided, 7 people at most. Book through Craftkai."
+      },
+      "start": "2027-06-24",
+      "end": "2027-06-27",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:00〜17:00",
+        "de": "9 bis 17 Uhr",
+        "en": "9:00 to 17:00"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Tischlerei Bracht",
+      "address": "Lahnstraße 95, 12055 Berlin",
+      "category": "market",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "780ユーロ",
+        "de": "780 €",
+        "en": "€780"
+      },
+      "url": "https://craftkai.com/workshop/applying-japanese-joinery-dorian-bracht-berlin",
+      "source": "craftkai.com",
+      "organizer": "Dorian Bracht und Craftkai",
+      "tags": [
+        "Workshop",
+        "Holz",
+        "Craftkai"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "dorian-bracht-stool-2027-09-22",
+      "title": {
+        "ja": "水組のスツール（ドリアン・ブラハト）",
+        "de": "Der Hocker mit verdrehten Zinken (Mizu-Gumi) mit Dorian Bracht",
+        "en": "The Stool with Twisted Joints (Mizu-Gumi) with Dorian Bracht"
+      },
+      "summary": {
+        "ja": "一見不可能に見える水組を二種類使い、五日間でスツールを作る上級講座。ドイツ語・英語、道具込み。",
+        "de": "In fünf Tagen baust Du einen Hocker mit zwei Varianten der Mizu-Gumi-Verbindung. Für Fortgeschrittene. Auf Deutsch und Englisch, Werkzeug wird gestellt, höchstens 7 Personen. Buchbar über Craftkai.",
+        "en": "In five days you build a stool with two variations of the mizu-gumi joint. For advanced woodworkers. In German and English, tools provided, 7 people at most. Book through Craftkai."
+      },
+      "start": "2027-09-22",
+      "end": "2027-09-26",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:00〜17:00",
+        "de": "9 bis 17 Uhr",
+        "en": "9:00 to 17:00"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Tischlerei Bracht",
+      "address": "Lahnstraße 95, 12055 Berlin",
+      "category": "market",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "975ユーロ",
+        "de": "975 €",
+        "en": "€975"
+      },
+      "url": "https://craftkai.com/workshop/twisted-joint-stool-mizu-gumi-dorian-bracht-berlin",
+      "source": "craftkai.com",
+      "organizer": "Dorian Bracht und Craftkai",
+      "tags": [
+        "Workshop",
+        "Holz",
+        "Craftkai"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "dorian-bracht-int-2027-11-18",
+      "title": {
+        "ja": "木組み集中講座（ドリアン・ブラハト）",
+        "de": "Holzverbindungen Intensivkurs mit Dorian Bracht",
+        "en": "Wood Joinery Intensive with Dorian Bracht"
+      },
+      "summary": {
+        "ja": "簡単な仕口から複雑な仕口まで、四日間作業台で木組みを学ぶ。研ぎと鉋がけは毎日。ドイツ語・英語、道具込み。",
+        "de": "Vier Tage an der Hobelbank, von einfachen bis zu komplexen Verbindungen. Schärfen und Hobeln gehören täglich dazu. Auf Deutsch und Englisch, Werkzeug wird gestellt, höchstens 7 Personen. Buchbar über Craftkai.",
+        "en": "Four days at the bench, from simple to complex joints. Sharpening and planing are part of every day. In German and English, tools provided, 7 people at most. Book through Craftkai."
+      },
+      "start": "2027-11-18",
+      "end": "2027-11-21",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:00〜17:00",
+        "de": "9 bis 17 Uhr",
+        "en": "9:00 to 17:00"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Tischlerei Bracht",
+      "address": "Lahnstraße 95, 12055 Berlin",
+      "category": "market",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "780ユーロ",
+        "de": "780 €",
+        "en": "€780"
+      },
+      "url": "https://craftkai.com/workshop/wood-joinery-intensive-dorian-bracht-berlin",
+      "source": "craftkai.com",
+      "organizer": "Dorian Bracht und Craftkai",
+      "tags": [
+        "Workshop",
+        "Holz",
+        "Craftkai"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "dorian-bracht-app-2027-12-14",
+      "title": {
+        "ja": "日本の木組みを家具に生かす（ドリアン・ブラハト）",
+        "de": "Japanische Verbindungen anwenden mit Dorian Bracht",
+        "en": "Applying Japanese Joinery with Dorian Bracht"
+      },
+      "summary": {
+        "ja": "接着剤を使わない仕口を実際の家具に組み込み、棚を一つ仕上げて持ち帰る。ドイツ語・英語、道具込み。",
+        "de": "Leimfreie Verbindungen in ein echtes Möbelstück einbauen. Am Ende nimmst Du Dein eigenes Regal mit nach Hause. Auf Deutsch und Englisch, Werkzeug wird gestellt, höchstens 7 Personen. Buchbar über Craftkai.",
+        "en": "Build glue-free joints into a real piece of furniture. At the end you take your own shelf home. In German and English, tools provided, 7 people at most. Book through Craftkai."
+      },
+      "start": "2027-12-14",
+      "end": "2027-12-17",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "9:00〜17:00",
+        "de": "9 bis 17 Uhr",
+        "en": "9:00 to 17:00"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Tischlerei Bracht",
+      "address": "Lahnstraße 95, 12055 Berlin",
+      "category": "market",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "780ユーロ",
+        "de": "780 €",
+        "en": "€780"
+      },
+      "url": "https://craftkai.com/workshop/applying-japanese-joinery-dorian-bracht-berlin",
+      "source": "craftkai.com",
+      "organizer": "Dorian Bracht und Craftkai",
+      "tags": [
+        "Workshop",
+        "Holz",
+        "Craftkai"
+      ],
+      "last_checked": "2026-12-22"
     }
   ],
   "radar": [
