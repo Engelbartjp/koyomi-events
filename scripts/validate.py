@@ -19,6 +19,10 @@ ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 errors, warnings = [], []
 
 
+PORTALS = ("messen.de/", "tradefairdates.", "musicofourdesire.", "rausgegangen.", "eventbrite.", "allevents.in",
+           "con-finder.", "nekodanshi.", "nerdvents.", "bandsintown.", "songkick.", "jrocknews.", "mvp.de/")
+
+
 def err(msg):
     errors.append(msg)
 
@@ -175,6 +179,11 @@ def main(path):
         check_url(r.get("url"), where)
         if r.get("category") not in CATEGORIES:
             err(f"{where}: bad category")
+        # Radar-Regeln 2 und 3 (AGENT.md, "Radar: fünf Regeln")
+        if (r.get("japan") or 0) < 2:
+            err(f"{where}: radar needs japan 2 or 3")
+        if any(h in str(r.get("url", "")) for h in PORTALS):
+            err(f"{where}: portal is not a valid radar source")
 
     for i, p in enumerate(data.get("permanent", [])):
         where = f"permanent[{i}] ({p.get('id', '?')})"

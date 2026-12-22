@@ -70,6 +70,10 @@ def main():
         archived |= {e["id"] for e in load(p).get("events", [])}
 
     # ---- sources
+    for r in data.get("radar", []):  # Radar-Regel 5: Verfall vier Wochen vor dem üblichen Monat
+        m = re.match(r"^(\d{4})-(\d\d)$", str(r.get("expected") or ""))
+        if m and today >= date(int(m[1]), int(m[2]), 1) - timedelta(days=28):
+            gaps.append(f"radar expired: {r['id']} (confirm the date or remove it)")
     seen = set()
     for s in sources:
         sid = s.get("id", "?")

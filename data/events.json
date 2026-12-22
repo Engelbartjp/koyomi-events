@@ -2,7 +2,7 @@
   "meta": {
     "name": "KOYOMI 暦",
     "schema_version": 1,
-    "updated": "2026-12-22T14:00:00+01:00",
+    "updated": "2026-12-23T00:01:49+01:00",
     "updated_by": "biweekly agent",
     "next_update": "2027-01-02",
     "note": {
@@ -9037,28 +9037,651 @@
       ],
       "last_checked": "2026-12-21",
       "date_status": "confirmed"
+    },
+    {
+      "id": "yokoso-franzoesischer-dom-2026",
+      "title": {
+        "ja": "YŌKOSO! 日本のアートと音楽の夕べ",
+        "de": "YŌKOSO! Weihnachtlich japanischer Kunst- und Konzertabend",
+        "en": "YŌKOSO! Japanese art and concert evening"
+      },
+      "summary": {
+        "ja": "ジャンダルメンマルクトのフランス大聖堂で開かれる、日本の音楽とアートの夕べ。開演は会場公式で19時、visitBerlinでは19時30分。",
+        "de": "Kunst- und Konzertabend von JAPAN EVENTS im Französischen Dom am Gendarmenmarkt. Der Dom nennt 19 Uhr, visitBerlin 19:30 Uhr als Beginn.",
+        "en": "Art and concert evening by JAPAN EVENTS at the Französischer Dom on Gendarmenmarkt. The venue states 19:00, visitBerlin 19:30 as the start."
+      },
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜",
+        "de": "19 Uhr",
+        "en": "19:00"
+      },
+      "city": "Berlin",
+      "district": "Mitte",
+      "venue": "Französischer Dom",
+      "address": "Gendarmenmarkt 5, 10117 Berlin",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://franzoesischer-dom.berlin/de/konzerte-events",
+      "source": "franzoesischer-dom.berlin",
+      "organizer": "JAPAN EVENTS",
+      "sources": [
+        "https://www.visitberlin.de/de/event/yokoso-japanischer-konzertabend-0"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "japanmarkt-berlin-2027-02-07",
+      "title": {
+        "ja": "ジャパンマルクト・ベルリン（2027年2月）",
+        "de": "Japanmarkt Berlin im Februar 2027",
+        "en": "Japanmarkt Berlin in February 2027"
+      },
+      "summary": {
+        "ja": "日本をテーマにしたデザイン市。陶器、着物、文具、アクセサリー、侍の武術演武、子どもも大人も参加できるワークショップ。",
+        "de": "Design- und Kreativmarkt rund um Japan mit Keramik, Kimonos, Papierwaren und Schmuck, dazu Samurai-Kampfkunst und Workshops für Kinder und Erwachsene.",
+        "en": "Design market themed around Japan with ceramics, kimono, stationery and jewellery, plus samurai martial arts and workshops for children and adults."
+      },
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "date_status": "confirmed",
+      "city": "Berlin",
+      "district": "Kreuzberg",
+      "venue": "Festsaal Kreuzberg",
+      "address": "Am Flutgraben 2, 12435 Berlin",
+      "category": "market",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.berlin.de/special/shopping/designmaerkte/5675278-1741634-japanmarkt-berlin.html",
+      "source": "berlin.de",
+      "organizer": "JAPAN EVENTS",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "japanmarkt-berlin-2027-04-18",
+      "title": {
+        "ja": "ジャパンマルクト・ベルリン（2027年4月）",
+        "de": "Japanmarkt Berlin im April 2027",
+        "en": "Japanmarkt Berlin in April 2027"
+      },
+      "summary": {
+        "ja": "日本をテーマにしたデザイン市。陶器、着物、文具、アクセサリー、侍の武術演武、子どもも大人も参加できるワークショップ。",
+        "de": "Design- und Kreativmarkt rund um Japan mit Keramik, Kimonos, Papierwaren und Schmuck, dazu Samurai-Kampfkunst und Workshops für Kinder und Erwachsene.",
+        "en": "Design market themed around Japan with ceramics, kimono, stationery and jewellery, plus samurai martial arts and workshops for children and adults."
+      },
+      "start": "2027-04-18",
+      "end": "2027-04-18",
+      "date_status": "confirmed",
+      "city": "Berlin",
+      "district": "Kreuzberg",
+      "venue": "Festsaal Kreuzberg",
+      "address": "Am Flutgraben 2, 12435 Berlin",
+      "category": "market",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.berlin.de/special/shopping/designmaerkte/5675278-1741634-japanmarkt-berlin.html",
+      "source": "berlin.de",
+      "organizer": "JAPAN EVENTS",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "japanmarkt-berlin-2027-06-27",
+      "title": {
+        "ja": "ジャパンマルクト・ベルリン（2027年6月）",
+        "de": "Japanmarkt Berlin im Juni 2027",
+        "en": "Japanmarkt Berlin in June 2027"
+      },
+      "summary": {
+        "ja": "日本をテーマにしたデザイン市。陶器、着物、文具、アクセサリー、侍の武術演武、子どもも大人も参加できるワークショップ。",
+        "de": "Design- und Kreativmarkt rund um Japan mit Keramik, Kimonos, Papierwaren und Schmuck, dazu Samurai-Kampfkunst und Workshops für Kinder und Erwachsene.",
+        "en": "Design market themed around Japan with ceramics, kimono, stationery and jewellery, plus samurai martial arts and workshops for children and adults."
+      },
+      "start": "2027-06-27",
+      "end": "2027-06-27",
+      "date_status": "confirmed",
+      "city": "Berlin",
+      "district": "Kreuzberg",
+      "venue": "Festsaal Kreuzberg",
+      "address": "Am Flutgraben 2, 12435 Berlin",
+      "category": "market",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.berlin.de/special/shopping/designmaerkte/5675278-1741634-japanmarkt-berlin.html",
+      "source": "berlin.de",
+      "organizer": "JAPAN EVENTS",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "japanmarkt-berlin-2027-12-05",
+      "title": {
+        "ja": "ジャパンマルクト・ベルリン（2027年12月）",
+        "de": "Japanmarkt Berlin im Dezember 2027",
+        "en": "Japanmarkt Berlin in December 2027"
+      },
+      "summary": {
+        "ja": "日本をテーマにしたデザイン市。陶器、着物、文具、アクセサリー、侍の武術演武、子どもも大人も参加できるワークショップ。",
+        "de": "Design- und Kreativmarkt rund um Japan mit Keramik, Kimonos, Papierwaren und Schmuck, dazu Samurai-Kampfkunst und Workshops für Kinder und Erwachsene.",
+        "en": "Design market themed around Japan with ceramics, kimono, stationery and jewellery, plus samurai martial arts and workshops for children and adults."
+      },
+      "start": "2027-12-05",
+      "end": "2027-12-05",
+      "date_status": "confirmed",
+      "city": "Berlin",
+      "district": "Kreuzberg",
+      "venue": "Festsaal Kreuzberg",
+      "address": "Am Flutgraben 2, 12435 Berlin",
+      "category": "market",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.berlin.de/special/shopping/designmaerkte/5675278-1741634-japanmarkt-berlin.html",
+      "source": "berlin.de",
+      "organizer": "JAPAN EVENTS",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "japandult-sommer-2027",
+      "title": {
+        "ja": "第25回 ジャパンダルト（夏祭り）",
+        "de": "25. JAPANDULT München: Japanisches Sommerfest",
+        "en": "25th JAPANDULT Munich: Japanese summer festival"
+      },
+      "summary": {
+        "ja": "旧コングレスハレで開かれる日本のデザインと文化の市。前売りはまだ始まっていません。",
+        "de": "Japanischer Design- und Kulturmarkt in der Alten Kongresshalle. Der Vorverkauf hat noch nicht begonnen.",
+        "en": "Japanese design and culture market at the Alte Kongresshalle. Ticket sales have not started yet."
+      },
+      "start": "2027-07-11",
+      "end": "2027-07-11",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "12:00〜19:00",
+        "de": "12 bis 19 Uhr",
+        "en": "12:00 to 19:00"
+      },
+      "city": "München",
+      "district": "Schwanthalerhöhe",
+      "venue": "Alte Kongresshalle",
+      "address": "Am Bavariapark 14, 80339 München",
+      "category": "market",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://bewerbung.japanevents.shop/event-details/25-japandult-japanisches-sommerfest",
+      "source": "bewerbung.japanevents.shop",
+      "organizer": "JAPAN EVENTS",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "japandult-winter-2027",
+      "title": {
+        "ja": "第26回 ジャパンダルト（クリスマス市）",
+        "de": "26. JAPANDULT München: Japanischer Weihnachtsmarkt",
+        "en": "26th JAPANDULT Munich: Japanese Christmas market"
+      },
+      "summary": {
+        "ja": "旧コングレスハレで開かれる日本のデザインと文化の市。前売りはまだ始まっていません。",
+        "de": "Japanischer Design- und Kulturmarkt in der Alten Kongresshalle. Der Vorverkauf hat noch nicht begonnen.",
+        "en": "Japanese design and culture market at the Alte Kongresshalle. Ticket sales have not started yet."
+      },
+      "start": "2027-12-19",
+      "end": "2027-12-19",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "12:00〜19:00",
+        "de": "12 bis 19 Uhr",
+        "en": "12:00 to 19:00"
+      },
+      "city": "München",
+      "district": "Schwanthalerhöhe",
+      "venue": "Alte Kongresshalle",
+      "address": "Am Bavariapark 14, 80339 München",
+      "category": "market",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://bewerbung.japanevents.shop/event-details/26-japandult-japanischer-weihnachtsmarkt",
+      "source": "bewerbung.japanevents.shop",
+      "organizer": "JAPAN EVENTS",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "animany-2027",
+      "title": {
+        "ja": "Animany Convention Vol. 5（ボン）",
+        "de": "Animany Convention Vol. 5 (Bonn)",
+        "en": "Animany Convention Vol. 5 (Bonn)"
+      },
+      "summary": {
+        "ja": "ボンのベートーヴェンハレで2日間開かれるアニメ・コンベンション。",
+        "de": "Anime-Convention an zwei Tagen in der Beethovenhalle Bonn.",
+        "en": "Two-day anime convention at the Beethovenhalle in Bonn."
+      },
+      "start": "2027-06-19",
+      "end": "2027-06-20",
+      "date_status": "confirmed",
+      "city": "Bonn",
+      "venue": "Beethovenhalle",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 2,
+      "url": "https://www.animany-convention.de/",
+      "source": "animany-convention.de",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "anime-marathon-2027",
+      "title": {
+        "ja": "アニメ・マラソン2027（ケーニヒスルッター）",
+        "de": "Anime Marathon 2027 (Königslutter)",
+        "en": "Anime Marathon 2027 (Königslutter)"
+      },
+      "summary": {
+        "ja": "1997年設立のファン団体による大会。金曜から日曜まで48時間ノンストップのプログラム。",
+        "de": "Convention des Vereins Anime no Tomodachi im Hotelpark: 48 Stunden Programm ohne Pause von Freitag bis Sonntag.",
+        "en": "Convention by the fan association Anime no Tomodachi in a hotel park: 48 hours of non-stop programme from Friday to Sunday."
+      },
+      "start": "2027-05-28",
+      "end": "2027-05-30",
+      "date_status": "confirmed",
+      "city": "Königslutter am Elm",
+      "venue": "Avalon Hotelpark Königshof",
+      "address": "Braunschweiger Straße 21a, 38154 Königslutter",
+      "category": "pop",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "通し券48ユーロ（2026年末まで）、以後52ユーロ、当日55ユーロ",
+        "de": "Conticket 48 € bis 31.12.2026, danach 52 €, vor Ort 55 €",
+        "en": "Full ticket €48 until 31 Dec 2026, then €52, €55 on site"
+      },
+      "url": "https://anime-marathon.de/",
+      "source": "anime-marathon.de",
+      "organizer": "Anime no Tomodachi e.V.",
+      "last_checked": "2026-12-23",
+      "lat": 52.251,
+      "lon": 10.817
+    },
+    {
+      "id": "wednesday-campanella-berlin-2027",
+      "title": {
+        "ja": "水曜日のカンパネラ ベルリン公演",
+        "de": "Wednesday Campanella live in Berlin",
+        "en": "Wednesday Campanella live in Berlin"
+      },
+      "summary": {
+        "ja": "詩羽をボーカルに迎えた水曜日のカンパネラの2027年欧州ツアー、ベルリン公演。",
+        "de": "Der japanische Popact mit Sängerin Utaha auf Europatour in der Kantine am Berghain.",
+        "en": "The Japanese pop act with singer Utaha on its European tour at the Kantine am Berghain."
+      },
+      "start": "2027-04-06",
+      "end": "2027-04-06",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00〜",
+        "de": "20 Uhr",
+        "en": "20:00"
+      },
+      "city": "Berlin",
+      "district": "Friedrichshain",
+      "venue": "Kantine am Berghain",
+      "address": "Am Wriezener Bahnhof 70, 10243 Berlin",
+      "category": "stage",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "23.98ユーロ",
+        "de": "23,98 €",
+        "en": "€23.98"
+      },
+      "url": "https://dice.fm/venue/kantine-am-berghain-o6mr",
+      "source": "dice.fm",
+      "sources": [
+        "https://ra.co/clubs/8742"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "zenbu-kimi-no-sei-da-berlin-2027",
+      "title": {
+        "ja": "ぜんぶ君のせいだ。 ベルリン公演",
+        "de": "Zenbu Kimi no Sei da. live in Berlin",
+        "en": "Zenbu Kimi no Sei da. live in Berlin"
+      },
+      "summary": {
+        "ja": "アイドルグループのZKS WORLD TOUR 2027、ドイツ公演。欧州ツアーの初日。",
+        "de": "Die japanische Idol-Gruppe auf ihrer ZKS WORLD TOUR 2027, Auftakt der Europatour.",
+        "en": "The Japanese idol group on its ZKS WORLD TOUR 2027, opening night of the European leg."
+      },
+      "start": "2027-05-08",
+      "end": "2027-05-08",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:30〜",
+        "de": "19:30 Uhr",
+        "en": "19:30"
+      },
+      "city": "Berlin",
+      "district": "Alt-Treptow",
+      "venue": "Kulturhaus Insel Berlin",
+      "address": "Alt-Treptow 6, 12435 Berlin",
+      "category": "stage",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "前売20ユーロ",
+        "de": "Vorverkauf 20 €",
+        "en": "Advance €20"
+      },
+      "url": "https://kiminosei.com/de/live",
+      "source": "kiminosei.com",
+      "organizer": "Codomomental Germany",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "zenbu-kimi-no-sei-da-nuernberg-2027",
+      "title": {
+        "ja": "ぜんぶ君のせいだ。 ニュルンベルク公演",
+        "de": "Zenbu Kimi no Sei da. live in Nürnberg",
+        "en": "Zenbu Kimi no Sei da. live in Nuremberg"
+      },
+      "summary": {
+        "ja": "アイドルグループのZKS WORLD TOUR 2027、ドイツ公演。KAQRIYOTERRORも出演。",
+        "de": "Die japanische Idol-Gruppe auf ihrer ZKS WORLD TOUR 2027, gemeinsam mit KAQRIYOTERROR.",
+        "en": "The Japanese idol group on its ZKS WORLD TOUR 2027, together with KAQRIYOTERROR."
+      },
+      "start": "2027-07-16",
+      "end": "2027-07-16",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:30〜",
+        "de": "19:30 Uhr",
+        "en": "19:30"
+      },
+      "city": "Nürnberg",
+      "venue": "Kunstverein im Z-Bau",
+      "category": "stage",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "前売10ユーロ",
+        "de": "Vorverkauf 10 €",
+        "en": "Advance €10"
+      },
+      "url": "https://kiminosei.com/de/live",
+      "source": "kiminosei.com",
+      "organizer": "Codomomental Germany",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "zenbu-kimi-no-sei-da-koeln-2027",
+      "title": {
+        "ja": "ぜんぶ君のせいだ。 ケルン公演",
+        "de": "Zenbu Kimi no Sei da. live in Köln",
+        "en": "Zenbu Kimi no Sei da. live in Cologne"
+      },
+      "summary": {
+        "ja": "アイドルグループのZKS WORLD TOUR 2027、ドイツ公演。KAQRIYOTERRORも出演。",
+        "de": "Die japanische Idol-Gruppe auf ihrer ZKS WORLD TOUR 2027, gemeinsam mit KAQRIYOTERROR.",
+        "en": "The Japanese idol group on its ZKS WORLD TOUR 2027, together with KAQRIYOTERROR."
+      },
+      "start": "2027-07-18",
+      "end": "2027-07-18",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜",
+        "de": "19 Uhr",
+        "en": "19:00"
+      },
+      "city": "Köln",
+      "venue": "Blue Shell",
+      "category": "stage",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "前売20ユーロ",
+        "de": "Vorverkauf 20 €",
+        "en": "Advance €20"
+      },
+      "url": "https://kiminosei.com/de/live",
+      "source": "kiminosei.com",
+      "organizer": "Codomomental Germany",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "yumekai-2027",
+      "title": {
+        "ja": "ユメカイ2027（メミンゲン）",
+        "de": "YumeKai 2027 (Memmingen)",
+        "en": "YumeKai 2027 (Memmingen)"
+      },
+      "summary": {
+        "ja": "メミンゲンで2日間開かれるコンベンション。会場は未発表。",
+        "de": "Convention an zwei Tagen in Memmingen. Den Spielort für 2027 nennt der Veranstalter noch nicht.",
+        "en": "Two-day convention in Memmingen. The organiser has not yet named the 2027 venue."
+      },
+      "start": "2027-08-21",
+      "end": "2027-08-22",
+      "date_status": "confirmed",
+      "city": "Memmingen",
+      "venue": "Spielort folgt",
+      "category": "pop",
+      "scale": "small",
+      "japan": 2,
+      "url": "https://www.yumekai.de/",
+      "source": "yumekai.de",
+      "last_checked": "2026-12-23",
+      "lat": 47.984,
+      "lon": 10.181
+    },
+    {
+      "id": "kendo-dem-2027",
+      "title": {
+        "ja": "ドイツ剣道選手権2027（フランクフルト）",
+        "de": "Deutsche Kendo-Meisterschaften 2027 (DEM und DMM)",
+        "en": "German Kendo Championships 2027 (DEM and DMM)"
+      },
+      "summary": {
+        "ja": "剣道ドイツ選手権の個人戦と団体戦。会場は未発表。",
+        "de": "Deutsche Einzel- und Mannschaftsmeisterschaft im Kendo. Halle und Zeiten folgen.",
+        "en": "German individual and team championships in kendo. Hall and times to follow."
+      },
+      "start": "2027-03-20",
+      "end": "2027-03-21",
+      "date_status": "tentative",
+      "city": "Frankfurt am Main",
+      "venue": "Spielort folgt",
+      "category": "culture",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://dkenb.de/events/event/dem-und-dmm-2027-in-frankfurt/",
+      "source": "dkenb.de",
+      "organizer": "Deutscher Kendobund",
+      "last_checked": "2026-12-14"
+    },
+    {
+      "id": "despairsray-berlin-2027",
+      "title": {
+        "ja": "D'espairsRay「REVENANT」ベルリン公演",
+        "de": "D'espairsRay: REVENANT World Tour (Berlin)",
+        "en": "D'espairsRay: REVENANT World Tour (Berlin)"
+      },
+      "summary": {
+        "ja": "再結成したヴィジュアル系バンドの欧州ツアー、ベルリン公演。",
+        "de": "Die wiedervereinte Visual-Kei-Band auf Europatour im Hole44 in Neukölln.",
+        "en": "The reunited visual kei band on its European tour at Hole44 in Neukölln."
+      },
+      "start": "2027-03-11",
+      "end": "2027-03-11",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00〜",
+        "de": "20 Uhr",
+        "en": "20:00"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Hole44",
+      "address": "Hermannstraße 146, 12051 Berlin",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://hole-berlin.de/events/",
+      "source": "hole-berlin.de",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "hayato-sumino-rsb-berlin-2027",
+      "title": {
+        "ja": "角野隼斗 × ベルリン放送交響楽団（指揮：ピンチャー）",
+        "de": "Hayato Sumino mit dem Rundfunk-Sinfonieorchester Berlin",
+        "en": "Hayato Sumino with the Rundfunk-Sinfonieorchester Berlin"
+      },
+      "summary": {
+        "ja": "ラヴェルのピアノ協奏曲とバーンスタイン「不安の時代」。指揮はマティアス・ピンチャー。",
+        "de": "Der Pianist spielt Ravels Klavierkonzert und Bernsteins „The Age of Anxiety“, Dirigent ist Matthias Pintscher.",
+        "en": "The pianist plays Ravel's Piano Concerto and Bernstein's \"The Age of Anxiety\", conducted by Matthias Pintscher."
+      },
+      "start": "2027-06-24",
+      "end": "2027-06-24",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00〜",
+        "de": "20 Uhr",
+        "en": "20:00"
+      },
+      "city": "Berlin",
+      "district": "Tiergarten",
+      "venue": "Philharmonie Berlin",
+      "address": "Herbert-von-Karajan-Straße 1, 10785 Berlin",
+      "category": "stage",
+      "scale": "major",
+      "japan": 2,
+      "url": "https://www.roc-berlin.de/konzerte/matthias-pintscher-hayato-sumino/",
+      "source": "roc-berlin.de",
+      "organizer": "Rundfunk-Sinfonieorchester Berlin",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "waseda-symphony-bayreuth-2027",
+      "title": {
+        "ja": "早稲田大学交響楽団 ヨーロッパ公演（林英哲）バイロイト",
+        "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi (Bayreuth)",
+        "en": "Waseda Symphony Orchestra Tokyo with Eitetsu Hayashi (Bayreuth)"
+      },
+      "summary": {
+        "ja": "寺岡清高の指揮、和太鼓は林英哲と英哲風雲の会。ヨスト「七人の侍」、マーラー交響曲第5番ほか。",
+        "de": "Das Studierendenorchester der Waseda-Universität unter Kiyotaka Teraoka mit Taiko-Solist Eitetsu Hayashi und seinem Ensemble: Christian Josts Sieben Samurai und Mahlers 5. Sinfonie.",
+        "en": "Waseda University's student orchestra under Kiyotaka Teraoka with taiko soloist Eitetsu Hayashi and his ensemble: Christian Jost's Seven Samurai and Mahler's Symphony No. 5."
+      },
+      "start": "2027-03-03",
+      "end": "2027-03-03",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:30",
+        "de": "19:30 Uhr",
+        "en": "19:30"
+      },
+      "city": "Bayreuth",
+      "venue": "Friedrichsforum, Großer Saal",
+      "address": "Friedrichstraße 19, 95444 Bayreuth",
+      "category": "stage",
+      "scale": "medium",
+      "japan": 3,
+      "price": {
+        "ja": "33.50ユーロ〜",
+        "de": "ab 33,50 €",
+        "en": "from €33.50"
+      },
+      "url": "https://www.kulturfreunde-bayreuth.de/waseda-symphony-orchestra/",
+      "source": "kulturfreunde-bayreuth.de",
+      "organizer": "Gesellschaft der Kulturfreunde Bayreuth e.V.",
+      "tags": [
+        "Taiko",
+        "Orchester",
+        "Tournee"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "frankenmexx-1-2027",
+      "title": {
+        "ja": "FrankenMEXX 2027 #1（ニュルンベルク）",
+        "de": "FrankenMEXX 2027 #1 (Nürnberg)",
+        "en": "FrankenMEXX 2027 #1 (Nuremberg)"
+      },
+      "summary": {
+        "ja": "アニメ、漫画、日本のファンの集い。2011年から続き、年2回開催。",
+        "de": "Convention für Anime-, Manga- und Japanbegeisterte, seit 2011 und zweimal im Jahr.",
+        "en": "Convention for fans of anime, manga and Japan, running since 2011 and held twice a year."
+      },
+      "start": "2027-04-24",
+      "end": "2027-04-24",
+      "date_status": "confirmed",
+      "city": "Nürnberg",
+      "venue": "Meistersingerhalle",
+      "address": "Münchener Straße 21, 90478 Nürnberg",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 2,
+      "url": "https://frankenmexx.de/termine/",
+      "source": "frankenmexx.de",
+      "organizer": "Animexx e.V.",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "frankenmexx-2-2027",
+      "title": {
+        "ja": "FrankenMEXX 2027 #2（ニュルンベルク）",
+        "de": "FrankenMEXX 2027 #2 (Nürnberg)",
+        "en": "FrankenMEXX 2027 #2 (Nuremberg)"
+      },
+      "summary": {
+        "ja": "アニメ、漫画、日本のファンの集い。2011年から続き、年2回開催。",
+        "de": "Convention für Anime-, Manga- und Japanbegeisterte, seit 2011 und zweimal im Jahr.",
+        "en": "Convention for fans of anime, manga and Japan, running since 2011 and held twice a year."
+      },
+      "start": "2027-11-20",
+      "end": "2027-11-20",
+      "date_status": "confirmed",
+      "city": "Nürnberg",
+      "venue": "Meistersingerhalle",
+      "address": "Münchener Straße 21, 90478 Nürnberg",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 2,
+      "url": "https://frankenmexx.de/termine/",
+      "source": "frankenmexx.de",
+      "organizer": "Animexx e.V.",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "samt-siegen-2027",
+      "title": {
+        "ja": "SAMT CON 2027（ジーゲン）",
+        "de": "SAMT CON 2027 (Siegen)",
+        "en": "SAMT CON 2027 (Siegen)"
+      },
+      "summary": {
+        "ja": "アニメ、漫画、コスプレの大会。ジーガーラントハレで2日間。",
+        "de": "Anime-, Manga- und Cosplay-Convention an zwei Tagen in der Siegerlandhalle.",
+        "en": "Two-day anime, manga and cosplay convention at the Siegerlandhalle."
+      },
+      "start": "2027-05-08",
+      "end": "2027-05-09",
+      "date_status": "confirmed",
+      "city": "Siegen",
+      "venue": "Siegerlandhalle",
+      "address": "Koblenzer Straße 151, 57072 Siegen",
+      "category": "pop",
+      "scale": "medium",
+      "japan": 2,
+      "url": "https://samt-con.de/tickets",
+      "source": "samt-con.de",
+      "last_checked": "2026-12-23"
     }
   ],
   "radar": [
-    {
-      "id": "japanmarkt-2027",
-      "title": {
-        "ja": "ジャパンマルクト・ベルリン 2027",
-        "de": "Japanmarkt Berlin 2027",
-        "en": "Japanmarkt Berlin 2027"
-      },
-      "hint": {
-        "ja": "2026年は2・5・7・12月に開催。2027年の日程は未発表。",
-        "de": "2026 im Februar, Mai, Juli und Dezember. Termine 2027 noch nicht veröffentlicht.",
-        "en": "Held in February, May, July and December in 2026. 2027 dates not yet published."
-      },
-      "city": "Berlin",
-      "category": "market",
-      "japan": 3,
-      "expected": "2027-02",
-      "url": "https://www.visitberlin.de/de/event/24-japanmarkt-berlin",
-      "last_checked": "2026-12-14"
-    },
     {
       "id": "mangafest-2027",
       "title": {
@@ -9067,17 +9690,16 @@
         "en": "Mangafest 2027 at the Europa-Center"
       },
       "hint": {
-        "de": "Viertes Manga-Fest im Europa-Center, angekündigt für den 27. Februar 2027 von 10 bis 18 Uhr bei freiem Eintritt.",
-        "en": "Fourth manga festival at the Europa-Center, announced for 27 February 2027, 10:00 to 18:00, free admission.",
-        "ja": "オイローパ・センターで開かれる第4回マンガフェスト。2027年2月27日10:00〜18:00、入場無料との告知。"
+        "ja": "オイローパ・センターで開かれる第4回マンガフェスト。2027年の開催は告知済み、日程は未発表。",
+        "de": "Viertes Mangafest im Europa-Center, für 2027 angekündigt. Der Tag folgt.",
+        "en": "Fourth manga festival at the Europa-Center, announced for 2027. The date will follow."
       },
       "city": "Berlin",
       "category": "pop",
       "japan": 2,
       "expected": "2027-02",
       "url": "https://www.berlin.de/en/events/9485209-2842498-mangafest.en.html",
-      "last_checked": "2026-12-14",
-      "note_internal": "Laut Aussteller Hanabira: 4. Manga-Fest von Modern Graphics am 27.02.2027, 10 bis 18 Uhr, Europa-Center, Eintritt frei. Bestätigung durch Modern Graphics oder Europa-Center steht aus."
+      "last_checked": "2026-12-23"
     },
     {
       "id": "japanfest-muenchen-2027",
@@ -9114,27 +9736,8 @@
       "category": "culture",
       "japan": 3,
       "expected": "2027-08",
-      "url": "https://www.humboldtforum.org/de/wp-json/wp/v2/event/133810",
+      "url": "https://www.humboldtforum.org/de/",
       "note_internal": "Zur Langen Nacht der Museen Teezusammenkünfte des Urasenke Teeweg-Vereins im Teehaus Bōki-an (belegt 2024; Lange Nacht 2026 war am 29.8.). Termin 2027 noch offen."
-    },
-    {
-      "id": "japan-events-dom-2026-12",
-      "title": {
-        "ja": "日独友好コンサート（フランス・ドーム）",
-        "de": "Japanisch-Deutsches Freundschaftskonzert im Französischen Dom",
-        "en": "Japanese-German Friendship Concert at the Französischer Dom"
-      },
-      "hint": {
-        "de": "Freundschaftskonzert im Französischen Dom, angekündigt für den 28. Dezember 2026.",
-        "en": "Friendship concert at the Französischer Dom, announced for 28 December 2026.",
-        "ja": "フランス大聖堂での友好コンサート。2026年12月28日との告知。"
-      },
-      "city": "Berlin",
-      "category": "stage",
-      "japan": 2,
-      "expected": "2026-12",
-      "url": "https://www.visitberlin.de/en/event/japan-festival-orchestra",
-      "note_internal": "Für den 28.12.2026 auf visitBerlin und Instagram angekündigt, beim Veranstalter noch nicht bestätigt."
     },
     {
       "id": "jdzb-open-monday-2027",
@@ -9154,24 +9757,6 @@
       "expected": "2027-03",
       "url": "https://jdzb.de/de/veranstaltungen/open-monday-jdzb",
       "last_checked": "2026-12-14"
-    },
-    {
-      "id": "berliner-kranich-2027",
-      "title": {
-        "ja": "第47回ベルリナー・クラーニッヒ（囲碁大会）",
-        "de": "47. Berliner Kranich (Go-Turnier)",
-        "en": "47th Berliner Kranich (Go tournament)"
-      },
-      "hint": {
-        "ja": "フンボルト大学本館で毎年11月に開かれる国際囲碁大会。",
-        "de": "Internationales Go-Turnier (Alexander-Kurz-Memorial) im Hauptgebäude der Humboldt-Universität, jährlich im November.",
-        "en": "International Go tournament (Alexander Kurz Memorial) in the main building of the Humboldt-Universität, held every November."
-      },
-      "city": "Berlin",
-      "category": "culture",
-      "japan": 1,
-      "expected": "2027-11",
-      "url": "https://ini.hu-berlin.de/go/kranich/EN/announcement.php"
     },
     {
       "id": "berlin-open-kendo-2027",
@@ -9266,61 +9851,6 @@
       "url": "https://www.dus.emb-japan.go.jp/itpr_ja/11_000001_01381.html"
     },
     {
-      "id": "hannover-messe-japan-2027",
-      "title": {
-        "ja": "ハノーバーメッセ 2027 ジェトロ・日独経済フォーラム",
-        "de": "JETRO und Deutsch-Japanisches Wirtschaftsforum auf der Hannover Messe 2027",
-        "en": "JETRO and the German-Japanese Business Forum at Hannover Messe 2027"
-      },
-      "hint": {
-        "ja": "ジェトロは例年ハノーバーメッセに出展し、日独経済フォーラムを開催（2025年で第18回）。2027年の内容は未発表。",
-        "de": "JETRO ist regelmäßig mit Stand und Seminar auf der Hannover Messe, dazu das Deutsch-Japanische Wirtschaftsforum (2025 die 18. Ausgabe). Programm 2027 noch nicht veröffentlicht.",
-        "en": "JETRO regularly has a stand and seminar at Hannover Messe, alongside the German-Japanese Business Forum (18th edition in 2025). 2027 programme not yet published."
-      },
-      "city": "Hannover",
-      "category": "business",
-      "japan": 3,
-      "expected": "2027-04",
-      "url": "https://www.jetro.go.jp/germany/messen_veranstaltungen.html"
-    },
-    {
-      "id": "medica-japan-2027",
-      "title": {
-        "ja": "MEDICA 2027 日本企業出展（ジェトロ支援）",
-        "de": "Japanische Aussteller mit JETRO-Unterstützung auf der MEDICA 2027",
-        "en": "Japanese exhibitors with JETRO support at MEDICA 2027"
-      },
-      "hint": {
-        "ja": "2026年はジェトロ出品支援と千葉県ブースあり。2027年（11月15〜18日）の日本出展は未発表。",
-        "de": "2026 gab es eine JETRO-Ausstellerförderung und einen Stand der Präfektur Chiba; die Präfektur Fukushima zeigt im Rahmen ihrer Partnerschaft mit NRW regelmäßig Medizintechnik auf MEDICA/COMPAMED (2025 sechs Firmen). Für MEDICA und COMPAMED 2027 (15. bis 18.11.) noch nichts angekündigt.",
-        "en": "In 2026 there was JETRO exhibitor support and a Chiba Prefecture stand; Fukushima Prefecture regularly shows medical technology at MEDICA/COMPAMED as part of its partnership with NRW (six companies in 2025). Nothing announced yet for MEDICA and COMPAMED 2027 (15 to 18 Nov)."
-      },
-      "city": "Düsseldorf",
-      "category": "business",
-      "japan": 3,
-      "expected": "2027-11",
-      "url": "https://www.jetro.go.jp/events/odc/ff058896a19abdeb.html",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "anuga-japan-2027",
-      "title": {
-        "ja": "アヌーガ 2027 日本の出展",
-        "de": "Japan-Auftritt auf der Anuga 2027",
-        "en": "Japan at Anuga 2027"
-      },
-      "hint": {
-        "ja": "ケルンの食品見本市アヌーガ（2027年10月9〜13日）。日本パビリオンの有無は未発表。",
-        "de": "Anuga Köln vom 9. bis 13.10.2027. Ob es einen Japan-Pavillon gibt, ist noch nicht veröffentlicht.",
-        "en": "Anuga Cologne, 9 to 13 Oct 2027. Whether there will be a Japan Pavilion has not yet been announced."
-      },
-      "city": "Köln",
-      "category": "business",
-      "japan": 3,
-      "expected": "2027-10",
-      "url": "https://www.anuga.com"
-    },
-    {
       "id": "kirschbluetenfest-hannover-2027",
       "title": {
         "ja": "ハノーファー桜祭り 2027（広島の森）",
@@ -9356,177 +9886,6 @@
       "japan": 3,
       "expected": "2027-04",
       "url": "https://badlangensalza.de/storage/sites/2/2024/10/Japanischer_Garten-Flyer_web-092024.pdf"
-    },
-    {
-      "id": "polaris-hamburg-2027",
-      "title": {
-        "ja": "POLARIS 2027（ハンブルク）",
-        "de": "POLARIS Convention 2027 (Hamburg)",
-        "en": "POLARIS Convention 2027 (Hamburg)"
-      },
-      "hint": {
-        "ja": "ゲームと配信者のコミュニティ・コンベンション。コスプレ、アジアのポップカルチャー、アニメ声優のパネルも。2026年は10月9〜11日。",
-        "de": "Community-Convention für Gaming und Creator mit Cosplay, asiatischer Popkultur und Anime-Synchronsprechern; 2026 vom 9. bis 11. Oktober in den Hamburger Messehallen.",
-        "en": "Community convention for gaming and creators with cosplay, Asian pop culture and anime voice actors; in 2026 from 9 to 11 October at the Hamburg Messehallen."
-      },
-      "city": "Hamburg",
-      "category": "pop",
-      "japan": 1,
-      "expected": "2027-10",
-      "url": "https://www.messen.de/de/23591/hamburg/polaris/info"
-    },
-    {
-      "id": "animany-2027",
-      "title": {
-        "ja": "Animany Convention Vol. 5 2027",
-        "de": "Animany Convention Vol. 5 2027",
-        "en": "Animany Convention Vol. 5 2027"
-      },
-      "hint": {
-        "ja": "2027年6月19〜20日開催と発表、会場未定（Vol. 4は2026年11月ボン）。",
-        "de": "Für 19. bis 20.06.2027 angekündigt, Spielort noch offen (Vol. 4 am 29.11.2026 im Brückenforum Bonn, davor Motorworld Köln).",
-        "en": "Announced for 19 to 20 June 2027, venue still open (Vol. 4 on 29 Nov 2026 at the Brückenforum Bonn, previously Motorworld Köln)."
-      },
-      "city": "Köln",
-      "category": "pop",
-      "japan": 2,
-      "expected": "2027-06",
-      "url": "https://www.animany-convention.de/"
-    },
-    {
-      "id": "anime-marathon-2027",
-      "title": {
-        "ja": "アニメ・マラソン 2027（ケーニヒスルッター）",
-        "de": "Anime-Marathon 2027 (Königslutter am Elm)",
-        "en": "Anime-Marathon 2027 (Königslutter am Elm)"
-      },
-      "hint": {
-        "ja": "Anime no Tomodachi e.V.主催のアニメ大会、第25回。例年夏。",
-        "de": "25. Ausgabe der Anime-Convention von Anime no Tomodachi e.V. im Avalon Hotelpark Königshof, voraussichtlich Juli 2027.",
-        "en": "25th edition of the anime convention by Anime no Tomodachi e.V. at the Avalon Hotelpark Königshof, expected July 2027."
-      },
-      "city": "Königslutter am Elm",
-      "category": "pop",
-      "japan": 3,
-      "expected": "2027-07",
-      "url": "https://www.tradefairdates.com/Anime-Marathon-M7513/K%C3%B6nigslutter+am+Elm.html"
-    },
-    {
-      "id": "fujii-kaze-koeln-2027",
-      "title": {
-        "ja": "藤井風「Prema World Tour」ケルン公演",
-        "de": "Fujii Kaze: Prema World Tour (Köln)",
-        "en": "Fujii Kaze: Prema World Tour (Cologne)"
-      },
-      "hint": {
-        "ja": "2027年夏の欧州ツアーでケルン公演が予告済み。日程・会場は未発表。",
-        "de": "Europa-Leg der Prema World Tour im Sommer 2027 mit Köln, London und Paris angekündigt; Datum und Spielort noch offen.",
-        "en": "European leg of the Prema World Tour announced for summer 2027 with Cologne, London and Paris; date and venue still open."
-      },
-      "city": "Köln",
-      "category": "pop",
-      "japan": 3,
-      "expected": "2027-07",
-      "url": "https://hehn.fujiikaze.com/pwt/en/",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "wednesday-campanella-berlin-2027",
-      "title": {
-        "ja": "水曜日のカンパネラ ベルリン公演",
-        "de": "Wednesday Campanella live in Berlin",
-        "en": "Wednesday Campanella live in Berlin"
-      },
-      "hint": {
-        "de": "Konzert in der Kantine am Berghain, genannt wird der 6. April 2027.",
-        "en": "Concert at the Kantine am Berghain; the date mentioned is 6 April 2027.",
-        "ja": "カンティーネ・アム・ベルクハインでの公演。2027年4月6日との情報。"
-      },
-      "city": "Berlin",
-      "category": "pop",
-      "japan": 3,
-      "expected": "2027-04",
-      "url": "https://events.musicofourdesire.com/events/Berlin/genre/j-pop",
-      "last_checked": "2026-12-14",
-      "note_internal": "Laut Aggregator 06.04.2027, Kantine am Berghain; offizielle Bestätigung fehlt."
-    },
-    {
-      "id": "zenbu-kimi-no-sei-da-berlin-2027",
-      "title": {
-        "ja": "ぜんぶ君のせいだ。 ベルリン公演（ヨーロッパツアー初日）",
-        "de": "Zenbu Kimi No Sei Da live in Berlin",
-        "en": "Zenbu Kimi No Sei Da live in Berlin"
-      },
-      "hint": {
-        "de": "Konzert im Kulturhaus Insel Berlin, genannt wird der 8. Mai 2027.",
-        "en": "Concert at the Kulturhaus Insel Berlin; the date mentioned is 8 May 2027.",
-        "ja": "クルトゥーアハウス・インゼルでの公演。2027年5月8日との情報。"
-      },
-      "city": "Berlin",
-      "category": "pop",
-      "japan": 3,
-      "expected": "2027-05",
-      "url": "https://events.musicofourdesire.com/event/rwpu-zenbu-kimi-no-sei-da-concert-berlin-germany",
-      "last_checked": "2026-12-14",
-      "note_internal": "Laut Aggregator 08.05.2027, Kulturhaus Insel Berlin, Tickets über rausgegangen; offizielle Bestätigung fehlt."
-    },
-    {
-      "id": "yumekai-2027",
-      "title": {
-        "ja": "ユメカイ 2027（メミンゲン）",
-        "de": "YumeKai 2027 (Memmingen)",
-        "en": "YumeKai 2027 (Memmingen)"
-      },
-      "hint": {
-        "de": "Convention in Memmingen, angekündigt für den 21. und 22. August 2027, voraussichtlich in der Stadthalle.",
-        "en": "Convention in Memmingen, announced for 21 and 22 August 2027, probably at the Stadthalle.",
-        "ja": "2027年8月21・22日にメミンゲンで開催予定。会場は市民会館の見込み。"
-      },
-      "city": "Memmingen",
-      "category": "pop",
-      "japan": 2,
-      "expected": "2027-08",
-      "url": "https://www.yumekai.de/",
-      "last_checked": "2026-12-14",
-      "note_internal": "Angekündigt für 21. und 22. August 2027 in Memmingen; messen.de nennt die Stadthalle Memmingen (Ulmer Straße 5), beim Veranstalter noch nicht bestätigt."
-    },
-    {
-      "id": "laser-photonics-japan-2027",
-      "title": {
-        "ja": "レーザー・ワールド・オブ・フォトニクス 2027 ジャパンパビリオン",
-        "de": "Japan-Pavillon auf der LASER World of PHOTONICS 2027",
-        "en": "Japan Pavilion at LASER World of PHOTONICS 2027"
-      },
-      "hint": {
-        "de": "2025 gab es hier einen Gemeinschaftsstand Japan Pavilion. Die Messe läuft vom 22. bis 25. Juni 2027, der japanische Auftritt ist noch offen.",
-        "en": "There was a joint Japan Pavilion here in 2025. The fair runs from 22 to 25 June 2027; Japanese participation is still open.",
-        "ja": "2025年は「Japan Pavilion」の共同出展あり。2027年の会期は6月22〜25日、日本の出展は未発表。"
-      },
-      "city": "München",
-      "category": "business",
-      "japan": 3,
-      "expected": "2027-06",
-      "url": "https://exhibitors.world-of-photonics.com/exhibitor-portal/2025/list-of-exhibitors/listing/japan-pavilion/",
-      "last_checked": "2026-12-14",
-      "note_internal": "2025 gab es laut Ausstellerportal den Gemeinschaftsstand Japan Pavilion. Die Messe läuft vom 22. bis 25.6.2027 in der Messe München, ein Japan-Pavillon 2027 ist noch nicht angekündigt."
-    },
-    {
-      "id": "bcb-japan-pavilion-2027",
-      "title": {
-        "ja": "バー・コンベント・ベルリン 2027 ジャパンパビリオン（日本酒・焼酎）",
-        "de": "Japan-Pavillon auf dem Bar Convent Berlin 2027 (Sake und Shochu)",
-        "en": "Japan Pavilion at Bar Convent Berlin 2027 (sake and shochu)"
-      },
-      "hint": {
-        "ja": "2026年は国税庁がジャパンパビリオンを出展し15社・団体が参加。ジェトロによると2027年の会期は10月4〜5日、出展は未発表。",
-        "de": "2026 betrieb das japanische Nationale Steueramt (NTA) einen Japan-Pavillon mit 15 Ausstellern. Laut JETRO findet der BCB 2027 am 4. und 5.10.2027 statt, ein Japan-Auftritt ist noch nicht angekündigt.",
-        "en": "In 2026 Japan's National Tax Agency (NTA) ran a Japan Pavilion with 15 exhibitors. According to JETRO, BCB 2027 takes place on 4 and 5 Oct 2027; a Japanese presence has not yet been announced."
-      },
-      "city": "Berlin",
-      "category": "business",
-      "japan": 3,
-      "expected": "2027-10",
-      "url": "https://www.jetro.go.jp/biznews/2026/11/9a88349f3fc3cf11.html"
     },
     {
       "id": "kai-ko-2027",
@@ -9586,26 +9945,6 @@
       "url": "https://www.dortmund.de/dortmund-erleben/veranstaltungskalender/termin_148983.html"
     },
     {
-      "id": "kendo-dem-2027",
-      "title": {
-        "ja": "ドイツ剣道選手権2027（フランクフルト）",
-        "de": "Deutsche Kendo-Meisterschaften 2027 (DEM und DMM) in Frankfurt",
-        "en": "German Kendo Championships 2027 (DEM and DMM) in Frankfurt"
-      },
-      "hint": {
-        "de": "Deutsche Meisterschaft im Kendo, geplant am 20. und 21. März 2027 in Frankfurt. Halle und Zeiten folgen.",
-        "en": "German kendo championships, planned for 20 and 21 March 2027 in Frankfurt. Hall and times to follow.",
-        "ja": "剣道ドイツ選手権。2027年3月20〜21日にフランクフルトで開催予定。会場は未発表。"
-      },
-      "city": "Frankfurt am Main",
-      "category": "culture",
-      "japan": 3,
-      "expected": "2027-03",
-      "url": "https://dkenb.de/events/event/dem-und-dmm-2027-in-frankfurt/",
-      "last_checked": "2026-12-14",
-      "note_internal": "Laut DKenB am 20. und 21. März 2027 in Frankfurt; Halle, Zeiten und Zuschauerinfo folgen."
-    },
-    {
       "id": "japantag-frankfurt-2027",
       "title": {
         "ja": "フランクフルト日本デー2027",
@@ -9642,24 +9981,6 @@
       "expected": "2027-06",
       "url": "https://dkenb.de/wp-content/uploads/2026/04/Tengu-Cup-2026-D.pdf",
       "last_checked": "2026-12-14"
-    },
-    {
-      "id": "bierseidel-go-muenchen-2027",
-      "title": {
-        "ja": "ミュンヘン「ビアザイデル」囲碁大会2027",
-        "de": "31. Münchner Bierseidel-Go-Turnier 2027",
-        "en": "31st Münchner Bierseidel Go Tournament 2027"
-      },
-      "hint": {
-        "ja": "2026年は10月3〜4日にモーザッハで第30回を開催。2027年の日程は未発表。",
-        "de": "Die 30. Ausgabe fand am 03./04.10.2026 in München-Moosach statt; Termin 2027 noch offen.",
-        "en": "The 30th edition took place on 3 and 4 Oct 2026 in München-Moosach; 2027 date still open."
-      },
-      "city": "München",
-      "category": "culture",
-      "japan": 1,
-      "expected": "2027-10",
-      "url": "https://www.schorsch.com/go/bierseidel/"
     },
     {
       "id": "loewen-shogi-cup-muenchen-2027",
@@ -9732,27 +10053,9 @@
       "category": "pop",
       "japan": 3,
       "expected": "2027-08",
-      "url": "https://www.volksstimme.de/lokal/magdeburg/anime-event-geht-in-die-nachste-runde-diese-highlights-plant-die-contaku-2026-in-magdeburg-4296448",
-      "note_internal": "Von Fans organisierte Anime-, Manga- und Cosplay-Convention im AMO Kulturhaus; 2026 die 22. Ausgabe am 22. und 23.08. Offizielle Website nicht gefunden, nur Presse (Volksstimme)."
-    },
-    {
-      "id": "gamescom-japan-pavilion-2027",
-      "title": {
-        "ja": "gamescom 2027 ジャパン・パビリオン（JETRO・VIPO）",
-        "de": "Japan-Pavillon von JETRO und VIPO auf der gamescom 2027",
-        "en": "JETRO and VIPO Japan Pavilion at gamescom 2027"
-      },
-      "hint": {
-        "de": "2025 zeigten japanische Studios ihre Spiele in einem Japan-Pavillon. Die gamescom 2027 wird für Ende August erwartet.",
-        "en": "In 2025, Japanese studios showed their games in a Japan Pavilion. gamescom 2027 is expected in late August.",
-        "ja": "2025年はインディーエリアにジャパン・パビリオンが出展。gamescom 2027は8月下旬の見込み。"
-      },
-      "city": "Köln",
-      "category": "business",
-      "japan": 3,
-      "expected": "2027-08",
-      "url": "https://www.jetro.go.jp/biznews/2025/09/d127422c75d323de.html",
-      "note_internal": "2025 betrieben JETRO und VIPO einen Japan-Pavillon im Indie-Bereich; gamescom 2027 voraussichtlich Ende August (laut Promo-Material 23. bis 29.08.2027)."
+      "url": "https://contaku.de/",
+      "note_internal": "Von Fans organisierte Anime-, Manga- und Cosplay-Convention im AMO Kulturhaus; 2026 die 22. Ausgabe am 22. und 23.08. Offizielle Website nicht gefunden, nur Presse (Volksstimme).",
+      "last_checked": "2026-12-23"
     },
     {
       "id": "kaidan-con-2027",
@@ -9769,29 +10072,10 @@
       "city": "Mainz",
       "category": "pop",
       "japan": 3,
-      "expected": "2027-11",
-      "url": "https://www.messen.de/de/23870/mainz/kaidan-con/info",
-      "note_internal": "Convention rund um Halloween zu japanischen Geistergeschichten, Yokai, J-Horror und Japan-Mode in der HALLE 45; ab 18. messen.de schätzt November 2027."
-    },
-    {
-      "id": "despairsray-europe-2027",
-      "title": {
-        "ja": "D'espairsRay ワールドツアー「REVENANT」ドイツ公演",
-        "de": "D'espairsRay: REVENANT World Tour (Berlin und Köln)",
-        "en": "D'espairsRay: REVENANT World Tour (Berlin and Cologne)"
-      },
-      "hint": {
-        "de": "Konzerte in Berlin (Hole44, 11. März 2027) und Köln (Club Volta, 13. März 2027) sind im Gespräch.",
-        "en": "Concerts in Berlin (Hole44, 11 March 2027) and Cologne (Club Volta, 13 March 2027) have been reported.",
-        "ja": "ベルリンHole44（2027年3月11日）、ケルンClub Volta（3月13日）との報道。"
-      },
-      "city": "Berlin",
-      "category": "pop",
-      "japan": 3,
-      "expected": "2027-03",
-      "url": "https://jrocknews.com/2026/07/despairsray-tours-europe-in-march-2027-as-part-of-revenant-world-tour.html",
-      "last_checked": "2026-12-14",
-      "note_internal": "Laut JRock News 11.3.2027 Berlin Hole44 und 13.3.2027 Köln Club Volta; offizieller Beleg fehlt noch."
+      "expected": "2027-10",
+      "url": "https://kaidancon.de/info/",
+      "note_internal": "Portale nennen 30. und 31.10.2027, die Veranstalterseite zeigt am 23.12.2026 nur 2026.",
+      "last_checked": "2026-12-23"
     },
     {
       "id": "kokoro-cinema-lippstadt-2027",
@@ -9812,25 +10096,6 @@
       "url": "https://www.dus.emb-japan.go.jp/files/100975355.pdf"
     },
     {
-      "id": "japandult-muenchen-2027",
-      "title": {
-        "ja": "ジャパンダルト2027（ミュンヘン）",
-        "de": "JAPANDULT München 2027",
-        "en": "JAPANDULT München 2027"
-      },
-      "hint": {
-        "de": "Japanisches Design- und Kulturfest in der Alten Kongresshalle, als Sommerfest und als Wintermarkt.",
-        "en": "Japanese design and culture festival at the Alte Kongresshalle, held as a summer festival and a winter market.",
-        "ja": "アルテ・コングレスハレで開かれる日本のデザインと文化の祭り。夏祭りと冬のマーケット。"
-      },
-      "city": "München",
-      "category": "market",
-      "japan": 3,
-      "expected": "2027-07",
-      "url": "https://rausgegangen.de/en/organizations/wwwjapaneventsshop/",
-      "note_internal": "Japanisches Design- und Kulturfest von JAPAN EVENTS in der Alten Kongresshalle, als Sommerfest und Wintermarkt; 21. Ausgabe am 20.07.2025. Termin 2027 noch nicht gefunden."
-    },
-    {
       "id": "japanmarkt-leipzig-2027",
       "title": {
         "ja": "ジャパンマルクト・ライプツィヒ2027",
@@ -9838,35 +10103,17 @@
         "en": "Japanmarkt Leipzig 2027"
       },
       "hint": {
-        "de": "Japanisches Sommerfest im WERK 2, zum ersten Mal am 15. Juni 2025. Eine weitere Ausgabe wird erwartet.",
-        "en": "Japanese summer festival at WERK 2, first held on 15 June 2025. Another edition is expected.",
-        "ja": "WERK 2で開かれる日本の夏祭り。第1回は2025年6月15日。次回の開催が見込まれています。"
+        "ja": "日本のデザインと文化の市。2025年から開催、直近は2026年のクリスマス版。",
+        "de": "Japanischer Design- und Kulturmarkt, seit 2025 in Leipzig, zuletzt als Weihnachtsmarkt 2026.",
+        "en": "Japanese design and culture market, in Leipzig since 2025, most recently as a Christmas market in 2026."
       },
       "city": "Leipzig",
       "category": "market",
       "japan": 3,
-      "expected": "2027-06",
-      "url": "https://int.rausgegangen.de/en/events/1-japanmarkt-leipzig-0",
-      "note_internal": "Japanisches Sommerfest von JAPAN EVENTS; 1. Ausgabe am 15.06.2025 im WERK 2 Kulturfabrik, eine 2. Ausgabe ist auf rausgegangen gelistet (Seite nicht abrufbar)."
-    },
-    {
-      "id": "maerzmusik-aki-onda-2027",
-      "title": {
-        "ja": "MaerzMusik 2027 恩田晃 出演",
-        "de": "Aki Onda bei MaerzMusik 2027",
-        "en": "Aki Onda at MaerzMusik 2027"
-      },
-      "hint": {
-        "ja": "MaerzMusik（2027年3月10〜21日）に音響作家の恩田晃が出演予定。詳細プログラムは2027年1月28日発表。",
-        "de": "MaerzMusik vom 10. bis 21.3.2027; der japanische Klangkünstler Aki Onda steht im Line-up. Programm und Vorverkauf ab 28.1.2027.",
-        "en": "MaerzMusik runs from 10 to 21 Mar 2027; Japanese sound artist Aki Onda is in the line-up. Programme and advance sales from 28 Jan 2027."
-      },
-      "city": "Berlin",
-      "category": "stage",
-      "japan": 2,
-      "expected": "2027-03",
-      "url": "https://www.berlinerfestspiele.de/en/bfs-de/maerzmusik",
-      "last_checked": "2026-12-14"
+      "expected": "2027-05",
+      "url": "https://www.japanevents.shop/details-registrierung/1-japanmarkt-leipzig",
+      "note_internal": "Eine Händlerin nennt den 2.5.2027, beim Veranstalter noch nicht gefunden.",
+      "last_checked": "2026-12-23"
     },
     {
       "id": "shu-ha-ri-berlin-2027",
@@ -9888,26 +10135,6 @@
       "last_checked": "2026-12-14"
     },
     {
-      "id": "hayato-sumino-rsb-berlin-2027",
-      "title": {
-        "ja": "角野隼斗×ベルリン放送交響楽団（指揮：マティアス・ピンチャー）",
-        "de": "Hayato Sumino mit dem Rundfunk-Sinfonieorchester Berlin unter Matthias Pintscher",
-        "en": "Hayato Sumino with the Rundfunk-Sinfonieorchester Berlin under Matthias Pintscher"
-      },
-      "hint": {
-        "de": "Der Pianist Hayato Sumino mit dem RSB: Ravel und Bernstein, genannt wird der 24. Juni 2027. Der Spielort folgt.",
-        "en": "Pianist Hayato Sumino with the RSB: Ravel and Bernstein; the date mentioned is 24 June 2027. Venue to follow.",
-        "ja": "角野隼斗とベルリン放送交響楽団によるラヴェルとバーンスタイン。2027年6月24日との情報、会場は未発表。"
-      },
-      "city": "Berlin",
-      "category": "stage",
-      "japan": 2,
-      "expected": "2027-06",
-      "url": "https://www.german-ex.com/tour/item/23980/2016.html",
-      "last_checked": "2026-12-14",
-      "note_internal": "Laut japanischem Reiseveranstalter am 24.06.2027, 20 Uhr: Ravel Rapsodie espagnole und Klavierkonzert G-Dur, Bernstein Sinfonie Nr. 2; Spielort und Bestätigung durch RSB, berlin.de oder Ticketportal fehlen."
-    },
-    {
       "id": "kokoro-cup-hamburg-2027",
       "title": {
         "ja": "心カップ2027 女性・女子剣道大会（ハンブルク）",
@@ -9924,45 +10151,6 @@
       "japan": 3,
       "expected": "2027-02",
       "url": "https://dkenb.de/wp-content/uploads/2025/11/Ausschreibung_kokoro-cup-2026_deeng.pdf",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "waseda-symphony-bayreuth-2027",
-      "title": {
-        "ja": "早稲田大学交響楽団 ヨーロッパ公演（バイロイト）",
-        "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi (Bayreuth)",
-        "en": "Waseda Symphony Orchestra Tokyo with Eitetsu Hayashi (Bayreuth)"
-      },
-      "hint": {
-        "de": "Das Studentenorchester der Waseda-Universität im Friedrichsforum Bayreuth, genannt wird der 3. März 2027, 19:30 Uhr.",
-        "en": "The student orchestra of Waseda University at the Friedrichsforum Bayreuth; the date mentioned is 3 March 2027, 19:30.",
-        "ja": "早稲田大学の学生オーケストラがバイロイトのフリードリヒスフォーラムで公演。2027年3月3日19:30との情報。"
-      },
-      "city": "Bayreuth",
-      "category": "stage",
-      "japan": 3,
-      "expected": "2027-03",
-      "url": "https://www.mvp.de/bayern/veranstaltungen/waseda-symphonie-orchester-tokyo-bayreuth/",
-      "last_checked": "2026-12-14",
-      "note_internal": "Laut Aggregator mvp.de Mi 3.3.2027, 19:30 Uhr, Friedrichsforum Bayreuth, Großer Saal (Reservix ab 33,50 €); Beleg bei Spielort oder Reservix fehlt."
-    },
-    {
-      "id": "fukushima-e-world-2027",
-      "title": {
-        "ja": "E-world 2027 福島県ブース",
-        "de": "Fukushima-Pavillon auf der E-world energy & water 2027",
-        "en": "Fukushima Pavilion at E-world energy & water 2027"
-      },
-      "hint": {
-        "ja": "福島県は2014年からほぼ毎年エッセンのE-worldに再エネ企業と出展（2026年は4社）。2027年（2月16〜18日）の出展は未確認。",
-        "de": "Die Präfektur Fukushima stellt seit 2014 fast jedes Jahr Erneuerbare-Energien-Firmen auf der E-world in Essen aus (2026 vier Firmen in Halle 3). E-world 2027 läuft vom 16. bis 18.2.2027, eine Fukushima-Beteiligung ist noch nicht bestätigt.",
-        "en": "Since 2014, Fukushima Prefecture has shown renewable energy companies at E-world in Essen almost every year (four companies in Hall 3 in 2026). E-world 2027 runs from 16 to 18 Feb 2027; Fukushima's participation not yet confirmed."
-      },
-      "city": "Essen",
-      "category": "business",
-      "japan": 3,
-      "expected": "2027-02",
-      "url": "https://www.pref.fukushima.lg.jp/site/fukushima-saiene/global-nrw-en.html",
       "last_checked": "2026-12-14"
     },
     {
@@ -9983,106 +10171,6 @@
       "expected": "2027-05",
       "url": "https://www.frankfurt.de.emb-japan.go.jp/images_content/kultur/kalender/20261016Wirtschaftsgespräche.pdf",
       "last_checked": "2026-12-14"
-    },
-    {
-      "id": "frankenmexx-2027",
-      "title": {
-        "ja": "フランケンメックス 2027（ニュルンベルク）",
-        "de": "FrankenMEXX 2027 (Nürnberg)",
-        "en": "FrankenMEXX 2027 (Nuremberg)"
-      },
-      "hint": {
-        "de": "Eintägige Anime- und Manga-Convention in der Meistersingerhalle, voraussichtlich am 24. April 2027.",
-        "en": "One-day anime and manga convention at the Meistersingerhalle, probably on 24 April 2027.",
-        "ja": "マイスタージンガーハレで開かれる一日のアニメ・マンガイベント。2027年4月24日の見込み。"
-      },
-      "city": "Nürnberg",
-      "category": "pop",
-      "japan": 3,
-      "expected": "2027-04",
-      "url": "https://www.messen.de/de/23621/nuernberg/frankenmexx/info",
-      "last_checked": "2026-12-14",
-      "note_internal": "Eintägige Anime- und Manga-Convention von Animexx e.V.; messen.de nennt 24.04.2027 in der Meistersingerhalle (weiterer Termin 20.11.2027). Veranstalterseite animexx.de nur hinter Bot-Prüfung."
-    },
-    {
-      "id": "samt-siegen-2027",
-      "title": {
-        "ja": "SAMT 2027（ジーゲン）",
-        "de": "SAMT 2027 (Siegen)",
-        "en": "SAMT 2027 (Siegen)"
-      },
-      "hint": {
-        "de": "Anime- und Manga-Treffen mit Händlern, Workshops, Wettbewerben und Quiz, voraussichtlich am 8. und 9. Mai 2027 in der Siegerlandhalle.",
-        "en": "Anime and manga meet-up with traders, workshops, contests and a quiz, probably on 8 and 9 May 2027 at the Siegerlandhalle.",
-        "ja": "物販、ワークショップ、コンテスト、クイズなどを楽しむアニメ・マンガの集い。2027年5月8・9日、ジーガーラントハレの見込み。"
-      },
-      "city": "Siegen",
-      "category": "pop",
-      "japan": 2,
-      "expected": "2027-05",
-      "url": "https://www.messen.de/de/22481/siegen/samt/info",
-      "last_checked": "2026-12-14",
-      "note_internal": "Anime- und Manga-Treffen mit Händlern, Künstlern, Workshops, Zeichen- und Cosplaywettbewerb und Animequiz; laut messen.de 08. und 09.05.2027 in der Siegerlandhalle, Veranstalter nicht genannt."
-    },
-    {
-      "id": "geekworld-mannheim-2027",
-      "title": {
-        "ja": "GEEKWORLD 2027（マンハイム）",
-        "de": "GEEKWORLD 2027 (Mannheim)",
-        "en": "GEEKWORLD 2027 (Mannheim)"
-      },
-      "hint": {
-        "de": "Popkultur-Markt mit Sammelkarten, Cosplay, Manga und Comics, voraussichtlich am 12. und 13. Juni 2027 in der Maimarkthalle.",
-        "en": "Pop culture market with trading cards, cosplay, manga and comics, probably on 12 and 13 June 2027 at the Maimarkthalle.",
-        "ja": "トレカ、コスプレ、マンガなどのポップカルチャー市。2027年6月12・13日、マイマルクトハレの見込み。"
-      },
-      "city": "Mannheim",
-      "category": "market",
-      "japan": 1,
-      "expected": "2027-06",
-      "url": "https://www.messen.de/de/24174/mannheim/geekworld/info",
-      "last_checked": "2026-12-14",
-      "note_internal": "Popkultur-Markt mit Trading Cards, Cosplay, Manga und Comics; laut messen.de 12. und 13.06.2027 in der Maimarkthalle, Veranstalter nicht genannt. Japan-Anteil gering."
-    },
-    {
-      "id": "cmc-duesseldorf-2027",
-      "title": {
-        "ja": "コミック＆マンガ・コンベンション デュッセルドルフ 2027",
-        "de": "Comic und Manga Convention Düsseldorf 2027",
-        "en": "Comic und Manga Convention Düsseldorf 2027"
-      },
-      "hint": {
-        "de": "Kleine Comic- und Manga-Convention, die zweimal im Jahr stattfindet. Die nächste Ausgabe wird im Januar 2027 erwartet.",
-        "en": "Small comic and manga convention held twice a year. The next edition is expected in January 2027.",
-        "ja": "年2回開かれる小規模なコミック・マンガイベント。次回は2027年1月の見込み。"
-      },
-      "city": "Düsseldorf",
-      "category": "pop",
-      "japan": 2,
-      "expected": "2027-01",
-      "url": "https://www.messen.de/de/17544/duesseldorf/comic-und-manga-convention-duesseldorf/info",
-      "last_checked": "2026-12-14",
-      "note_internal": "Kleine Comic- und Manga-Convention von BD Events (zweimal jährlich, 2023 mit Mangaka Nishio Kami aus Japan); messen.de schätzt Januar 2027 in der Städtischen Dieter-Forte-Gesamtschule. Keine Veranstalterseite gefunden."
-    },
-    {
-      "id": "hessen-crash-2027",
-      "title": {
-        "ja": "Hessen Crash 2027（格闘ゲーム大会、バート・ホンブルク）",
-        "de": "Hessen Crash 2027 (Fighting-Game-Turnier, Bad Homburg)",
-        "en": "Hessen Crash 2027 (fighting game tournament, Bad Homburg)"
-      },
-      "hint": {
-        "de": "Großes Turnier für japanische Fighting Games wie Tekken und Street Fighter, zuletzt vom 5. bis 7. Juni 2026 im Kurhaus Bad Homburg.",
-        "en": "Major tournament for Japanese fighting games such as Tekken and Street Fighter, most recently from 5 to 7 June 2026 at the Kurhaus Bad Homburg.",
-        "ja": "鉄拳やストリートファイターなどの格闘ゲーム大会。前回は2026年6月5〜7日、バート・ホンブルクのクアハウス。"
-      },
-      "city": "Bad Homburg vor der Höhe",
-      "category": "pop",
-      "japan": 1,
-      "expected": "2027-06",
-      "url": "https://www.start.gg/tournament/hessen-crash-xxiii",
-      "last_checked": "2026-12-14",
-      "note_internal": "Großes Turnier für japanische Fighting Games (Tekken, Street Fighter u. a.); Ausgabe XXIII lief vom 5. bis 7.6.2026 im Kurhaus Bad Homburg. Termin 2027 noch nicht gefunden."
     },
     {
       "id": "kyoto-fair-tenri-koeln-2027",

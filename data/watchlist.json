@@ -127,9 +127,9 @@
       "kind": "markt",
       "city": "Berlin",
       "typical": "mehrmals jährlich",
-      "status": "radar:japanmarkt-2027",
-      "last_checked": "2026-12-13",
-      "last_note": "Termine 2027 noch nicht veröffentlicht (moijmomente.de, 2026: Feb, Mai, Juli, Dez). Radar expected auf 2027-02 vorziehen."
+      "status": "event:japanmarkt-berlin-2027-02-07",
+      "last_checked": "2026-12-23",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "japanfest-muenchen",
@@ -269,9 +269,9 @@
       "kind": "convention",
       "city": "Hamburg",
       "typical": "Herbst",
-      "status": "radar:polaris-hamburg-2027",
+      "status": "none:nicht mehr im Radar (Regel 2, Japan kaum im Mittelpunkt)",
       "last_checked": "2026-12-13",
-      "last_note": "2026 am 9. bis 11.10. in den Hamburger Messehallen (Pressemitteilung Hamburg Messe); 2027 laut messen.de ca. Oktober, Radar-Eintrag neu geliefert."
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "japan-filmfest-hamburg",
@@ -309,10 +309,10 @@
       "kind": "reihe",
       "city": "Berlin",
       "typical": "mehrmals jährlich",
-      "status": "radar:japan-events-dom-2026-12",
+      "status": "event:yokoso-franzoesischer-dom-2026",
       "note": "Gesehen auf visitberlin.de: 28.12.2026 Französischer Dom",
-      "last_checked": "2026-12-13",
-      "last_note": "Konzert 28.12.2026 Französischer Dom konnte nicht an der Quelle verifiziert werden: visitberlin-Eventseiten robots_disallowed, gemeinsames Websuch-Budget erschöpft, Abruflimit erreicht. Als Radar mit expected 2026-12 geführt; im open vermerkt."
+      "last_checked": "2026-12-23",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "jnto-itb",
@@ -371,10 +371,10 @@
       "kind": "messeauftritt",
       "city": "Hannover",
       "typical": "April",
-      "status": "radar:hannover-messe-japan-2027",
+      "status": "none:nicht mehr im Radar, Japan-Auftritt nicht angekündigt. Zurück, sobald er feststeht",
       "note": "parent: hannover-messe-2027",
       "last_checked": "2026-12-13",
-      "last_note": "JETRO war 2024 mit eigenem Stand (Halle 13) da, Deutsch-Japanisches Wirtschaftsforum 2025 bereits 18. Ausgabe; 2027 noch nicht angekündigt"
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "medica-japan",
@@ -382,9 +382,9 @@
       "kind": "messeauftritt",
       "city": "Düsseldorf",
       "typical": "November",
-      "status": "radar:medica-japan-2027",
+      "status": "none:nicht mehr im Radar, Japan-Auftritt nicht angekündigt. Zurück, sobald er feststeht",
       "last_checked": "2026-12-14",
-      "last_note": "MEDICA 15. bis 18.11.2027; 2026 JETRO-Ausstellerförderung und Chiba-Stand"
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "anuga-japan",
@@ -392,9 +392,9 @@
       "kind": "messeauftritt",
       "city": "Köln",
       "typical": "Oktober (ungerade Jahre)",
-      "status": "radar:anuga-japan-2027",
+      "status": "none:nicht mehr im Radar, Japan-Auftritt nicht angekündigt. Zurück, sobald er feststeht",
       "last_checked": "2026-12-13",
-      "last_note": "Anuga 9. bis 13.10.2027; JETRO-Plan 2027 (Stand 25.11.2026) nennt noch keine deutsche Messe"
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "ism-japan",
@@ -561,9 +561,9 @@
       "kind": "artist",
       "city": "",
       "typical": "Tourankündigungen",
-      "status": "radar:fujii-kaze-koeln-2027",
+      "status": "none:einmaliges Konzert ohne Datum. In den Kalender, sobald das Datum feststeht",
       "last_checked": "2026-12-13",
-      "last_note": "Prema World Tour: Europa-Leg Sommer 2027 mit Köln, London, Paris angekündigt, noch ohne Datum und Spielort."
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "artist-hiromi",
@@ -709,13 +709,14 @@
       "id": "berliner-kranich",
       "kind": "reihe",
       "name": "Berliner Kranich (Go-Turnier, HU Berlin)",
-      "status": "radar:berliner-kranich-2027",
+      "status": "none:nicht mehr im Radar (Regel 2, Japan kaum im Mittelpunkt)",
       "last_checked": "2026-12-13",
       "city": "Berlin",
       "typical": "November",
       "note": "2026: 21. bis 22.11., Senatssaal HU.",
       "url": "https://ini.hu-berlin.de/go/kranich/EN/announcement.php",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "berlin-open-kendo",
@@ -1166,36 +1167,39 @@
       "id": "animany",
       "kind": "convention",
       "name": "Animany Convention",
-      "status": "radar:animany-2027",
-      "last_checked": "2026-12-13",
+      "status": "event:animany-2027",
+      "last_checked": "2026-12-23",
       "city": "Köln",
       "typical": "Juni/August, wechselnde Orte (Köln, Bonn)",
       "note": "Vol. 5 am 19./20.06.2027, Ort offen.",
       "url": "https://www.animany-convention.de/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "anime-marathon",
       "kind": "convention",
       "name": "Anime-Marathon",
-      "status": "radar:anime-marathon-2027",
-      "last_checked": "2026-12-13",
+      "status": "event:anime-marathon-2027",
+      "last_checked": "2026-12-23",
       "city": "Königslutter am Elm",
       "typical": "Sommer",
       "note": "Anime no Tomodachi e.V.",
       "url": "https://www.tradefairdates.com/Anime-Marathon-M7513/K%C3%B6nigslutter+am+Elm.html",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "yumekai",
       "kind": "convention",
       "name": "YumeKai",
-      "status": "radar:yumekai-2027",
-      "last_checked": "2026-12-14",
+      "status": "event:yumekai-2027",
+      "last_checked": "2026-12-23",
       "city": "Memmingen",
       "typical": "August",
       "url": "https://www.yumekai.de/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "shiroco",
@@ -1479,25 +1483,27 @@
       "id": "artist-wednesday-campanella",
       "kind": "artist",
       "name": "Wednesday Campanella 水曜日のカンパネラ",
-      "status": "radar:wednesday-campanella-berlin-2027",
-      "last_checked": "2026-12-13",
+      "status": "event:wednesday-campanella-berlin-2027",
+      "last_checked": "2026-12-23",
       "city": "Berlin",
       "typical": "Europatour",
       "note": "Berlin 06.04.2027 laut Aggregator.",
       "url": "https://events.musicofourdesire.com/events/Berlin/genre/j-pop",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "artist-zenbu-kimi-no-sei-da",
       "kind": "artist",
       "name": "Zenbu Kimi No Sei Da ぜんぶ君のせいだ。",
-      "status": "radar:zenbu-kimi-no-sei-da-berlin-2027",
-      "last_checked": "2026-12-13",
+      "status": "event:zenbu-kimi-no-sei-da-berlin-2027",
+      "last_checked": "2026-12-23",
       "city": "Berlin",
       "typical": "Europatour",
       "note": "Berlin 08.05.2027 als Tourauftakt laut Aggregator.",
       "url": "https://events.musicofourdesire.com/event/rwpu-zenbu-kimi-no-sei-da-concert-berlin-germany",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "artist-ensemble-doppelmond",
@@ -1539,25 +1545,27 @@
       "id": "laser-photonics-japan",
       "kind": "messeauftritt",
       "name": "Japan Pavilion auf der LASER World of PHOTONICS",
-      "status": "radar:laser-photonics-japan-2027",
+      "status": "none:nicht mehr im Radar, Japan-Auftritt nicht angekündigt. Zurück, sobald er feststeht",
       "last_checked": "2026-12-13",
       "city": "München",
       "typical": "Juni (ungerade Jahre)",
       "note": "2025 Gemeinschaftsstand Japan Pavilion im Ausstellerportal",
       "url": "https://exhibitors.world-of-photonics.com/exhibitor-portal/2025/list-of-exhibitors/listing/japan-pavilion/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "bcb-japan",
       "kind": "messeauftritt",
       "name": "Japan-Pavillon (NTA, Sake und Shochu) auf dem Bar Convent Berlin",
-      "status": "radar:bcb-japan-pavilion-2027",
+      "status": "none:nicht mehr im Radar, Japan-Auftritt nicht angekündigt. Zurück, sobald er feststeht",
       "last_checked": "2026-12-13",
       "city": "Berlin",
       "typical": "Oktober",
       "note": "2026 15 Aussteller; Messe selbst nicht im Kalender",
       "url": "https://www.jetro.go.jp/biznews/2026/11/9a88349f3fc3cf11.html",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "kai-ko",
@@ -1731,13 +1739,14 @@
       "id": "bierseidel-go-muenchen",
       "kind": "sonstiges",
       "name": "Münchner Bierseidel-Go-Turnier",
-      "status": "radar:bierseidel-go-muenchen-2027",
+      "status": "none:nicht mehr im Radar (Regel 2, Japan kaum im Mittelpunkt)",
       "last_checked": "2026-12-13",
       "city": "München",
       "typical": "Anfang Oktober",
       "note": "30. Ausgabe 2026",
       "url": "https://www.schorsch.com/go/bierseidel/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "loewen-shogi-cup",
@@ -1816,13 +1825,14 @@
       "id": "gamescom-japan-pavilion",
       "kind": "messeauftritt",
       "name": "Japan-Pavillon (JETRO/VIPO) auf der gamescom",
-      "status": "radar:gamescom-japan-pavilion-2027",
+      "status": "none:nicht mehr im Radar, Japan-Auftritt nicht angekündigt. Zurück, sobald er feststeht",
       "last_checked": "2026-12-13",
       "city": "Köln",
       "typical": "August",
       "note": "Indie-Bereich, japanische KMU-Spielefirmen.",
       "url": "https://www.jetro.go.jp/biznews/2025/09/d127422c75d323de.html",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "zelda-40th-concert",
@@ -1911,14 +1921,14 @@
       "id": "hessen-crash",
       "kind": "sonstiges",
       "name": "Hessen Crash (Fighting-Game-Turnier)",
-      "status": "radar:hessen-crash-2027",
+      "status": "none:nicht mehr im Radar (Regel 2, Japan kaum im Mittelpunkt)",
       "last_checked": "2026-12-14",
       "city": "Bad Homburg vor der Höhe",
       "typical": "Juni",
       "note": "2026: Hessen Crash XXIII, 5. bis 7.06.2026, Kurhaus Bad Homburg.",
       "url": "https://www.start.gg/tournament/hessen-crash-xxiii",
       "added": "2026-12-13",
-      "last_note": ""
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "play-pokemon-regionals-de",
@@ -1985,13 +1995,14 @@
       "id": "artist-despairsray",
       "kind": "artist",
       "name": "D'espairsRay",
-      "status": "radar:despairsray-europe-2027",
-      "last_checked": "2026-12-13",
+      "status": "event:despairsray-berlin-2027",
+      "last_checked": "2026-12-23",
       "city": "Berlin",
       "typical": "Europatour März 2027",
       "note": "Offizielle Ticketseite fehlt",
       "url": "https://jrocknews.com/2026/07/despairsray-tours-europe-in-march-2027-as-part-of-revenant-world-tour.html",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "kokoro-cinema-lippstadt",
@@ -2020,13 +2031,14 @@
       "id": "social-japan-events",
       "kind": "social",
       "name": "JAPAN EVENTS (Veranstalter Japanmarkt Berlin, Japandult, Japandom, Kampai Festival, Japanmarkt Leipzig)",
-      "status": "radar:japandult-muenchen-2027",
-      "last_checked": "2026-12-13",
+      "status": "event:japandult-sommer-2027",
+      "last_checked": "2026-12-23",
       "city": "Deutschlandweit",
       "typical": "mehrere Märkte und Feste pro Jahr",
       "note": "Veranstalterseite auf rausgegangen ohne aktuelle Termine; eigene Website (vermutlich japanevents.shop) und Instagram nicht geprüft. Japanmarkt Berlin bereits als Radar japanmarkt-2027.",
       "url": "https://rausgegangen.de/en/organizations/wwwjapaneventsshop/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "social-officenilo",
@@ -2205,10 +2217,11 @@
       "kind": "messeauftritt",
       "city": "Essen",
       "typical": "Februar, fast jährlich seit 2014",
-      "status": "radar:fukushima-e-world-2027",
+      "status": "none:nicht mehr im Radar, Japan-Auftritt nicht angekündigt. Zurück, sobald er feststeht",
       "note": "Partnerschaft Fukushima und NRW; 2026 Halle 3",
       "last_checked": "2026-12-14",
-      "added": "2026-12-14"
+      "added": "2026-12-14",
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "anime-legends-concert",
@@ -2238,9 +2251,10 @@
       "kind": "convention",
       "city": "Nürnberg",
       "typical": "April und November",
-      "status": "radar:frankenmexx-2027",
-      "last_checked": "2026-12-14",
-      "added": "2026-12-14"
+      "status": "event:frankenmexx-1-2027",
+      "last_checked": "2026-12-23",
+      "added": "2026-12-14",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "samt-siegen",
@@ -2248,9 +2262,10 @@
       "kind": "convention",
       "city": "Siegen",
       "typical": "Mai",
-      "status": "radar:samt-siegen-2027",
-      "last_checked": "2026-12-14",
-      "added": "2026-12-14"
+      "status": "event:samt-siegen-2027",
+      "last_checked": "2026-12-23",
+      "added": "2026-12-14",
+      "last_note": "Termin offiziell bestätigt (2026-12-23)."
     },
     {
       "id": "geekworld-mannheim",
@@ -2258,10 +2273,11 @@
       "kind": "messe",
       "city": "Mannheim",
       "typical": "Juni",
-      "status": "radar:geekworld-mannheim-2027",
+      "status": "none:nicht mehr im Radar (Regel 2, Japan kaum im Mittelpunkt)",
       "note": "Japan-Anteil gering.",
       "last_checked": "2026-12-14",
-      "added": "2026-12-14"
+      "added": "2026-12-14",
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "cmc-bd-events",
@@ -2269,10 +2285,11 @@
       "kind": "convention",
       "city": "Düsseldorf",
       "typical": "zweimal jährlich",
-      "status": "radar:cmc-duesseldorf-2027",
+      "status": "none:nicht mehr im Radar, nur Portal als Quelle, kein Termin für Januar 2027",
       "note": "Weitere Städte Hamburg, Münster, Oberhausen, Bremen, Bergheim, Hannover.",
       "last_checked": "2026-12-14",
-      "added": "2026-12-14"
+      "added": "2026-12-14",
+      "last_note": "Radar aufgeräumt am 2026-12-23."
     },
     {
       "id": "kdkasai",
@@ -2339,6 +2356,26 @@
       "typical": "mehrmals im Jahr",
       "url": "https://www.kintsugi-berlin.de/",
       "added": "2026-12-22"
+    },
+    {
+      "id": "maerzmusik-aki-onda",
+      "name": "Aki Onda bei der MaerzMusik",
+      "kind": "artist",
+      "city": "Berlin",
+      "typical": "März",
+      "status": "none:einmaliger Auftritt, Programm der MaerzMusik ab 28.1.2027. Danach in den Kalender",
+      "last_checked": "2026-12-13",
+      "last_note": "Programm ab 28.1.2027."
+    },
+    {
+      "id": "despairsray-koeln",
+      "name": "D'espairsRay Köln, Club Volta, 13.3.2027",
+      "kind": "artist",
+      "city": "Köln",
+      "typical": "einmalig",
+      "status": "none:Termin nur auf Portalen gefunden. In den Kalender, sobald der Club Volta ihn zeigt",
+      "last_checked": "2026-12-23",
+      "last_note": "Berlin am 11.3. ist über das Hole44 belegt."
     }
   ]
 }

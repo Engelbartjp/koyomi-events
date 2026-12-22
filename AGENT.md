@@ -304,6 +304,18 @@ Bereits gesetzte Wochen prüfst Du und ersetzt abgesagte Termine. Fehlt eine Woc
 **Texte im Radar (`hint`) sind für Besucher.** Was erwartet die Leute, wann ungefähr, wo. Rechercheinterna (Aggregator, Seite nicht
 abrufbar, Veranstalterseite nicht gefunden) gehören in `note_internal`, das nicht angezeigt wird.
 
+### Radar: fünf Regeln (seit 23.12.2026, von Gerd freigegeben)
+
+Ins Radar kommt nur, was **alle** Regeln erfüllt. `scripts/validate.py` prüft Regel 2 und 3, `scripts/coverage.py` meldet Regel 5.
+
+1. **Wiederkehrend:** Es fand 2025 oder später statt und wird wieder erwartet. Einmalige Konzerte und Auftritte gehören nicht hinein.
+2. **Klarer Bezug:** Japan steht im Mittelpunkt (`japan` 2 oder 3). Messen nur, wenn der japanische Auftritt angekündigt ist.
+3. **Gute Quelle:** Veranstalter, Stadt, Spielort, Tourismusverband oder amtliche Stelle. Keine Portale.
+4. **Kein Datum genannt:** Nennt irgendwer ein Datum, prüfst Du es beim Veranstalter. Bestätigt: in den Kalender. Nicht bestätigt: Datum nicht in den sichtbaren Text schreiben.
+5. **Verfall:** Vier Wochen vor dem üblichen Monat noch nichts angekündigt: Eintrag löschen. Die Seite blendet ihn ab diesem Tag selbst aus.
+
+Gelöschte Einträge bleiben mit `none:<Grund>` in der Stammliste und werden weiter geprüft. Sobald ein Datum feststeht, kommen sie direkt in den Kalender.
+
 ### 11. Prüfen
 
 1. `python3 scripts/validate.py` muss mit `OK` enden.
