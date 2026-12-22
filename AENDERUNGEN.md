@@ -2,6 +2,12 @@
 
 Automatisch erzeugt von scripts/protokoll.py, neueste zuerst. Nicht von Hand ändern.
 
+## 2026-12-23 00:52 · Claude
+
+Richtige Städte bei festen Orten außerhalb Berlins
+
+- Seite: Feste Orte in Hamburg, München, Düsseldorf und Bad Langensalza zeigen die richtige Stadt
+
 ## 2026-12-23 00:03 · Agent
 
 Radar aufgeräumt: fünf Regeln, bestätigte Termine in den Kalender
