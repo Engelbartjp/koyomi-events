@@ -11,6 +11,14 @@ Wo unten "jede Woche" steht, gilt: in jedem Lauf.
 **Reihenfolge bei knappem Webkontingent:** 1. Termine der nächsten 4 Wochen nachprüfen, 2. offene Quellen aus dem
 letzten Protokoll, 3. fällige Quellen und Neues, 4. Empfehlungen für vier Wochen, 5. prüfen, veröffentlichen, Bericht.
 
+## Nachlauf
+
+Der Hauptlauf ist am 2. und 16., der Nachlauf am 9. und 23.. Beide haben je höchstens 100 Webaufrufe.
+
+- **Hauptlauf:** nahe Termine prüfen, Neues suchen, Empfehlungen für vier Wochen setzen, Bericht an Gerd. Er nennt auch, was der Nachlauf davor neu aufgenommen hat.
+- **Nachlauf:** zuerst `## Offen` aus dem letzten Protokoll, dann Termine der nächsten 14 Tage auf Absagen, vorläufige Termine, fällige Quellen und Stammliste, Regionen mit wenigen Terminen. Empfehlungen nur bei Absage oder Verschiebung ändern. Nachricht an Gerd nur bei Absagen, Verschiebungen, Fehlern oder wenn er entscheiden muss.
+- Jeder Lauf schreibt sein eigenes Protokoll und übernimmt Ungeklärtes in dessen `## Offen`. `meta.next_update` ist immer der nächste Hauptlauf.
+
 ## Der Anspruch
 
 KOYOMI ist ein **vollständiges Kompendium** aller Veranstaltungen mit Japanbezug in
