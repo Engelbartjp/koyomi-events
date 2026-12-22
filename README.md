@@ -29,6 +29,8 @@ Cloudflare Pages: engelbart.digital/events/index.html lädt die Daten live
 | `scripts/check_map.py` | Prüft, ob jedes kommende Event eine Position auf der Karte (Reiter 地図) hat |
 | `scripts/coverage.py` | Prüft, ob alle Quellen im Rhythmus geprüft und alle Stammlisten-Einträge aufgelöst sind; blockiert sonst die Veröffentlichung |
 | `scripts/page.template.html` | Vorlage der Seite |
+| `scripts/regions.json` | Grenzen, Flüsse und Ortsteile der Regionalkarten (Hamburg, München, Düsseldorf, Rhein-Main, Dresden/Leipzig) |
+| `scripts/geo/build_regions.py` | Erzeugt `regions.json` aus offenen Geodaten (Quellen und Lizenzen stehen im Skript) |
 | `scripts/build_page.py` | Baut `site/events/index.html` (nur bei Änderungen am Layout nötig) |
 | `site/events/index.html` | Fertige Seite zum Hochladen nach Cloudflare |
 | `AGENT.md` | Anleitung für den wöchentlichen Agenten |
@@ -60,7 +62,9 @@ Die Vorlage `scripts/page.template.html` entspricht der Live-Seite auf engelbart
 - Reiter 図 地図 / Karte: Deutschlandkarte (Städte, Großereignisse markiert), Balken nach Stadt,
   Liste der Großereignisse und Berlin-Karte mit Bezirksgrenzen, Spree, Havel und Seen.
   Koordinaten stecken in der Vorlage (`CITY_LL`, `BEZ_LL`, `BLN`); neue Städte brauchen `lat`/`lon` im Event.
-  Keine externen Kartendienste.
+  Regionalkarten: `#map/berlin`, `#map/hamburg`, `#map/muenchen`, `#map/duesseldorf`, `#map/rheinmain`,
+  `#map/dresden-leipzig`. Städte landen über ihre Koordinaten automatisch in der passenden Region.
+  Keine externen Kartendienste. Die Quellenangabe unter jeder Regionalkarte ist Lizenzpflicht.
 
 Die Fonts und das Favicon liegen nur im Cloudflare-Projekt, nicht in diesem Repository.
 Darum die fertige Seite nie allein hochladen, sondern immer als Teil des kompletten

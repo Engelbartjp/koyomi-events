@@ -16,6 +16,8 @@ def table(name):
     return json.loads(m.group(1)) if m else {}
 cities, bez = table("CITY_LL"), table("BEZ_LL")
 data = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8"))
+REG = json.loads((ROOT / "scripts" / "regions.json").read_text(encoding="utf-8"))
+CITYREG = {"Hamburg": "hamburg", "München": "muenchen", "Düsseldorf": "duesseldorf"}
 gaps = 0
 for ev in data["events"]:
     if str(ev.get("end") or ev.get("start")) < args.today:
@@ -31,4 +33,8 @@ for ev in data["events"]:
         inner = re.search(r"\(([^)]+)\)", d)
         if not (d in bez or (inner and inner.group(1) in bez) or any(k in d for k in bez)):
             print(f"INFO {ev['id']}: Berliner Ortsteil '{d}' unbekannt, Event erscheint nur in der Berlin-Liste")
+    if c in CITYREG:
+        d = ev.get("district") or ""
+        if not any(k in d for k in REG[CITYREG[c]]["pl"]):
+            print(f"INFO {ev['id']}: Ortsteil '{d}' ({c}) unbekannt oder leer, Event erscheint nur in der Liste der Regionalkarte")
 print("OK" if gaps == 0 else f"{gaps} Event(s) ohne Kartenposition")

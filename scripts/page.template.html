@@ -252,7 +252,16 @@ footer .legal a{color:inherit;text-decoration:underline;text-underline-offset:3p
  .mrc{grid-column:2}
  .mtip{display:none}
 }
-.mapgrid.inb{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px}
+@media(min-width:901px){.mapgrid.inb{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px}}
+.mregs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
+@media(max-width:600px){.mreg{padding:7px 12px!important;font-size:13px!important}}
+.mreg{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer;display:inline-flex;gap:8px;align-items:baseline}
+.mreg:hover{background:var(--wash)}
+.mreg i{font-style:normal;font-weight:500;font-size:12.5px;color:var(--ink-3)}
+.mreg[aria-pressed=true]{background:var(--shu);border-color:var(--shu);color:#fff}
+.mreg[aria-pressed=true] i{color:#fff;opacity:.85}
+.mapbe.tall{max-height:86vh}
+.mapsrc{font-size:11px;color:var(--ink-3);margin:6px 0 0}
 </style>
 <link rel="stylesheet" href="/fonts.css">
 <link rel="stylesheet" href="/fonts-mincho.css">
@@ -364,7 +373,7 @@ function monday(d){var x=new Date(d);var wd=(x.getDay()+6)%7;return add(x,-wd);}
 function days(a,b){return Math.round((b-a)/864e5);}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
 function bi(o,tag){tag=tag||"span";if(!o)return "";return "<"+tag+" class=\"ja\">"+esc(o.ja)+"</"+tag+"><"+tag+" class=\"de\">"+esc(o.de)+"</"+tag+"><"+tag+" class=\"en\">"+esc(o.en!=null?o.en:enOf(o.de))+"</"+tag+">";}
-var EN_UI={" Immer da": " Always on", " Jahr": " Year", " Karte": " Map", " Monat": " Month", " Radar": " Radar", " Woche": " Week", "Alle Termine im Monat": "All events this month", "Ausstellung": "Exhibition", "Außerdem diese Woche": "Also this week", "Berlin": "Berlin", "Berlin antippen öffnet die Bezirkskarte": "Tap Berlin to open the district map", "Berlin nach Bezirk und Ortsteil": "Berlin by district", "Berlin-Highlight": "Berlin highlight", "Bezirk oder Ortsteil links antippen, um die Liste einzugrenzen.": "Tap a district on the map to narrow the list.", "Bundesweit und Tourneen": "Nationwide and tours", "Bühne & Musik": "Stage & music", "Community & Lernen": "Community & learning", "Das Jahr als Bildrolle": "The year as a picture scroll", "Demnächst": "Coming up", "Deutschland": "Germany", "Deutschlandkarte": "Map of Germany", "Drei für diese Woche": "Three picks this week", "Erwartet, aber noch ohne festen Termin. Sobald ein Datum feststeht, wandert es in den Kalender.": "Expected, but no fixed date yet. As soon as a date is confirmed, it moves into the calendar.", "Essen & Trinken": "Food & drink", "Film": "Film", "Für diese Woche automatisch nach Japanbezug und Laufzeit ausgewählt.": "Picked automatically for this week by Japan relevance and timing.", "Für diese Woche ist noch nichts eingetragen.": "Nothing listed for this week yet.", "Ganz Deutschland": "All of Germany", "Groß": "Major", "Großereignisse": "Major events", "Heute": "Today", "Horizontal scrollen. Rotes Siegel = Berlin, gestrichelt = Termin noch offen, rote Kanji = die 24 Jahresabschnitte.": "Scroll sideways. Seal = Berlin, dashed = date not confirmed, kanji = the 24 solar terms.", "Japan in Berlin, das ganze Jahr": "Japan in Berlin, all year round", "Japan in Deutschland auf der Karte": "Japan in Germany on the map", "Japan-Kalender für Berlin und Deutschland": "Japan calendar for Berlin and Germany", "Je dunkler der Bezirk, desto mehr Termine. Zahl = Anzahl der Termine.": "The darker the district, the more events. Number = events.", "Keine Einträge": "No entries", "Klein": "Small", "Kreisgröße = Anzahl": "Circle size = number of events", "Kulturfest": "Cultural festival", "Laufend in diesem Monat": "Running this month", "Läuft gerade": "On now", "Markt & Handwerk": "Markets & crafts", "Messe & Business": "Trade fairs & business", "Mit diesen Filtern gibt es hier keine Termine.": "No events here with these filters.", "Mittel": "Medium", "Nach Monaten": "By month", "Natur & Jahreszeit": "Nature & seasons", "Nur Berlin": "Berlin only", "Popkultur": "Pop culture", "Quelle →": "Source →", "Radar: Termine folgen": "Radar: dates to follow", "Stadt auf der Karte antippen, um ihre Termine zu sehen.": "Tap a city on the map to see its events.", "Termin folgt": "Date TBA", "Von der großen Messe bis zum kleinen Markt: Veranstaltungen mit Japanbezug, Schwerpunkt Berlin, jeden Montag aktualisiert.": "From big trade fairs to small markets: events with a Japan connection, focused on Berlin, updated every Monday.", "Website": "Website", "Wird jeden Montag früh automatisch aktualisiert.": "Updated automatically every Monday morning.", "Zeitraum": "Period", "Zur Website →": "Visit website →", "mit Großereignis": "with major event", "vorläufig": "provisional", "Deutschlandweit": "Nationwide", "Bundesweit": "Nationwide", "München": "Munich", "Köln": "Cologne", "Nürnberg": "Nuremberg", "Frankfurt am Main": "Frankfurt", "Hannover": "Hanover", "Ende der Hitze": "End of Heat", "Erwachen der Insekten": "Awakening of Insects", "Frühlingsanfang": "Start of Spring", "Frühlingsbeginn": "Start of Spring", "Grannensaat": "Grain in Ear", "Große Hitze": "Major Heat", "Große Kälte": "Major Cold", "Großer Schnee": "Major Snow", "Herbstanfang": "Start of Autumn", "Herbstbeginn": "Start of Autumn", "Kalter Tau": "Cold Dew", "Klares Licht": "Clear and Bright", "Kleine Fülle": "Grain Buds", "Kleine Hitze": "Minor Heat", "Kleine Kälte": "Minor Cold", "Kleiner Schnee": "Minor Snow", "Kornregen": "Grain Rain", "Regenwasser": "Rain Water", "Reiffall": "Frost's Descent", "Sommerbeginn": "Start of Summer", "Sommersonnenwende": "Summer Solstice", "Weißer Tau": "White Dew", "Winterbeginn": "Start of Winter", "Wintersonnenwende": "Winter Solstice", "So": "Sun", "Mo": "Mon", "Di": "Tue", "Mi": "Wed", "Do": "Thu", "Fr": "Fri", "Sa": "Sat"};
+var EN_UI={" Immer da": " Always on", " Jahr": " Year", " Karte": " Map", " Monat": " Month", " Radar": " Radar", " Woche": " Week", "Alle Termine im Monat": "All events this month", "Ausstellung": "Exhibition", "Außerdem diese Woche": "Also this week", "Berlin": "Berlin", "Berlin antippen öffnet die Bezirkskarte": "Tap Berlin to open the district map", "Berlin nach Bezirk und Ortsteil": "Berlin by district", "Berlin-Highlight": "Berlin highlight", "Bezirk oder Ortsteil auf der Karte antippen, um die Liste einzugrenzen.": "Tap a district on the map to narrow the list.", "Bundesweit und Tourneen": "Nationwide and tours", "Bühne & Musik": "Stage & music", "Community & Lernen": "Community & learning", "Das Jahr als Bildrolle": "The year as a picture scroll", "Demnächst": "Coming up", "Deutschland": "Germany", "Deutschlandkarte": "Map of Germany", "Drei für diese Woche": "Three picks this week", "Erwartet, aber noch ohne festen Termin. Sobald ein Datum feststeht, wandert es in den Kalender.": "Expected, but no fixed date yet. As soon as a date is confirmed, it moves into the calendar.", "Essen & Trinken": "Food & drink", "Film": "Film", "Für diese Woche automatisch nach Japanbezug und Laufzeit ausgewählt.": "Picked automatically for this week by Japan relevance and timing.", "Für diese Woche ist noch nichts eingetragen.": "Nothing listed for this week yet.", "Ganz Deutschland": "All of Germany", "Groß": "Major", "Großereignisse": "Major events", "Heute": "Today", "Horizontal scrollen. Rotes Siegel = Berlin, gestrichelt = Termin noch offen, rote Kanji = die 24 Jahresabschnitte.": "Scroll sideways. Seal = Berlin, dashed = date not confirmed, kanji = the 24 solar terms.", "Japan in Berlin, das ganze Jahr": "Japan in Berlin, all year round", "Japan in Deutschland auf der Karte": "Japan in Germany on the map", "Japan-Kalender für Berlin und Deutschland": "Japan calendar for Berlin and Germany", "Je dunkler der Bezirk, desto mehr Termine. Zahl = Anzahl der Termine.": "The darker the district, the more events. Number = events.", "Keine Einträge": "No entries", "Klein": "Small", "Kreisgröße = Anzahl": "Circle size = number of events", "Kulturfest": "Cultural festival", "Laufend in diesem Monat": "Running this month", "Läuft gerade": "On now", "Markt & Handwerk": "Markets & crafts", "Messe & Business": "Trade fairs & business", "Mit diesen Filtern gibt es hier keine Termine.": "No events here with these filters.", "Mittel": "Medium", "Nach Monaten": "By month", "Natur & Jahreszeit": "Nature & seasons", "Nur Berlin": "Berlin only", "Popkultur": "Pop culture", "Quelle →": "Source →", "Radar: Termine folgen": "Radar: dates to follow", "Stadt auf der Karte antippen, um ihre Termine zu sehen.": "Tap a city on the map to see its events.", "Termin folgt": "Date TBA", "Von der großen Messe bis zum kleinen Markt: Veranstaltungen mit Japanbezug, Schwerpunkt Berlin, jeden Montag aktualisiert.": "From big trade fairs to small markets: events with a Japan connection, focused on Berlin, updated every Monday.", "Website": "Website", "Wird jeden Montag früh automatisch aktualisiert.": "Updated automatically every Monday morning.", "Zeitraum": "Period", "Zur Website →": "Visit website →", "mit Großereignis": "with major event", "vorläufig": "provisional", "Deutschlandweit": "Nationwide", "Bundesweit": "Nationwide", "München": "Munich", "Köln": "Cologne", "Rhein-Main": "Rhine-Main", "Hamburg-Mitte": "Hamburg-Mitte", "Nürnberg": "Nuremberg", "Frankfurt am Main": "Frankfurt", "Hannover": "Hanover", "Ende der Hitze": "End of Heat", "Erwachen der Insekten": "Awakening of Insects", "Frühlingsanfang": "Start of Spring", "Frühlingsbeginn": "Start of Spring", "Grannensaat": "Grain in Ear", "Große Hitze": "Major Heat", "Große Kälte": "Major Cold", "Großer Schnee": "Major Snow", "Herbstanfang": "Start of Autumn", "Herbstbeginn": "Start of Autumn", "Kalter Tau": "Cold Dew", "Klares Licht": "Clear and Bright", "Kleine Fülle": "Grain Buds", "Kleine Hitze": "Minor Heat", "Kleine Kälte": "Minor Cold", "Kleiner Schnee": "Minor Snow", "Kornregen": "Grain Rain", "Regenwasser": "Rain Water", "Reiffall": "Frost's Descent", "Sommerbeginn": "Start of Summer", "Sommersonnenwende": "Summer Solstice", "Weißer Tau": "White Dew", "Winterbeginn": "Start of Winter", "Wintersonnenwende": "Winter Solstice", "So": "Sun", "Mo": "Mon", "Di": "Tue", "Mi": "Wed", "Do": "Thu", "Fr": "Fri", "Sa": "Sat"};
 var MON_EN=["January","February","March","April","May","June","July","August","September","October","November","December"];
 var WD_EN={So:"Sun",Mo:"Mon",Di:"Tue",Mi:"Wed",Do:"Thu",Fr:"Fri",Sa:"Sat"};
 function enOf(s){if(s==null)return "";s=String(s);if(EN_UI[s]!=null)return EN_UI[s];
@@ -662,6 +671,49 @@ var BZOFF={"Lichtenberg":[28,52]};
 var JA2={"Offenbach am Main":"オッフェンバッハ","Braunschweig":"ブラウンシュヴァイク","Chemnitz":"ケムニッツ","Augsburg":"アウクスブルク","Bielefeld":"ビーレフェルト","Rostock":"ロストック","Münster":"ミュンスター","Schwerte":"シュヴェルテ","Willich":"ヴィリッヒ","Wiesloch":"ヴィースロッホ","Bad Kissingen":"バート・キッシンゲン","Weikersheim":"ヴァイカースハイム","Osnabrück":"オスナブリュック","Erfurt":"エアフルト","Lübeck":"リューベック","Polling":"ポリング","Groitzsch":"グロイチュ","Baden-Baden":"バーデン＝バーデン","Fürstenfeldbruck":"フュルステンフェルトブルック","Trier":"トリーア","Jena":"イェーナ","Bochum":"ボーフム","Flörsheim am Main":"フレールスハイム","Siegen":"ジーゲン","Sinsheim":"ジンスハイム","Stadtbergen":"シュタットベルゲン","Mülheim an der Ruhr":"ミュールハイム・アン・デア・ルール","Leverkusen":"レーバークーゼン","Saarbrücken":"ザールブリュッケン","Mannheim":"マンハイム","Dortmund":"ドルトムント","Essen":"エッセン","Bremen":"ブレーメン","Nürnberg":"ニュルンベルク","Potsdam":"ポツダム","Dresden":"ドレスデン","Neuss":"ノイス","Leipzig":"ライプツィヒ"};
 function cja(c){return CITY_JA[c]||JA2[c]||c;}
 function cbi(c){return bi({ja:cja(c),de:c});}
+/* Regionalkarten: Grenzen kommen aus scripts/regions.json (build_page.py setzt sie ein) */
+var REG=/*__REGIONS__*/{};
+var REGS=[
+ {k:"hamburg",ja:"ハンブルク",de:"Hamburg",city:"Hamburg",src:"© OpenStreetMap contributors"},
+ {k:"muenchen",ja:"ミュンヘン",de:"München",city:"München",src:"Landeshauptstadt München, GeodatenService (dl-de/by-2-0)"},
+ {k:"duesseldorf",ja:"デュッセルドルフ",de:"Düsseldorf",city:"Düsseldorf",src:"© OpenStreetMap contributors"},
+ {k:"rheinmain",ja:"ライン＝マイン",de:"Rhein-Main",src:"© GeoBasis-DE / BKG 2019 (Daten verändert), Natural Earth"},
+ {k:"dresden-leipzig",ja:"ドレスデン／ライプツィヒ",de:"Dresden / Leipzig",src:"© GeoBasis-DE / BKG 2019 (Daten verändert), Natural Earth"}];
+function regOf(k){return REGS.filter(function(x){return x.k===k&&REG[k];})[0]||null;}
+var PJA={"Hamburg-Mitte":"ハンブルク中央区","Altona":"アルトナ区","Eimsbüttel":"アイムスビュッテル区","Hamburg-Nord":"ハンブルク北区","Wandsbek":"ヴァンツベク区","Bergedorf":"ベルゲドルフ区","Harburg":"ハールブルク区",
+"Neustadt":"ノイシュタット","HafenCity":"ハーフェンシティ","Ottensen":"オッテンゼン","Eidelstedt":"アイデルシュテット","Außenalster":"外アルスター湖","St. Pauli":"ザンクト・パウリ","St. Georg":"ザンクト・ゲオルク","Hamburg-Altstadt":"旧市街","Rotherbaum":"ローターバウム","Winterhude":"ヴィンターフーデ","Eppendorf":"エッペンドルフ","Sternschanze":"シュテルンシャンツェ","Wilhelmsburg":"ヴィルヘルムスブルク","Altona-Altstadt":"アルトナ旧市街","Bahrenfeld":"バーレンフェルト",
+"Altstadt-Lehel":"アルトシュタット＝レーエル","Ludwigsvorstadt-Isarvorstadt":"ルートヴィヒスフォアシュタット＝イーザルフォアシュタット","Maxvorstadt":"マックスフォアシュタット","Schwabing-West":"シュヴァービング西","Au-Haidhausen":"アウ＝ハイトハウゼン","Sendling":"ゼンドリング","Sendling-Westpark":"ゼンドリング＝ヴェストパーク","Schwanthalerhöhe":"シュヴァンターラーヘーエ","Neuhausen-Nymphenburg":"ノイハウゼン＝ニュンフェンブルク","Moosach":"モーザッハ","Milbertshofen-Am Hart":"ミルバーツホーフェン","Schwabing-Freimann":"シュヴァービング＝フライマン","Bogenhausen":"ボーゲンハウゼン","Berg am Laim":"ベルク・アム・ライム","Trudering-Riem":"トルーデリング＝リーム","Ramersdorf-Perlach":"ラーマースドルフ＝ペルラッハ","Obergiesing-Fasangarten":"オーバーギージング","Untergiesing-Harlaching":"ウンターギージング＝ハルラヒング","Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln":"タールキルヒェン＝ゾルン","Hadern":"ハーデルン","Pasing-Obermenzing":"パージング＝オーバーメンツィング","Aubing-Lochhausen-Langwied":"アウビング","Allach-Untermenzing":"アラッハ","Feldmoching-Hasenbergl":"フェルトモヒング","Laim":"ライム",
+"Lehel":"レーエル","Altstadt":"旧市街","Isarvorstadt":"イーザルフォアシュタット","Ludwigsvorstadt":"ルートヴィヒスフォアシュタット","Haidhausen":"ハイトハウゼン","Schwabing":"シュヴァービング","Neuhausen":"ノイハウゼン","Au":"アウ",
+"Stadtbezirk 1":"第1区","Stadtbezirk 2":"第2区","Stadtbezirk 3":"第3区","Stadtbezirk 4":"第4区","Stadtbezirk 5":"第5区","Stadtbezirk 6":"第6区","Stadtbezirk 7":"第7区","Stadtbezirk 8":"第8区","Stadtbezirk 9":"第9区","Stadtbezirk 10":"第10区",
+"Pempelfort":"ペンペルフォルト","Niederkassel":"ニーダーカッセル","Oberkassel":"オーバーカッセル","Golzheim":"ゴルツハイム","Stockum":"シュトックム","Stadtmitte":"シュタットミッテ","Carlstadt":"カールシュタット","Unterbilk":"ウンタービルク","Bilk":"ビルク","Oberbilk":"オーバービルク","Derendorf":"デーレンドルフ","Hafen":"ハーフェン","Flingern Nord":"フリンゲルン北","Heerdt":"ヘールト",
+"Darmstadt-Dieburg":"ダルムシュタット＝ディーブルク郡","Kreis Groß-Gerau":"グロース＝ゲーラウ郡","Hochtaunuskreis":"ホーホタウヌス郡","Main-Kinzig-Kreis":"マイン＝キンツィヒ郡","Main-Taunus-Kreis":"マイン＝タウヌス郡","Kreis Offenbach":"オッフェンバッハ郡","Rheingau-Taunus-Kreis":"ラインガウ＝タウヌス郡","Wetteraukreis":"ヴェッテラウ郡","Mainz-Bingen":"マインツ＝ビンゲン郡","Mainz":"マインツ","Darmstadt":"ダルムシュタット",
+"Erzgebirgskreis":"エルツ山地郡","Mittelsachsen":"中部ザクセン郡","Vogtlandkreis":"フォークトラント郡","Zwickau":"ツヴィッカウ郡","Bautzen":"バウツェン郡","Görlitz":"ゲルリッツ郡","Meißen":"マイセン郡","Sächsische Schweiz-Osterzgebirge":"ザクセン・スイス＝東エルツ山地郡","Landkreis Leipzig":"ライプツィヒ郡","Nordsachsen":"北ザクセン郡","Halle (Saale)":"ハレ","Saalekreis":"ザーレ郡"};
+var PSHORT={"Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln":"Thalkirchen-Solln"};
+function pja(n){return PJA[n]||CITY_JA[n]||JA2[n]||n;}
+function pde(n){return PSHORT[n]||n;}
+function pbi(n){return bi({ja:pja(n),de:pde(n)});}
+/* liegt ein Punkt (Kartenkoordinaten) in einem Pfad aus M/L/Z? */
+var PIPC={};
+function inPath(id,d,x,y){
+  var rs=PIPC[id]||(PIPC[id]=d.split("M").filter(Boolean).map(function(r){return r.replace("Z","").split("L").map(function(q){return q.split(",").map(Number);});}));
+  var c=false;rs.forEach(function(r){for(var i=0,j=r.length-1;i<r.length;j=i++){if((r[i][1]>y)!==(r[j][1]>y)&&x<(r[j][0]-r[i][0])*(y-r[i][1])/(r[j][1]-r[i][1])+r[i][0])c=!c;}});
+  return c;}
+/* Ort eines Events auf einer Regionalkarte: {n:Name,x,y,b:Bezirk oder Kreis}, null = gehört nicht dazu, {n:null} = ohne Position */
+function regPlace(rg,e){
+  var g=REG[rg.k],P=function(ll){return[(ll[0]-g.L0)*g.K*g.sc,(g.LA1-ll[1])*g.sc];};
+  if(rg.city){
+    if(e.city!==rg.city)return null;
+    var d=e.district||"",q=null,m=d.match(/\(([^)]+)\)/);
+    if(g.pl[d])q=d;else if(m&&g.pl[m[1]])q=m[1];
+    else if(d)Object.keys(g.pl).forEach(function(k){if(d.indexOf(k)>=0&&(!q||k.length>q.length))q=k;});
+    return q?{n:q,x:g.pl[q][0],y:g.pl[q][1],b:g.pl[q][2]}:{n:null};
+  }
+  var ll=CITY_LL[e.city];if(!ll)return null;
+  var xy=P(ll),b=Object.keys(g.poly).filter(function(k){return inPath(rg.k+k,g.poly[k],xy[0],xy[1]);})[0];
+  return b?{n:e.city,x:xy[0],y:xy[1],b:b}:null;
+}
+function regForCity(c){
+  var hit=null;REGS.forEach(function(rg){if(hit||!REG[rg.k])return;if(rg.city?rg.city===c:regPlace(rg,{city:c}))hit=rg;});return hit;}
 var mapSel={city:null,bez:null,bz:null},mapOpen=null;
 function bezOf(ev){
   var d=ev.district||"";if(BEZ_LL[d])return d;
@@ -671,7 +723,7 @@ function bezOf(ev){
 }
 function mapEvents(){
   var t=iso(TODAY);
-  return DATA.events.filter(function(e){return visible(e)&&String(e.end||e.start)>=t;})
+  return DATA.events.filter(function(e){return state.cats[e.category]!==false&&String(e.end||e.start)>=t;})
     .sort(function(a,b){return String(a.start)<String(b.start)?-1:1;});
 }
 function svgName(ja,de,x,y,anchor,cls){
@@ -681,7 +733,7 @@ function svgName(ja,de,x,y,anchor,cls){
 function mapTodayIso(){return iso(TODAY);}
 function mapRow(e){
   var t=mapTodayIso(),mj=e.scale==="major";
-  var place=[e.venue,e.city==="Berlin"?(e.district||""):""].filter(Boolean).join(" · ");
+  var place=[e.venue,/^(Berlin|Hamburg|München|Düsseldorf)$/.test(e.city)?(e.district||""):""].filter(Boolean).join(" · ");
   return '<div class="mr'+(mj?' mj':'')+(mapOpen===e.id?' open':'')+'" data-mid="'+esc(e.id)+'" tabindex="0" role="button" aria-expanded="'+(mapOpen===e.id)+'">'+
     '<div class="mrd">'+bi(when(e))+'</div>'+
     '<div class="mrt">'+(mj?'<span class="mjtag">'+bi({ja:"大型",de:"Groß"})+'</span>':'')+'<b>'+bi(e.title)+'</b><span class="mrp">'+esc(place)+'</span></div>'+
@@ -699,10 +751,39 @@ function mapList(list){
   return h;
 }
 /* zurueck zur Deutschlandkarte; hebt auch den Filter "Nur Berlin" auf */
-function mapToGermany(){mapSel={city:null};mapOpen=null;if(state.berlinOnly){state.berlinOnly=false;renderAll();}else renderMap();}
+function mapToGermany(){mapSel={city:null};mapOpen=null;mapHash();if(state.berlinOnly){state.berlinOnly=false;renderAll();}else renderMap();}
+function mapHash(){if(state.tab!=="map")return;var k=mapSel.reg||(mapSel.city==="Berlin"?"berlin":"");try{history.replaceState(null,"","#map"+(k?"/"+k:""));}catch(e){}}
+/* eine Regionalkarte als SVG: Flächen, Gewässer, Punkte je Ort, Beschriftung ohne Überlappung */
+function regionSVG(rg,plc,cnt){
+  var g=REG[rg.k],max=Math.max.apply(null,Object.keys(cnt).map(function(k){return cnt[k];}).concat([1])),keys=Object.keys(g.poly);
+  var all=keys.map(function(k){return g.poly[k];}).join('');
+  var o='<svg class="mapbe'+(g.H>1000?' tall':'')+'" viewBox="-20 -20 '+(g.W+40)+' '+(g.H+40)+'" role="group" aria-label="'+esc(rg.ja+" "+rg.de)+'"><path class="bzbase" d="'+all+'"/>';
+  keys.forEach(function(k){var n=cnt[k]||0,on=mapSel.bz===k;
+    o+='<path class="bz'+(on?' on':'')+'" data-rbz="'+esc(k)+'" data-tip="'+esc(pja(k)+'|'+pde(k)+'|'+n)+'" d="'+g.poly[k]+'" style="fill-opacity:'+(n?(0.08+0.22*n/max).toFixed(3):0)+'"/>';});
+  o+='<clipPath id="rclip"><path d="'+all+'"/></clipPath><g clip-path="url(#rclip)">'+(g.lakes?'<path class="lake" d="'+g.lakes+'"/>':'')+'<path class="riv" d="'+g.riv+'"/></g>';
+  var ps=Object.keys(plc).map(function(n){return plc[n];}).sort(function(a,c){return c.ev.length-a.ev.length;}),box=[],labs='';
+  var RR=function(n){return 9+3.6*Math.sqrt(n);};
+  ps.forEach(function(q){q.r=RR(q.ev.length);box.push([q.x-q.r,q.y-q.r,q.x+q.r,q.y+q.r]);});
+  var w=function(t,ja,fs){var L=0;for(var i=0;i<t.length;i++)L+=t.charCodeAt(i)>0x2e80?fs*1.02:fs*.56;return L;};
+  var tryLab=function(name,cands,fs,cls,force){
+    var ww=Math.max(w(pja(name),1,fs),w(pde(name),0,fs)),best=null;
+    cands.forEach(function(c){if(best&&best.ok)return;
+      var x0=c[2]==="start"?c[0]:c[2]==="end"?c[0]-ww:c[0]-ww/2,b=[x0,c[1]-fs*.85,x0+ww,c[1]+fs*.25];
+      var hit=box.filter(function(z){return b[0]<z[2]&&b[2]>z[0]&&b[1]<z[3]&&b[3]>z[1];}).length+(b[0]<-20||b[2]>g.W+20||b[1]<-20||b[3]>g.H+20?5:0);
+      if(!best||hit<best.hit)best={hit:hit,ok:hit===0,b:b,c:c};});
+    if(best&&(best.ok||force)){box.push(best.b);return svgName(pja(name),pde(name),best.c[0],best.c[1],best.c[2],cls);}
+    return '';};
+  ps.forEach(function(q){var n=q.ev.length,x=q.x.toFixed(1),y=q.y.toFixed(1),r=q.r,on=mapSel.bez===q.n,mj=q.ev.some(function(e){return e.scale==="major";});
+    o+='<g class="dot'+(on?' on':'')+'" data-rpl="'+esc(q.n)+'" data-tip="'+esc(pja(q.n)+'|'+pde(q.n)+'|'+n)+'" tabindex="0" role="button" aria-label="'+esc(pja(q.n)+' '+q.n+' '+n)+'"><circle class="hit" cx="'+x+'" cy="'+y+'" r="'+Math.max(r,18).toFixed(1)+'"/>'+(on?'<circle class="halo" cx="'+x+'" cy="'+y+'" r="'+(r+7).toFixed(1)+'"/>':'')+'<circle class="m" cx="'+x+'" cy="'+y+'" r="'+r.toFixed(1)+'"/><text class="n" x="'+x+'" y="'+(q.y+5.5).toFixed(1)+'" text-anchor="middle">'+n+'</text>'+(mj?'<text class="star" style="font-size:20px" x="'+(q.x+r*.8+5).toFixed(1)+'" y="'+(q.y-r*.8+1).toFixed(1)+'" text-anchor="middle">★</text>':'')+'</g>';
+    var g1=r+7,dd=r*.72;
+    labs+=tryLab(q.n,[[q.x+g1,q.y+7,"start"],[q.x-g1,q.y+7,"end"],[q.x,q.y-r-9,"middle"],[q.x,q.y+r+22,"middle"],[q.x+dd,q.y-dd-6,"start"],[q.x-dd,q.y-dd-6,"end"],[q.x+dd,q.y+dd+20,"start"],[q.x-dd,q.y+dd+20,"end"]],22,"lb"+(on?" on":""),true);});
+  var small='';keys.forEach(function(k){if(plc[k])return;if(rg.k==="duesseldorf"&&cnt[k])return;var q=g.lab[k];small+=tryLab(k,[[q[0],q[1],"middle"],[q[0],q[1]+34,"middle"],[q[0],q[1]-34,"middle"]],14,"bzl",false);});
+  return o+small+'<g class="labs">'+labs+'</g></svg>';
+}
 function renderMap(){
   var p=document.getElementById("p-map");if(!p)return;
   var keepScroll=p.querySelector(".mplist");var sc=keepScroll?keepScroll.scrollTop:0;
+  if(state.berlinOnly&&mapSel.city!=="Berlin")mapSel={city:"Berlin"};
   var evs=mapEvents(),by={},bez={},none=[];
   evs.forEach(function(e){
     if(!CITY_LL[e.city]&&typeof e.lat==="number"&&typeof e.lon==="number")CITY_LL[e.city]=[e.lon,e.lat];
@@ -713,7 +794,12 @@ function renderMap(){
   var cities=Object.keys(by).sort(function(a,b){return by[a].length-by[b].length;});
   if(mapSel.city&&mapSel.city!=="*"&&!by[mapSel.city])mapSel={city:null,bez:null,bz:null};
   var major={};evs.forEach(function(e){if(e.scale==="major")major[e.city]=1;});
-  var inB=mapSel.city==="Berlin";
+  var inB=mapSel.city==="Berlin",rg=mapSel.reg?regOf(mapSel.reg):null;
+  var regEv={};REGS.forEach(function(x){if(REG[x.k])regEv[x.k]=evs.filter(function(e){return regPlace(x,e);});});
+  var rplc={},rcnt={},rlist=null,rnone=0;
+  if(rg){rlist=regEv[rg.k];rlist.forEach(function(e){var q=regPlace(rg,e);if(!q.n){rnone++;return;}
+    (rplc[q.n]=rplc[q.n]||{n:q.n,x:q.x,y:q.y,b:q.b,ev:[]}).ev.push(e);rcnt[q.b]=(rcnt[q.b]||0)+1;});
+    if(mapSel.bez&&!rplc[mapSel.bez])mapSel.bez=null;}
   /* ---- Germany ---- */
   var G=MAPG,P=function(ll){return[(ll[0]-G.L0)*G.K*G.sc,(G.L1-ll[1])*G.sc];};
   var R=function(n){return 4.5+3.1*Math.sqrt(n);};
@@ -752,38 +838,51 @@ function renderMap(){
   }
   /* ---- panel ---- */
   var list,title,crumbs='';
-  if(mapSel.city==="*"){list=none;title=bi({ja:"全国・ツアー",de:"Bundesweit und Tourneen"});}
+  if(rg&&mapSel.bez){list=rplc[mapSel.bez].ev;title=pbi(mapSel.bez);}
+  else if(rg&&mapSel.bz){list=rlist.filter(function(e){return regPlace(rg,e).b===mapSel.bz;});title=pbi(mapSel.bz);}
+  else if(rg){list=rlist;title=bi(rg);}
+  else if(mapSel.city==="*"){list=none;title=bi({ja:"全国・ツアー",de:"Bundesweit und Tourneen"});}
   else if(inB&&mapSel.bez){list=bez[mapSel.bez]||[];title=bi({ja:BEZ_JA[mapSel.bez]||mapSel.bez,de:mapSel.bez});}
   else if(inB&&mapSel.bz){list=evs.filter(function(e){var z=e.city==="Berlin"&&bezOf(e);return z&&OT2BEZ[z]===mapSel.bz;});title=bi({ja:BZJA[mapSel.bz],de:mapSel.bz});}
   else if(mapSel.city){list=by[mapSel.city]||[];title=cbi(mapSel.city);}
   if(inB&&(mapSel.bez||mapSel.bz))crumbs='<button class="crumb" data-up="1">'+bi({ja:"ベルリン",de:"Berlin"})+'</button> › ';
+  if(rg&&(mapSel.bez||mapSel.bz))crumbs='<button class="crumb" data-up="1">'+bi(rg)+'</button> › ';
   var panel;
   if(list){
-    panel='<div class="mphead"><div>'+(crumbs?'<div class="crumbs">'+crumbs+'</div>':'')+'<h3>'+title+'</h3><span class="mpn">'+bi({ja:list.length+"件のイベント",de:list.length+" Termine"})+'</span></div><button class="mpx" data-clear="1" aria-label="close">✕</button></div>'+
-      (inB&&!mapSel.bez&&!mapSel.bz?'<p class="mphint">'+bi({ja:"左の地図で区や地区を選ぶと絞り込めます。",de:"Bezirk oder Ortsteil links antippen, um die Liste einzugrenzen."})+'</p>':'')+
-      '<div class="mplist">'+mapList(list)+'</div>';
+    panel='<div class="mphead"><div>'+(crumbs?'<div class="crumbs">'+crumbs+'</div>':'')+'<h3>'+title+'</h3><span class="mpn">'+bi({ja:list.length+"件のイベント",de:list.length+" Termine"})+'</span></div><button class="mpx" '+((inB||rg)&&(mapSel.bez||mapSel.bz)?'data-up':'data-clear')+'="1" aria-label="close">✕</button></div>'+
+      (inB&&!mapSel.bez&&!mapSel.bz?'<p class="mphint">'+bi({ja:"地図で区や地区を選ぶと絞り込めます。",de:"Bezirk oder Ortsteil auf der Karte antippen, um die Liste einzugrenzen."})+'</p>':'')+
+      (rg&&!mapSel.bez&&!mapSel.bz?'<p class="mphint">'+(rg.city?bi({ja:"地図で区や地区を選ぶと絞り込めます。",de:"Bezirk oder Ortsteil auf der Karte antippen, um die Liste einzugrenzen."}):bi({ja:"地図で街や郡を選ぶと絞り込めます。",de:"Stadt oder Kreis auf der Karte antippen, um die Liste einzugrenzen.",en:"Tap a town or county on the map to narrow the list."}))+(rnone?' '+bi({ja:"会場未定などで地図にないイベント："+rnone+"件",de:"Ohne genauen Ort und deshalb nur in der Liste: "+rnone,en:"Without an exact place, listed only: "+rnone}):'')+'</p>':'')+
+      '<div class="mplist">'+(rg&&!rg.city?mapList(list).replace(/data-mid="([^"]+)"([\s\S]*?)<span class="mrp">/g,function(m,id,x){var e=BYID[id];return m+(e?'<em>'+esc(cja(e.city))+'</em> ':'');}):mapList(list))+'</div>';
   }else{
     var mjl=evs.filter(function(e){return e.scale==="major";});
     panel='<div class="mphead"><div><h3>'+bi({ja:"注目の大型イベント",de:"Großereignisse"})+'</h3><span class="mpn">'+bi({ja:"地図の都市を押すと、その街のイベントが表示されます。",de:"Stadt auf der Karte antippen, um ihre Termine zu sehen."})+'</span></div></div>'+
       '<div class="mplist">'+mjl.map(function(e){return mapRow(e).replace('<span class="mrp">','<span class="mrp"><em>'+esc(cja(e.city))+'</em> ');}).join("")+
       (none.length?'<button class="mpall" data-city="*">'+bi({ja:"全国・ツアー ("+none.length+")",de:"Bundesweit und Tourneen ("+none.length+")"})+' →</button>':'')+'</div>';
   }
-  var left=inB?'<div class="mback"><button class="crumb" data-clear="1">← '+bi({ja:"ドイツ全体",de:"Ganz Deutschland"})+'</button><span class="mbt">'+bi({ja:"ベルリン　区と地区",de:"Berlin nach Bezirk und Ortsteil"})+'</span></div>'+b+'<p class="mapnote">'+bi({ja:"区の色が濃いほどイベントが多い。数字＝イベント数。",de:"Je dunkler der Bezirk, desto mehr Termine. Zahl = Anzahl der Termine."})+'</p>'
-    :s+'<p class="mapnote"><span class="lg"><i class="lgd"></i>'+bi({ja:"円の大きさ＝イベント数",de:"Kreisgröße = Anzahl"})+'</span><span class="lg"><b class="lgs">★</b>'+bi({ja:"大型イベントあり",de:"mit Großereignis"})+'</span><span class="lg">'+bi({ja:"ベルリンを押すと区ごとの地図に切り替わります",de:"Berlin antippen öffnet die Bezirkskarte"})+'</span></p>';
-  var h='<div class="weekhead"><h2>'+bi({ja:"ドイツの日本、地図で見る",de:"Japan in Deutschland auf der Karte"})+'</h2><span class="sub">'+bi({ja:"今後のイベント "+evs.length+"件・"+cities.length+"都市",de:evs.length+" kommende Termine in "+cities.length+" Städten"})+'</span></div>'+filtersHTML();
-  h+='<div class="mapgrid'+(list?' sel':'')+(inB?' inb':'')+'"><div class="mapl">'+left+'</div><aside class="mapr" aria-live="polite">'+(list?'<div class="grab" data-clear="1"></div>':'')+panel+'</aside></div><div class="mtip" hidden></div>';
+  var left=rg?regionSVG(rg,rplc,rcnt)+'<p class="mapnote"><span class="lg">'+(rg.city?bi({ja:"区の色が濃いほどイベントが多い。数字＝イベント数。",de:"Je dunkler der Bezirk, desto mehr Termine. Zahl = Anzahl der Termine."}):bi({ja:"色が濃いほどイベントが多い。数字＝イベント数。",de:"Je dunkler die Fläche, desto mehr Termine. Zahl = Anzahl der Termine.",en:"The darker the area, the more events. Number = events."}))+'</span><span class="lg"><b class="lgs">★</b>'+bi({ja:"大型イベントあり",de:"mit Großereignis"})+'</span></p><p class="mapsrc">'+bi({ja:"地図データ：",de:"Kartendaten: ",en:"Map data: "})+esc(rg.src)+'</p>'
+    :inB?''+b+'<p class="mapnote">'+bi({ja:"区の色が濃いほどイベントが多い。数字＝イベント数。",de:"Je dunkler der Bezirk, desto mehr Termine. Zahl = Anzahl der Termine."})+'</p>'
+    :s+'<p class="mapnote"><span class="lg"><i class="lgd"></i>'+bi({ja:"円の大きさ＝イベント数",de:"Kreisgröße = Anzahl"})+'</span><span class="lg"><b class="lgs">★</b>'+bi({ja:"大型イベントあり",de:"mit Großereignis"})+'</span><span class="lg">'+bi({ja:"ベルリンやハンブルクなどを押すと、その地域の地図に切り替わります",de:"Berlin, Hamburg und weitere antippen öffnet die Regionalkarte",en:"Tap Berlin, Hamburg and others to open the regional map"})+'</span></p>';
+  var h='<div class="weekhead"><h2>'+bi({ja:"ドイツの日本、地図で見る",de:"Japan in Deutschland auf der Karte"})+'</h2><span class="sub">'+bi({ja:"今後のイベント "+evs.length+"件・"+cities.length+"都市",de:evs.length+" kommende Termine in "+cities.length+" Städten"})+'</span></div>';
+  var rb=function(k,o,n){return '<button class="mreg" data-reg="'+k+'" aria-pressed="'+(k===(rg?rg.k:inB?"berlin":"de"))+'">'+bi(o)+'<i>'+n+'</i></button>';};
+  h+='<div class="mregs" role="group" aria-label="地図 / Karte">'+rb("de",{ja:"ドイツ全体",de:"Ganz Deutschland"},evs.length)+rb("berlin",{ja:"ベルリン",de:"Berlin"},(by.Berlin||[]).length)+REGS.filter(function(x){return REG[x.k];}).map(function(x){return rb(x.k,x,regEv[x.k].length);}).join("")+'</div>'+filtersHTML().replace(/<button class="chip berlin"[\s\S]*?<\/button><span class="sep"><\/span>/,"");
+  var sub=list&&(!(inB||rg)||mapSel.bez||mapSel.bz);
+  h+='<div class="mapgrid'+(sub?' sel':'')+(inB||rg?' inb':'')+'"><div class="mapl">'+left+'</div><aside class="mapr" aria-live="polite">'+(sub?'<div class="grab" '+(inB||rg?'data-up':'data-clear')+'="1"></div>':'')+panel+'</aside></div><div class="mtip" hidden></div>';
   p.innerHTML=h;
   wireFilters(p);
   if(keepScroll&&sc){var nl=p.querySelector(".mplist");if(nl)nl.scrollTop=sc;}
-  var go=function(sel){mapSel=sel;mapOpen=null;renderMap();};
+  var go=function(sel){mapSel=sel;mapOpen=null;mapHash();if(state.berlinOnly&&sel.city!=="Berlin"){state.berlinOnly=false;renderAll();}else renderMap();};
   var pick=function(el){
     if(el.dataset.clear){mapToGermany();return;}
-    if(el.dataset.up){go({city:"Berlin"});return;}
+    if(el.dataset.reg){var k=el.dataset.reg;if(k==="de")mapToGermany();else go(k==="berlin"?{city:"Berlin"}:{reg:k});return;}
+    if(el.dataset.up){go(rg?{reg:rg.k}:{city:"Berlin"});return;}
+    if(el.dataset.rpl){go(mapSel.bez===el.dataset.rpl?{reg:rg.k}:{reg:rg.k,bez:el.dataset.rpl});return;}
+    if(el.dataset.rbz){go(mapSel.bz===el.dataset.rbz?{reg:rg.k}:{reg:rg.k,bz:el.dataset.rbz});return;}
     if(el.dataset.bz){go(mapSel.bz===el.dataset.bz?{city:"Berlin"}:{city:"Berlin",bz:el.dataset.bz});return;}
     if(el.dataset.bez){go(mapSel.bez===el.dataset.bez?{city:"Berlin"}:{city:"Berlin",bez:el.dataset.bez});return;}
+    if(el.dataset.city&&el.dataset.city!=="Berlin"){var tr=regForCity(el.dataset.city);if(tr){go(tr.city?{reg:tr.k}:{reg:tr.k,bez:el.dataset.city});return;}}
     if(el.dataset.city){go(mapSel.city===el.dataset.city&&!mapSel.bez&&!mapSel.bz?{city:null}:{city:el.dataset.city});}
   };
-  p.querySelectorAll("[data-city],[data-bez],[data-bz],[data-clear],[data-up]").forEach(function(el){
+  p.querySelectorAll("[data-city],[data-bez],[data-bz],[data-clear],[data-up],[data-reg],[data-rpl],[data-rbz]").forEach(function(el){
     el.onclick=function(ev){ev.stopPropagation();pick(el);};
     el.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(el);}};
   });
@@ -799,11 +898,11 @@ function renderMap(){
     else if(el.dataset.bez){var z=el.dataset.bez;txt='<b>'+esc(BEZ_JA[z]||z)+'</b> <span>'+esc(z)+'</span><br>'+bi({ja:bez[z].length+"件",de:bez[z].length+" Termine"});}
     else if(el.dataset.tip){var q=el.dataset.tip.split("|");txt='<b>'+esc(q[0])+'</b> <span>'+esc(q[1])+'</span><br>'+bi({ja:q[2]+"件",de:q[2]+" Termine"});}
     if(!txt)return;tip.innerHTML=txt;tip.hidden=false;var r=grid.getBoundingClientRect();tip.style.left=(e.clientX-r.left+14)+"px";tip.style.top=(e.clientY-r.top+grid.offsetTop+14)+"px";};
-  p.querySelectorAll(".mapl [data-city],.mapl [data-bez],.mapl [data-bz]").forEach(function(el){
+  p.querySelectorAll(".mapl [data-city],.mapl [data-bez],.mapl [data-bz],.mapl [data-rpl],.mapl [data-rbz]").forEach(function(el){
     el.addEventListener("mousemove",function(e){show(el,e);});el.addEventListener("mouseleave",function(){tip.hidden=true;});
   });
 }
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&mapSel.city){var pm=document.getElementById("p-map");if(pm&&!pm.hidden){mapToGermany();}}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&(mapSel.city||mapSel.reg)){var pm=document.getElementById("p-map");if(pm&&!pm.hidden){if(mapSel.bez||mapSel.bz){mapSel=mapSel.reg?{reg:mapSel.reg}:{city:"Berlin"};mapOpen=null;renderMap();}else mapToGermany();}}});
 
 /* ---------- tabs and language ---------- */
 document.querySelectorAll(".tabs button").forEach(function(b){
@@ -812,7 +911,7 @@ document.querySelectorAll(".tabs button").forEach(function(b){
     document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false");});
     ["week","month","year","radar","always","map"].forEach(function(t){document.getElementById("p-"+t).hidden=t!==state.tab;});
     if(state.tab==="year"){var em=document.getElementById("emaki");if(em){var tx=parseFloat((em.querySelector("line[stroke='#2148c0']")||{getAttribute:function(){return 0;}}).getAttribute("x1"));em.scrollLeft=Math.max(0,tx-120);}}
-    try{history.replaceState(null,"","#"+state.tab);}catch(e){}
+    if(state.tab==="map")mapHash();else try{history.replaceState(null,"","#"+state.tab);}catch(e){}
   };
 });
 function applyLang(){
@@ -823,7 +922,8 @@ function applyLang(){
 document.querySelectorAll(".lang button").forEach(function(b){
   b.onclick=function(){state.lang=b.dataset.lang;try{localStorage.setItem("koyomi-lang2",state.lang);}catch(e){}applyLang();renderMonth();renderYear();};
 });
-var hash=(location.hash||"").slice(1);
+var hash=(location.hash||"").slice(1).split("/"),hashReg=hash[1];hash=hash[0];
+if(hash==="map"&&hashReg)mapSel=hashReg==="berlin"?{city:"Berlin"}:regOf(hashReg)?{reg:hashReg}:{city:null};
 boot();
 if(["week","month","year","radar","always","map"].indexOf(hash)>-1){setTimeout(function(){var b=document.querySelector(".tabs button[data-tab='"+hash+"']");if(b)b.click();},0);}
 })();

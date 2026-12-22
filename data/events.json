@@ -555,7 +555,8 @@
       },
       "sources": [
         "https://www.museum-fuenf-kontinente.de/services/opening-times-and-tickets.html"
-      ]
+      ],
+      "district": "Lehel"
     },
     {
       "id": "kurita-journey-of-light",
@@ -3299,7 +3300,8 @@
       "sources": [
         "https://mein-mmo.de/en/anime-in-cinema-2027-all-movies-coming-to-germany,1540033/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-13",
+      "district": "Stadtmitte"
     },
     {
       "id": "yuko-araki-ctm-2027",
@@ -4658,7 +4660,8 @@
         "Anime-Songs",
         "Akustik"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-13",
+      "district": "Haidhausen"
     },
     {
       "id": "lesung-sanner-hannover-2027",
@@ -4955,7 +4958,8 @@
       "japan": 2,
       "url": "https://www.prowein.com",
       "source": "prowein.com",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-13",
+      "district": "Stockum"
     },
     {
       "id": "waseda-symphony-koeln-2027",
@@ -6335,7 +6339,8 @@
       "japan": 3,
       "url": "https://www.visitduesseldorf.de/erleben/veranstaltungen/japan-tag-duesseldorf-nrw",
       "source": "visitduesseldorf.de",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-13",
+      "district": "Altstadt"
     },
     {
       "id": "dso-yamada-never-give-up-2027",
@@ -6444,7 +6449,8 @@
         "https://www.hamburg.de/freizeit/strassenfeste/kirschbluetenfest-337824",
         "https://www.hamburg.emb-japan.go.jp/files/100960923.pdf"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-13",
+      "district": "Außenalster"
     },
     {
       "id": "himari-muenchen-2027",
@@ -6740,7 +6746,8 @@
         "ja": "金13:00〜20:00、土10:00〜20:00、日10:00〜18:00",
         "de": "Fr 13 bis 20 Uhr, Sa 10 bis 20 Uhr, So 10 bis 18 Uhr",
         "en": "Fri 13:00 to 20:00, Sat 10:00 to 20:00, Sun 10:00 to 18:00"
-      }
+      },
+      "district": "Stockum"
     },
     {
       "id": "anime-messe-babelsberg-2027",

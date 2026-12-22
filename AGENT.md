@@ -284,8 +284,8 @@ Für den heutigen Montag (`highlights["YYYY-MM-DD"]`):
    schreibe es ins Protokoll.
 3. `python3 scripts/check_map.py --today <heute>` prüft die Karte (Reiter 地図). Jede Zeile
    `GAP` heißt: die Stadt hat keine Koordinaten auf der Karte. Dann beim Event `lat` und
-   `lon` (Zahlen, WGS84, Stadtzentrum) ergänzen. `INFO`-Zeilen zu Berliner Ortsteilen
-   sind kein Fehler, das Event steht dann nur in der Berlin-Liste.
+   `lon` (Zahlen, WGS84, Stadtzentrum) ergänzen. `INFO`-Zeilen zu Ortsteilen
+   (Berlin, Hamburg, München, Düsseldorf): Ortsteil nachtragen, wenn der Ort bekannt ist.
 4. Erst wenn alle drei Skripte `OK` melden, veröffentlichen. Musst Du den Lauf vorher
    beenden (Zeit, Fehler), veröffentliche trotzdem die geprüften Datenänderungen und
    schreibe im Protokoll und im Bericht genau, was offen geblieben ist.
@@ -370,5 +370,8 @@ Titel, Link, was fehlt. Der nächste Lauf klärt das zuerst.
 - `district` bei Berlin: Ortsteil so schreiben, wie er heißt (`Mitte`, `Kreuzberg`, `Prenzlauer Berg`),
   bei Bezirksnamen den Ortsteil in Klammern (`Charlottenburg-Wilmersdorf (Westend)`). Davon hängt
   der Punkt auf der Berlin-Karte ab.
+- `district` auch bei **Hamburg, München und Düsseldorf** immer angeben (Stadtteil bzw. Stadtbezirk, zum Beispiel
+  `Neustadt`, `Maxvorstadt`, `Pempelfort`). Davon hängt der Punkt auf der Regionalkarte ab. Nur weglassen, wenn der
+  Ort noch nicht feststeht. Rhein-Main und Dresden/Leipzig brauchen nur die Stadt.
 - **Keine Obergrenze.** Je vollständiger, desto besser. Berlin soll möglichst die Hälfte
   bleiben; dafür sorgt die gründlichere Berlin-Suche, nicht das Weglassen anderer Städte.
