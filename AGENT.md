@@ -314,7 +314,7 @@ abrufbar, Veranstalterseite nicht gefunden) gehören in `note_internal`, das nic
 
 ### 12. Veröffentlichen
 
-`meta.updated` (ISO-Zeit mit +01:00/+02:00), `meta.updated_by` = "biweekly agent",
+`meta.updated` (ISO-Zeit mit +01:00/+02:00, echte Uhrzeit aus `TZ=Europe/Berlin date -Iseconds`, nie in der Zukunft), `meta.updated_by` = "biweekly agent",
 `meta.next_update` = nächster 2. oder 16.. Commit `KOYOMI KW <nr>: <kurze Zusammenfassung>`
 mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md`
 und ggf. Archiv. Push auf `main`. Die Seite `site/events/index.html` nicht neu bauen.
