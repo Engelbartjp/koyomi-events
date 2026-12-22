@@ -17,9 +17,9 @@
       "kind": "konferenz",
       "city": "Düsseldorf",
       "typical": "Mai/Juni",
-      "status": "radar:wirtschaftstag-japan-2027",
-      "last_checked": "2026-12-13",
-      "last_note": "2027 noch ohne Datum, 2026 am 27.05. im Hotel Kö59"
+      "status": "event:wirtschaftstag-japan-2027",
+      "last_checked": "2026-12-22",
+      "last_note": "24.5.2027 laut IHK Düsseldorf, Saal offen"
     },
     {
       "id": "nippon-connection",
@@ -841,13 +841,14 @@
       "id": "nippon-cinema-bielefeld",
       "kind": "reihe",
       "name": "Nippon Cinema (DJG Bielefeld und Kamera Filmkunsttheater)",
-      "status": "event:nippon-cinema-bielefeld-chihiro-2026",
+      "status": "event:nippon-cinema-bielefeld-samurai-in-time-2027",
       "last_checked": "2026-12-13",
       "city": "Bielefeld",
       "typical": "monatlich",
       "note": "Japanische Filme und Anime im Programmkino.",
       "url": "https://www.djg-owl.de/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Folgeausgabe aus dem Bestand gesetzt, am 22.12. nicht neu an der Quelle geprüft"
     },
     {
       "id": "djg-frankfurt-neujahrsempfang",
@@ -937,13 +938,14 @@
       "id": "kyoto-fair-tenri",
       "kind": "markt",
       "name": "Kyoto-Fair / Kyoto-Woche der Tenri KulturWerkstatt Köln",
-      "status": "event:kyoto-fair-tenri-koeln-2026",
-      "last_checked": "2026-12-13",
+      "status": "radar:kyoto-fair-tenri-koeln-2027",
+      "last_checked": "2026-12-22",
       "city": "Köln",
       "typical": "Dezember",
       "note": "Vorweihnachtliche Kyoto-Abende zur Städtepartnerschaft.",
       "url": "https://www.tenri-kw.de/veranstaltungen/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Tenri-Seite: keine Kyoto-Termine mehr ab 21.12.2026"
     },
     {
       "id": "jnto-cmt",
@@ -974,24 +976,26 @@
       "kind": "reihe",
       "name": "DJW Asa no Kai (Frühstücksseminare)",
       "status": "event:djw-asa-no-kai-eudi-2027-01",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "city": "Düsseldorf und NRW",
       "typical": "etwa monatlich",
       "note": "Auch djw-asa-no-kai-cyber-2026-12",
       "url": "https://www.djw.de/de/veranstaltungen",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "28.1.2027 bestätigt"
     },
     {
       "id": "djw-socializing",
       "kind": "reihe",
       "name": "DJW Socializing Düsseldorf",
-      "status": "event:djw-socializing-duesseldorf-2026-12",
-      "last_checked": "2026-12-13",
+      "status": "none:kein Termin 2027 auf djw.de gelistet, 2026-12-22",
+      "last_checked": "2026-12-22",
       "city": "Düsseldorf",
       "typical": "monatlich",
       "note": "Mitglieder und Freunde, max. 15",
       "url": "https://www.djw.de/de/veranstaltungen",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "DJW-Übersicht gelesen"
     },
     {
       "id": "kirschbluetenfest-hannover",
@@ -1230,37 +1234,40 @@
       "id": "artist-mao-fujita",
       "kind": "artist",
       "name": "Mao Fujita (藤田真央), Klavier",
-      "status": "event:mao-fujita-dresden-2026",
+      "status": "event:mao-fujita-dortmund-2027",
       "last_checked": "2026-12-13",
       "city": "Deutschlandweit",
       "typical": "mehrmals jährlich",
       "note": "Weitere: Wiesloch 20.12.2026, Dortmund 15.4., Hamburg 20.5., Bochum 5.6., München 16./17.6.2027.",
       "url": "https://www.maofujita.com/concert/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Abgleich mit dem Bestand, am 22.12. nicht neu an der Quelle geprüft"
     },
     {
       "id": "artist-kyohei-sorita",
       "kind": "artist",
       "name": "Kyohei Sorita (反田恭平), Klavier",
-      "status": "event:kyohei-sorita-berlin-2027",
-      "last_checked": "2026-12-13",
+      "status": "event:kyohei-sorita-essen-2026",
+      "last_checked": "2026-12-22",
       "city": "Deutschlandweit",
       "typical": "Tourneen",
       "note": "8 Termine 31.12.2026 bis 28.2.2027 (Essen, Bad Kissingen, Weikersheim, Polling, Berlin, Düsseldorf, Stuttgart, München).",
       "url": "https://kyoheisorita.com/concert",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "31.12.2026 über jdph.de bestätigt"
     },
     {
       "id": "artist-kazuki-yamada",
       "kind": "artist",
       "name": "Kazuki Yamada (山田和樹), Dirigent, Musikdirektor DSO Berlin ab 2026/27",
-      "status": "event:dso-yamada-bruckner-2026",
-      "last_checked": "2026-12-13",
+      "status": "event:dso-yamada-dvorak-2027",
+      "last_checked": "2026-12-22",
       "city": "Berlin",
       "typical": "monatlich",
       "note": "Viele DSO-Termine in der Philharmonie; Gastdirigat BRSO München 29./30.4.2027. Künstlerliste hat 'Load More' ab Juni 2027.",
       "url": "https://kazukiyamada.com/schedule/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "DSO-Termin 26.3.2027 bestätigt"
     },
     {
       "id": "artist-akane-sakai",
@@ -1338,12 +1345,13 @@
       "kind": "reihe",
       "name": "Animotion: Anime in Frankfurt (Nippon Connection und Arthouse Kinos)",
       "status": "event:animotion-kaguya-frankfurt-2026",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "city": "Frankfurt am Main",
       "typical": "monatlich",
       "note": "Anime-Klassiker OmU im Cinéma.",
       "url": "https://nipponconnection.com/de/festival/nippon-specials/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "27.12.2026 bestätigt, danach All You Need Is Kill am 24.1.2027"
     },
     {
       "id": "artist-anna-tsuchiya",
@@ -1601,14 +1609,14 @@
       "id": "djw-munichiwa",
       "kind": "reihe",
       "name": "Japanese-Bavarian Business Dialogue: Munichiwa! (DJW)",
-      "status": "radar:munichiwa-2027",
-      "last_checked": "2026-12-14",
+      "status": "event:munichiwa-2027",
+      "last_checked": "2026-12-22",
       "city": "München",
       "typical": "monatlich im Frühjahr, JAPATAPA TOSHIBAR",
       "note": "Quelle JETRO-Newsletter März 2026 (9.4. und 14.5.2026)",
       "url": "https://www.djw.de/de/veranstaltungen",
       "added": "2026-12-13",
-      "last_note": "2026 am 7.5.; 2027 noch ohne Termin (2026-12-14)."
+      "last_note": "Sieben Termine 2027 veröffentlicht"
     },
     {
       "id": "djw-nippon-bw",
@@ -2130,10 +2138,11 @@
       "kind": "social",
       "city": "Berlin",
       "typical": "mehrmals im Monat Workshops (Kalligrafie, Taiko-Schnupperkurs) im Shumei Berlin Center, Kaiserdamm 113",
-      "status": "event:jcc-kalligrafie-weihnachten-2026",
+      "status": "none:kein Folgetermin nach dem 19.12.2026 über die Suche gefunden, Gruppenseite nicht lesbar, 2026-12-22",
       "note": "meetup.com/de-DE/meetup-group-pyGrxiTS; Detailseiten teils nicht abrufbar",
-      "last_checked": "2026-12-14",
-      "added": "2026-12-14"
+      "last_checked": "2026-12-22",
+      "added": "2026-12-14",
+      "last_note": "Im Januar erneut prüfen"
     },
     {
       "id": "hanabira-berlin",
@@ -2295,6 +2304,18 @@
       "status": "none:nur Ausgabe 2025 belegt, eigakai.de nicht abrufbar, 2026-12-14",
       "last_checked": "2026-12-14",
       "added": "2026-12-14"
+    },
+    {
+      "id": "team-omusubi-berlin",
+      "name": "team-OMUSUBI: Onigiri-, Bento- und Sushi-Workshops (Kieztreff Frisierkunst)",
+      "kind": "reihe",
+      "city": "Berlin",
+      "typical": "unregelmäßig",
+      "status": "event:djg-berlin-futomaki-workshop-2027-01",
+      "url": "https://www.djg-berlin.de/veranstaltungen/",
+      "last_checked": "2026-12-22",
+      "added": "2026-12-22",
+      "last_note": "Bento 3.1. und Onigiri 10.1. nur auf Eventbrite, Veranstalter ungeklärt"
     }
   ]
 }

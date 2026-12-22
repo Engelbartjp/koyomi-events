@@ -2,9 +2,9 @@
   "meta": {
     "name": "KOYOMI 暦",
     "schema_version": 1,
-    "updated": "2026-12-14T12:30:00+01:00",
+    "updated": "2026-12-22T02:00:00+01:00",
     "updated_by": "weekly agent",
-    "next_update": "2026-12-21",
+    "next_update": "2026-12-28",
     "note": {
       "ja": "掲載情報は主催者の公式発表に基づきます。お出かけ前に公式サイトをご確認ください。",
       "de": "Angaben nach Veröffentlichungen der Veranstalter, ohne Gewähr. Bitte vor dem Besuch auf der offiziellen Seite prüfen.",
@@ -34,6 +34,18 @@
         "ja": "師走の週。ベルリンでは市原佐都子の新作劇、ケルンでは京都フェア、ドレスデンでは藤田真央が登場。",
         "de": "Vorweihnachtswoche: in Berlin Satoko Ichiharas Mononoke, in Köln Kyoto-Abende, in Dresden Mao Fujita an der Semperoper.",
         "en": "The week before Christmas: Satoko Ichihara's Mononoke in Berlin, Kyoto evenings in Cologne, Mao Fujita at the Semperoper in Dresden."
+      }
+    },
+    "2026-12-21": {
+      "berlin": "nizo-yamamoto",
+      "germany": [
+        "animotion-kaguya-frankfurt-2026",
+        "kabuki-muenchen"
+      ],
+      "note": {
+        "ja": "クリスマスの週。ベルリンでは山本二三展が残りわずか、27日はフランクフルトで『かぐや姫の物語』、ミュンヘンの歌舞伎展は26日も開館。",
+        "de": "Weihnachtswoche: in Berlin die letzten Wochen mit Nizo Yamamotos Anime-Welten, am 27. Prinzessin Kaguya in Frankfurt, und Kabuki in München ist auch am 26. geöffnet.",
+        "en": "Christmas week: the final weeks of Nizo Yamamoto's anime worlds in Berlin, Princess Kaguya in Frankfurt on the 27th, and Kabuki in Munich open on the 26th too."
       }
     }
   },
@@ -131,7 +143,7 @@
       "sources": [
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "sakamoto-hamburger-bahnhof",
@@ -176,7 +188,7 @@
         "https://www.smb.museum/museen-einrichtungen/hamburger-bahnhof/veranstaltungen/detail/ryuichi-sakamoto-ueberblick-2026-12-20-120000-163859/",
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "undercover-showroom-mutare",
@@ -205,7 +217,7 @@
       "sources": [
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "asia-pop-nrw-forum",
@@ -278,7 +290,10 @@
       },
       "url": "https://www.museumsportal-berlin.de/de/ausstellungen/nizo-yamamoto-meister-der-anime-szenografie/",
       "source": "museumsportal-berlin.de",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22",
+      "sources": [
+        "https://tchoban-foundation.de/de/ausstellungen/"
+      ]
     },
     {
       "id": "shiota-verbundenheit-rostock",
@@ -324,7 +339,7 @@
         "https://www.kunsthallerostock.de/",
         "https://www.chiharu-shiota.com/news"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "langen-unter-einem-himmel",
@@ -349,7 +364,15 @@
       "japan": 3,
       "url": "https://www.visitduesseldorf.de/event/unter-einem-himmel.-400-jahre-goetter-menschen-und-tiere-in-der-japanischen-kunst-95154e2a19",
       "source": "visitduesseldorf.de",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22",
+      "time": {
+        "ja": "火〜日・祝日 10:00〜18:00（2026年12月15日〜2027年1月4日は休館）",
+        "de": "Di bis So und an Feiertagen 10 bis 18 Uhr; vom 15.12.2026 bis 4.1.2027 geschlossen",
+        "en": "Tue to Sun and public holidays 10:00 to 18:00; closed from 15 Dec 2026 to 4 Jan 2027"
+      },
+      "sources": [
+        "https://langenfoundation.de/"
+      ]
     },
     {
       "id": "galerie-nord14-japan-unknown",
@@ -384,7 +407,7 @@
         "https://www.dus.emb-japan.go.jp/itpr_de/ausst_nrw.html",
         "https://www.dus.emb-japan.go.jp/files/101113535.pdf"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "jki-kopfkino-trifft-leinwand-2026",
@@ -499,7 +522,7 @@
       "sources": [
         "https://www.dus.emb-japan.go.jp/itpr_de/ausst_nrw.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kabuki-muenchen",
@@ -524,12 +547,15 @@
       "japan": 3,
       "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/kabuki-schauspiel-drucke-fankultur",
       "source": "muenchen.de",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-22",
       "time": {
-        "ja": "9:30〜17:30",
-        "de": "9:30 bis 17:30 Uhr",
-        "en": "9:30 to 17:30"
-      }
+        "ja": "火〜日 9:30〜17:30（12月24・25日休館、26日は開館）",
+        "de": "Di bis So 9:30 bis 17:30 Uhr (24. und 25.12. geschlossen, 26.12. geöffnet)",
+        "en": "Tue to Sun 9:30 to 17:30 (closed 24 and 25 Dec, open 26 Dec)"
+      },
+      "sources": [
+        "https://www.museum-fuenf-kontinente.de/services/opening-times-and-tickets.html"
+      ]
     },
     {
       "id": "kurita-journey-of-light",
@@ -563,7 +589,12 @@
       "sources": [
         "https://photography-now.com/exhibition/180319"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22",
+      "price": {
+        "ja": "入場無料",
+        "de": "Eintritt frei",
+        "en": "Free admission"
+      }
     },
     {
       "id": "meguru-q-gallery-2026",
@@ -630,7 +661,20 @@
       "url": "https://www.museumangewandtekunst.de/de/besuch/ausstellungen/meet-asian-art-shibui-eine-kultur-jenseits-der-grenzen/",
       "source": "museumangewandtekunst.de",
       "organizer": "Museum Angewandte Kunst, Kuratorin Dr. Anett Göthe",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22",
+      "time": {
+        "ja": "火・木〜日 10:00〜18:00、水 10:00〜20:00（12月24・25・31日、1月1日休館、26日は開館）",
+        "de": "Di, Do bis So 10 bis 18 Uhr, Mi 10 bis 20 Uhr (24., 25., 31.12. und 1.1. geschlossen, 26.12. geöffnet)",
+        "en": "Tue, Thu to Sun 10:00 to 18:00, Wed 10:00 to 20:00 (closed 24, 25, 31 Dec and 1 Jan, open 26 Dec)"
+      },
+      "price": {
+        "ja": "14ユーロ（割引7ユーロ）",
+        "de": "14 €, ermäßigt 7 €",
+        "en": "€14, concessions €7"
+      },
+      "sources": [
+        "https://www.museumangewandtekunst.de/de/besuch/informationen/"
+      ]
     },
     {
       "id": "aki-inomata-carlier-gebauer",
@@ -659,7 +703,7 @@
       "sources": [
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kotoba-schwerte",
@@ -693,7 +737,7 @@
         "https://www.dus.emb-japan.go.jp/itpr_de/ausst_nrw.html",
         "https://www.dus.emb-japan.go.jp/files/101117407.pdf"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "japanmarkt-xmas-2026",
@@ -765,7 +809,7 @@
         "Shodo",
         "Kalligrafie"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "clai-xmas-2026",
@@ -993,7 +1037,7 @@
         "https://www.berlin.de/tickets/vermischtes/mononoke-d5c7e0d5-a62d-46a7-9926-91ded2b7179a/",
         "https://www.berlinerfestspiele.de/en/programm/2026/focus-japan"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "djg-bayern-nomikai-2026-27",
@@ -1674,7 +1718,7 @@
       "sources": [
         "https://nipponconnection.com/de/festival/nippon-specials/"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "hotaru-madame-claude-2026",
@@ -1715,7 +1759,7 @@
         "https://www.regioactive.de/party/experimontag-hotaru-mirco-magnani-valentina-bardazzi-jurassique-parque-dj-set-berlin-madame-claude-2026-12-28-XG99J5FvWT",
         "https://allevents.in/berlin/experimontag-hotaru-mirco-magnani-and-valentina-bardazzi-jurassique-parque-dj-set/200031236045147"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "eko-joya-no-kane-2026",
@@ -1756,7 +1800,7 @@
         "https://eko-haus.de/eventmanager/joya-e_2026-12-31/",
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kyohei-sorita-essen-2026",
@@ -1796,7 +1840,7 @@
       "sources": [
         "https://kyoheisorita.com/concert/3207/"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "eko-gantan-e-2027",
@@ -1837,7 +1881,7 @@
         "https://eko-haus.de/veranstaltungen/",
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kyohei-sorita-bad-kissingen-2027",
@@ -1876,7 +1920,7 @@
       "sources": [
         "https://kyoheisorita.com/concert/3209/"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kyohei-sorita-weikersheim-2027",
@@ -1915,7 +1959,7 @@
       "sources": [
         "https://kyoheisorita.com/concert/3211/"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "ponyo-arsenal-daumenkino-2027",
@@ -1925,9 +1969,9 @@
         "en": "Ponyo on the Cliff by the Sea (Daumenkino at Arsenal)"
       },
       "summary": {
-        "ja": "子ども向けシリーズ「Daumenkino」でスタジオジブリの『崖の上のポニョ』（2008年）を上映。",
-        "de": "Hayao Miyazakis Ghibli-Film (Japan 2008) in der Kinderreihe Daumenkino des Arsenal.",
-        "en": "Hayao Miyazaki's Ghibli film (Japan 2008) in Arsenal's Daumenkino children's series."
+        "ja": "子ども向けシリーズ「Daumenkino」でスタジオジブリの『崖の上のポニョ』（2008年）を上映。ドイツ語版、101分。",
+        "de": "Hayao Miyazakis Ghibli-Film (Japan 2008) in der Kinderreihe Daumenkino des Arsenal. Deutsche Fassung, 101 Minuten.",
+        "en": "Hayao Miyazaki's Ghibli film (Japan 2008) in Arsenal's Daumenkino children's series. German dub, 101 minutes."
       },
       "start": "2027-01-02",
       "end": "2027-01-03",
@@ -1944,7 +1988,7 @@
       "category": "film",
       "scale": "small",
       "japan": 3,
-      "url": "https://www.arsenal-berlin.de/assets/Kino/PDFs/27-01_A5_arsenal_programm_Web.pdf",
+      "url": "https://www.arsenal-berlin.de/kino/filmreihe/daumenkino/",
       "source": "arsenal-berlin.de",
       "organizer": "Arsenal Institut für Film und Videokunst",
       "tags": [
@@ -1952,7 +1996,10 @@
         "Ghibli",
         "Kinder"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22",
+      "sources": [
+        "https://www.arsenal-berlin.de/assets/Kino/PDFs/27-01_A5_arsenal_programm_Web.pdf"
+      ]
     },
     {
       "id": "eko-figal-japanbilder-2027",
@@ -2056,9 +2103,9 @@
       "scale": "medium",
       "japan": 2,
       "price": {
-        "ja": "1日券 前売12〜16ユーロ、当日15〜20ユーロ（スケートは別料金）",
-        "de": "Tageskarte VVK 12 bis 16 €, Abendkasse 15 bis 20 € (Eislauf extra)",
-        "en": "Day ticket €12 to €16 in advance, €15 to €20 on the door (skating extra)"
+        "ja": "1日券 前売12〜16ユーロ、当日15〜20ユーロ。スケートは貸靴込み17ユーロ、靴持参10ユーロ",
+        "de": "Tageskarte VVK 12 bis 16 €, Abendkasse 15 bis 20 €; Eislauf 17 € mit Leihschuhen, 10 € mit eigenen",
+        "en": "Day ticket €12 to €16 in advance, €15 to €20 on the door; skating €17 with rental skates, €10 with your own"
       },
       "url": "https://www.animeonice.de/",
       "source": "animeonice.de",
@@ -2067,7 +2114,7 @@
         "https://www.animemesse.de/",
         "https://www.regioactive.de/messe/anime-on-ice-2027-con-mit-eisbahn-in-potsdam-bei-berlin-metropolis-halle-2027-01-08-3y3DS7HXWK"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "eyes-on-japan-duesseldorf-2027",
@@ -2259,7 +2306,7 @@
         "Japamburg",
         "DJW"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kokubu-infinity-tour-2027",
@@ -2723,7 +2770,7 @@
       "url": "https://www.alteoper.de/de/programm/1822-neujahrskonzert/18882",
       "source": "alteoper.de",
       "organizer": "Alte Oper Frankfurt",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "djg-osnabrueck-shinnenkai-2027",
@@ -2769,17 +2816,17 @@
         "en": "Film screening: Nitaboh, The Founder of Tsugaru Shamisen"
       },
       "summary": {
-        "ja": "津軽三味線の始祖・仁太坊を描いたアニメ映画を上映。入場無料、要予約確認。",
-        "de": "Filmabend über den Begründer des Tsugaru-Shamisen. Eintritt frei, nur mit Bestätigung.",
-        "en": "Film evening about the founder of Tsugaru shamisen. Free admission, confirmation required."
+        "ja": "津軽三味線の始祖・仁太坊を描いたアニメ映画。上映前にNaoko Kikuchiが三味線を紹介。申し込みは2026年12月28日から。",
+        "de": "Filmabend über den Begründer des Tsugaru-Shamisen, vorab stellt Naoko Kikuchi das Instrument vor. Anmeldung ab 28.12.2026.",
+        "en": "Film evening about the founder of Tsugaru shamisen, preceded by a shamisen presentation by Naoko Kikuchi. Registration opens 28 Dec 2026."
       },
       "start": "2027-01-19",
       "end": "2027-01-19",
       "date_status": "confirmed",
       "time": {
-        "ja": "18:00〜",
-        "de": "18 Uhr",
-        "en": "18:00"
+        "ja": "18:00〜20:10",
+        "de": "18 bis 20:10 Uhr",
+        "en": "18:00 to 20:10"
       },
       "city": "Düsseldorf",
       "district": "Niederkassel",
@@ -2793,9 +2840,9 @@
         "de": "Eintritt frei",
         "en": "Free admission"
       },
-      "url": "https://www.eko-haus.de/",
+      "url": "https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/",
       "source": "eko-haus.de",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "saxon-japanese-new-years-reception-2027",
@@ -2911,7 +2958,7 @@
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html",
         "https://www.nrw-forum.de/ausstellungen/asia-pop"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "wataru-hisasue-konzerthaus-2027",
@@ -3067,7 +3114,7 @@
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
       "status": "sold_out",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "mag-c-2027",
@@ -3336,7 +3383,7 @@
         "DJW",
         "Asa no Kai"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "yashima-staatskapelle-dresden-2027",
@@ -3526,7 +3573,7 @@
       "sources": [
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "raku-x-wols-muenchen-2027",
@@ -4324,7 +4371,7 @@
         "https://www.oav.de/veranstaltungen/deutsch-japanischer-wirtschaftsempfang-2027",
         "https://japan.ahk.de/de/events-veranstaltungen/ahk-event/german-japanese-business-reception-2027"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "hayato-sumino-ndr-elbphilharmonie-2027",
@@ -4414,7 +4461,7 @@
         "https://www.jetro.go.jp/ext_images/industry/foods/pdf/mihonichi_261111.pdf",
         "https://www.biofach.de"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kyohei-sorita-polling-2027",
@@ -4535,7 +4582,7 @@
         "Workshop",
         "Familie"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kyohei-sorita-duesseldorf-2027",
@@ -4694,7 +4741,7 @@
         "DJW",
         "JETRO"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kyohei-sorita-stuttgart-2027",
@@ -5225,7 +5272,7 @@
         "Sprache",
         "Japanisch lernen"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "itb-2027",
@@ -5475,7 +5522,7 @@
       "sources": [
         "https://kazukiyamada.com/schedule/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "mari-fukumoto-orgel-2027",
@@ -7843,6 +7890,415 @@
         "Orchester"
       ],
       "last_checked": "2026-12-14"
+    },
+    {
+      "id": "stille-gesten-sho-miyake-jki-2027",
+      "title": {
+        "ja": "三宅唱監督特集「静かなしぐさ」（ケルン日本文化会館）",
+        "de": "Stille Gesten: Filmreihe zu Shô Miyake",
+        "en": "Stille Gesten: Shô Miyake film series"
+      },
+      "summary": {
+        "ja": "三宅唱監督の5作品と、監督が選んだ日本映画を上映。2月3日は監督が来場し『ケイコ 目を澄ませて』を上映、トークも。",
+        "de": "Fünf Filme des Regisseurs, darunter PLAYBACK und Small, Slow But Steady, dazu Titel seiner Wahl aus der Filmbibliothek des Instituts. Am 3. Februar ist Shô Miyake im Gespräch zu Gast.",
+        "en": "Five films by the director, including PLAYBACK and Small, Slow But Steady, plus his own picks from the institute's film library. Shô Miyake joins for a talk on 3 February."
+      },
+      "start": "2027-01-07",
+      "end": "2027-03-04",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "月・木 18:30〜、土 14:30〜、2月3日（水）18:30〜監督来場",
+        "de": "Mo und Do 18:30 Uhr, Sa 14:30 Uhr; Mi 3. Februar 18:30 Uhr mit Shô Miyake",
+        "en": "Mon and Thu 18:30, Sat 14:30; Wed 3 February 18:30 with Shô Miyake"
+      },
+      "city": "Köln",
+      "district": "Neustadt-Süd",
+      "venue": "Japanisches Kulturinstitut Köln",
+      "address": "Universitätsstraße 98, 50674 Köln",
+      "category": "film",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://co.jpf.go.jp/veranstaltungen/kalender/stille-gesten/",
+      "source": "co.jpf.go.jp",
+      "organizer": "Japanisches Kulturinstitut Köln (The Japan Foundation)",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "anime-genga-tenri-koeln-2027",
+      "title": {
+        "ja": "アニメ原画展（天理日独文化工房、ケルン）",
+        "de": "Anime-Genga: Ausstellung mit Originalzeichnungen",
+        "en": "Anime Genga: exhibition of original drawings"
+      },
+      "summary": {
+        "ja": "『セーラームーン』『風の谷のナウシカ』などの手描き原画約60点。多くは2000年以前の作品。オープニングは1月22日19時。",
+        "de": "Rund 60 handgezeichnete Vorlagen aus Produktionen wie Sailor Moon und Nausicaä, die meisten aus der Zeit vor 2000. Vernissage am 22. Januar um 19 Uhr.",
+        "en": "Around 60 hand-drawn originals from productions such as Sailor Moon and Nausicaä, most of them from before 2000. Opening on 22 January at 19:00."
+      },
+      "start": "2027-01-22",
+      "end": "2027-02-20",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "火〜土 13:00〜18:30（予約で時間外も可）",
+        "de": "Di bis Sa 13 bis 18:30 Uhr und nach Vereinbarung",
+        "en": "Tue to Sat 13:00 to 18:30 and by appointment"
+      },
+      "city": "Köln",
+      "district": "Altstadt-Süd",
+      "venue": "Tenri Japanisch-Deutsche KulturWerkstatt",
+      "address": "Kartäuserwall 20, 50678 Köln",
+      "category": "art",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "入場無料",
+        "de": "Eintritt frei",
+        "en": "Free admission"
+      },
+      "url": "https://www.tenri-kw.de/veranstaltungen/ausstellung-anime-genga/",
+      "source": "tenri-kw.de",
+      "organizer": "Tenri Japanisch-Deutsche KulturWerkstatt e.V.",
+      "sources": [
+        "https://www.tenri-kw.de/veranstaltungen/",
+        "https://www.tenri-kw.de/veranstaltungen/vernissage-anime-genga/"
+      ],
+      "tags": [
+        "Anime",
+        "Genga"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "daruma-linoldruck-tenri-koeln-2027-01",
+      "title": {
+        "ja": "だるまのリノカット版画ワークショップ（ケルン）",
+        "de": "Workshop Daruma: japanischer Linoldruck",
+        "en": "Daruma workshop: Japanese linocut printing"
+      },
+      "summary": {
+        "ja": "だるまをモチーフにリノリウム版画を作る3時間のワークショップ。",
+        "de": "Dreistündiger Workshop, in dem Daruma-Motive im Linoldruck entstehen.",
+        "en": "A three-hour workshop making daruma motifs in linocut."
+      },
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "14:00〜17:00",
+        "de": "14 bis 17 Uhr",
+        "en": "14:00 to 17:00"
+      },
+      "city": "Köln",
+      "district": "Altstadt-Süd",
+      "venue": "Tenri Japanisch-Deutsche KulturWerkstatt",
+      "address": "Kartäuserwall 20, 50678 Köln",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "35ユーロ（材料費込み）",
+        "de": "35 € inklusive Material",
+        "en": "€35 including materials"
+      },
+      "url": "https://www.tenri-kw.de/veranstaltungen/workshop-durama/",
+      "source": "tenri-kw.de",
+      "organizer": "Tenri Japanisch-Deutsche KulturWerkstatt e.V.",
+      "sources": [
+        "https://www.tenri-kw.de/veranstaltungen/"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "teezeremonie-tenri-koeln-2027-01",
+      "title": {
+        "ja": "裏千家の茶会 向井宗悦（ケルン）",
+        "de": "Teezeremonie der Urasenke-Schule mit Soetsu Mukai",
+        "en": "Urasenke tea ceremony with Soetsu Mukai"
+      },
+      "summary": {
+        "ja": "天理日独文化工房で開かれる裏千家流のお茶会。",
+        "de": "Teezeremonie im Stil der Urasenke-Schule in der Tenri KulturWerkstatt.",
+        "en": "Tea ceremony in the Urasenke style at the Tenri KulturWerkstatt."
+      },
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "16:00〜17:00",
+        "de": "16 bis 17 Uhr",
+        "en": "16:00 to 17:00"
+      },
+      "city": "Köln",
+      "district": "Altstadt-Süd",
+      "venue": "Tenri Japanisch-Deutsche KulturWerkstatt",
+      "address": "Kartäuserwall 20, 50678 Köln",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.tenri-kw.de/veranstaltungen/teezeremonie-soetsu-mukai-urasenke-schule-972-739/",
+      "source": "tenri-kw.de",
+      "organizer": "Tenri Japanisch-Deutsche KulturWerkstatt e.V.",
+      "sources": [
+        "https://www.tenri-kw.de/veranstaltungen/"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "mini-anime-workshop-tenri-koeln-2027",
+      "title": {
+        "ja": "ミニアニメ制作ワークショップ（ケルン）",
+        "de": "Workshop: Erschaffe Deinen eigenen Mini-Anime (Anneko Artworks)",
+        "en": "Workshop: create your own mini anime (Anneko Artworks)"
+      },
+      "summary": {
+        "ja": "短いアニメを自分で作るワークショップ。1月23日、2月13日、3月20日の3回。",
+        "de": "Workshop mit Anneko Artworks zum eigenen kurzen Anime, Termine am 23. Januar, 13. Februar und 20. März.",
+        "en": "Make your own short anime with Anneko Artworks, on 23 January, 13 February and 20 March."
+      },
+      "start": "2027-01-23",
+      "end": "2027-03-20",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "1月23日・3月20日 14:00〜17:00、2月13日 14:00〜18:00",
+        "de": "23.1. und 20.3. 14 bis 17 Uhr, 13.2. 14 bis 18 Uhr",
+        "en": "23 Jan and 20 Mar 14:00 to 17:00, 13 Feb 14:00 to 18:00"
+      },
+      "city": "Köln",
+      "district": "Altstadt-Süd",
+      "venue": "Tenri Japanisch-Deutsche KulturWerkstatt",
+      "address": "Kartäuserwall 20, 50678 Köln",
+      "category": "pop",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.tenri-kw.de/veranstaltungen/workshop-mini-anime/",
+      "source": "tenri-kw.de",
+      "organizer": "Tenri Japanisch-Deutsche KulturWerkstatt e.V.",
+      "sources": [
+        "https://www.tenri-kw.de/veranstaltungen/"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "watoji-buchbinden-tenri-koeln-2027",
+      "title": {
+        "ja": "和綴じ製本ワークショップ ペトラ・パッフェンホルツ（ケルン）",
+        "de": "Japanisches Buchbinden Watoji mit Petra Paffenholz",
+        "en": "Watoji Japanese bookbinding with Petra Paffenholz"
+      },
+      "summary": {
+        "ja": "「持続可能な手仕事」シリーズの和綴じ講座。1月23日と3月20日の2回。",
+        "de": "Workshop der Reihe Nachhaltige Handwerkskunst zur japanischen Fadenbindung, Termine am 23. Januar und 20. März.",
+        "en": "Workshop on Japanese stab binding in the sustainable crafts series, on 23 January and 20 March."
+      },
+      "start": "2027-01-23",
+      "end": "2027-03-20",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "各日13:00〜17:00",
+        "de": "jeweils 13 bis 17 Uhr",
+        "en": "13:00 to 17:00 each day"
+      },
+      "city": "Köln",
+      "district": "Altstadt-Süd",
+      "venue": "Tenri Japanisch-Deutsche KulturWerkstatt",
+      "address": "Kartäuserwall 20, 50678 Köln",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.tenri-kw.de/veranstaltungen/",
+      "source": "tenri-kw.de",
+      "organizer": "Tenri Japanisch-Deutsche KulturWerkstatt e.V.",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "djg-berlin-futomaki-workshop-2027-01",
+      "title": {
+        "ja": "太巻き寿司ボックスのワークショップ（ベルリン独日協会）",
+        "de": "Workshop Futomaki-Sushi-Box (DJG Berlin)",
+        "en": "Futomaki sushi box workshop (DJG Berlin)"
+      },
+      "summary": {
+        "ja": "team-OMUSUBIと太巻き寿司のお弁当を作る。初心者歓迎。申し込みは1月28日まで。",
+        "de": "Sushi-Box mit Futomaki zum Selbermachen mit team-OMUSUBI, auch für Anfänger. Anmeldung über die DJG Berlin bis 28. Januar.",
+        "en": "Make your own futomaki sushi box with team-OMUSUBI, beginners welcome. Register with DJG Berlin by 28 January."
+      },
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "11:00〜13:00",
+        "de": "11 bis 13 Uhr",
+        "en": "11:00 to 13:00"
+      },
+      "city": "Berlin",
+      "district": "Zehlendorf",
+      "venue": "Kieztreff Frisierkunst",
+      "address": "Wilskistraße 34, 14169 Berlin (Eingang Riemeisterstraße)",
+      "category": "food",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "大人39ユーロ、子ども25ユーロ",
+        "de": "Erwachsene 39 €, Kinder 25 €",
+        "en": "Adults €39, children €25"
+      },
+      "url": "https://www.djg-berlin.de/veranstaltungen/",
+      "source": "djg-berlin.de",
+      "organizer": "Deutsch-Japanische Gesellschaft Berlin e.V.",
+      "sources": [
+        "https://www.djg-berlin.de/wp-content/uploads/2026/12/Kawaraban-Jan.-Feb.-2027.pdf"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "djg-berlin-88-tempel-shikoku-2027-02",
+      "title": {
+        "ja": "講演「四国八十八ヶ所お遍路」（ベルリン独日協会）",
+        "de": "Vortrag: Der 88-Tempel-Pilgerweg auf Shikoku",
+        "en": "Talk: The 88 Temple Pilgrimage on Shikoku"
+      },
+      "summary": {
+        "ja": "オリヴァー・ドゥンスクスが四国遍路について語る。要申し込み。",
+        "de": "Oliver Dunskus spricht bei der DJG Berlin über den Pilgerweg zu den 88 Tempeln auf Shikoku. Mit Anmeldung.",
+        "en": "Oliver Dunskus talks about the pilgrimage to the 88 temples of Shikoku, hosted by DJG Berlin. Registration required."
+      },
+      "start": "2027-02-08",
+      "end": "2027-02-08",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "18:00〜19:30",
+        "de": "18 bis 19:30 Uhr",
+        "en": "18:00 to 19:30"
+      },
+      "city": "Berlin",
+      "district": "Dahlem",
+      "venue": "Japanisch-Deutsches Zentrum Berlin (JDZB)",
+      "address": "Saargemünder Str. 2, 14195 Berlin",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.djg-berlin.de/veranstaltungen/",
+      "source": "djg-berlin.de",
+      "organizer": "Deutsch-Japanische Gesellschaft Berlin e.V.",
+      "sources": [
+        "https://www.djg-berlin.de/wp-content/uploads/2026/12/Kawaraban-Jan.-Feb.-2027.pdf"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "munichiwa-2027",
+      "title": {
+        "ja": "Munichiwa! 日独（バイエルン）ビジネス交流会 2027",
+        "de": "Munichiwa! Japanese-Bavarian Business Dialogue 2027",
+        "en": "Munichiwa! Japanese-Bavarian Business Dialogue 2027"
+      },
+      "summary": {
+        "ja": "日独産業協会（DJW）のミュンヘン交流会、第31回から第37回。2月18日、4月8日、5月13日、7月8日、9月16日、11月11日、12月9日。",
+        "de": "Sieben Abende des DJW in München (Nr. 31 bis 37): 18. Februar, 8. April, 13. Mai, 8. Juli, 16. September, 11. November und 9. Dezember. Bisher Save the Date.",
+        "en": "Seven DJW evenings in Munich (nos. 31 to 37): 18 February, 8 April, 13 May, 8 July, 16 September, 11 November and 9 December. Save the date for now."
+      },
+      "start": "2027-02-18",
+      "end": "2027-12-09",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "各回19:00〜22:00",
+        "de": "jeweils 19 bis 22 Uhr",
+        "en": "19:00 to 22:00 each time"
+      },
+      "city": "München",
+      "venue": "Ort noch nicht veröffentlicht",
+      "category": "business",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/",
+      "source": "djw.de",
+      "organizer": "Deutsch-Japanischer Wirtschaftskreis (DJW)",
+      "tags": [
+        "Netzwerk",
+        "DJW"
+      ],
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "wirtschaftstag-japan-2027",
+      "title": {
+        "ja": "日独経済シンポジウム 2027（Wirtschaftstag Japan）",
+        "de": "Wirtschaftstag Japan 2027",
+        "en": "Wirtschaftstag Japan 2027 (Japan Business Day)"
+      },
+      "summary": {
+        "ja": "デュッセルドルフの日独経済会議。ジャパンデー（5月22日）の2日後に開催。プログラムは後日発表。",
+        "de": "Deutsch-japanische Wirtschaftskonferenz, zwei Tage nach dem Japan-Tag. Save the Date der IHK Düsseldorf, Programm und Saal folgen.",
+        "en": "German-Japanese business conference two days after Japan-Tag. Save the date from the Düsseldorf chamber of commerce; programme and venue to follow."
+      },
+      "start": "2027-05-24",
+      "end": "2027-05-24",
+      "date_status": "confirmed",
+      "city": "Düsseldorf",
+      "venue": "Ort noch nicht veröffentlicht",
+      "category": "business",
+      "scale": "medium",
+      "japan": 3,
+      "url": "https://www.ihk.de/duesseldorf/aussenwirtschaft/auslandsmaerkte/japan/japan-veranstaltungen-4432638",
+      "source": "ihk.de",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "animotion-all-you-need-is-kill-frankfurt-2027",
+      "title": {
+        "ja": "アニモーション：『All You Need Is Kill』上映（フランクフルト）",
+        "de": "Animotion: All You Need Is Kill in Frankfurt",
+        "en": "Animotion: All You Need Is Kill in Frankfurt"
+      },
+      "summary": {
+        "ja": "ニッポン・コネクションとアートハウス映画館のアニメ上映シリーズ。ドイツ語字幕付き日本語版。",
+        "de": "Die Anime-Reihe von Nippon Connection und den Arthouse Kinos zeigt den Film im japanischen Original mit deutschen Untertiteln.",
+        "en": "The anime series by Nippon Connection and the Arthouse Kinos shows the film in Japanese with German subtitles."
+      },
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "11:30〜",
+        "de": "11:30 Uhr",
+        "en": "11:30"
+      },
+      "city": "Frankfurt am Main",
+      "venue": "Eldorado Arthouse Kino",
+      "category": "film",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.arthouse-kinos.de/besonderes-events/unsere-filmreihen/animotion/",
+      "source": "arthouse-kinos.de",
+      "organizer": "Nippon Connection in Kooperation mit den Arthouse Kinos",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "witch-holy-night-remscheid-2027",
+      "title": {
+        "ja": "アニメナイト2027『魔法使いの夜』（レムシャイト）",
+        "de": "Anime Nights 2027: Witch on the Holy Night (CineStar Remscheid)",
+        "en": "Anime Nights 2027: Witch on the Holy Night (CineStar Remscheid)"
+      },
+      "summary": {
+        "ja": "CineStarのアニメ特別上映。日本語版ドイツ語字幕と吹替版。",
+        "de": "Sondervorstellung des Anime bei CineStar, im Original mit deutschen Untertiteln und in deutscher Fassung.",
+        "en": "Special CineStar screening of the anime, in Japanese with German subtitles and in a German dub."
+      },
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "date_status": "confirmed",
+      "city": "Remscheid",
+      "venue": "CineStar Remscheid",
+      "category": "film",
+      "scale": "small",
+      "japan": 1,
+      "url": "https://www.cinestar.de/kino-remscheid/veranstaltung-witch-on-the-holy-night-anime-nights-2027",
+      "source": "cinestar.de",
+      "organizer": "CineStar",
+      "lat": 51.179,
+      "lon": 7.189,
+      "last_checked": "2026-12-22"
     }
   ],
   "radar": [
@@ -7882,25 +8338,6 @@
       "japan": 2,
       "expected": "2027-02",
       "url": "https://www.berlin.de/en/events/9485209-2842498-mangafest.en.html",
-      "last_checked": "2026-12-14"
-    },
-    {
-      "id": "wirtschaftstag-japan-2027",
-      "title": {
-        "ja": "日独経済シンポジウム 2027（Wirtschaftstag Japan）",
-        "de": "Wirtschaftstag Japan 2027",
-        "en": "Wirtschaftstag Japan 2027"
-      },
-      "hint": {
-        "ja": "ジャパンデーに合わせた日独最大級の経済会議。2026年はジャパンデー後の水曜日に開催。",
-        "de": "Eine der größten deutsch-japanischen Wirtschaftskonferenzen rund um den Japan-Tag, 2026 am Mittwoch danach.",
-        "en": "One of the largest German-Japanese business conferences, held around Japan-Tag; in 2026 on the following Wednesday."
-      },
-      "city": "Düsseldorf",
-      "category": "business",
-      "japan": 3,
-      "expected": "2027-05",
-      "url": "https://nrwglobalbusiness.com/about-us/japan-business-day",
       "last_checked": "2026-12-14"
     },
     {
@@ -8774,25 +9211,6 @@
       "last_checked": "2026-12-14"
     },
     {
-      "id": "munichiwa-2027",
-      "title": {
-        "ja": "Munichiwa! 日独（バイエルン）ビジネス交流会 2027",
-        "de": "Munichiwa! Japanese-Bavarian Business Dialogue 2027",
-        "en": "Munichiwa! Japanese-Bavarian Business Dialogue 2027"
-      },
-      "hint": {
-        "ja": "独日経済人協会（DJW）がミュンヘンで開く交流会。2026年は5月7日。2027年は未発表。",
-        "de": "Business-Dialog des DJW in München, 2026 am 7. Mai (19 bis 22 Uhr). Termin 2027 noch nicht veröffentlicht.",
-        "en": "Business dialogue by the DJW in Munich, on 7 May in 2026 (19:00 to 22:00). 2027 date not yet published."
-      },
-      "city": "München",
-      "category": "business",
-      "japan": 3,
-      "expected": "2027-05",
-      "url": "https://www.djw.de/de/infopool/infopool/djw-newsletter-42026",
-      "last_checked": "2026-12-14"
-    },
-    {
       "id": "dj-wirtschaftsgespraeche-frankfurt-2027",
       "title": {
         "ja": "フランクフルト独日経済懇談会 2027",
@@ -8905,6 +9323,25 @@
       "expected": "2027-06",
       "url": "https://www.start.gg/tournament/hessen-crash-xxiii",
       "last_checked": "2026-12-14"
+    },
+    {
+      "id": "kyoto-fair-tenri-koeln-2027",
+      "title": {
+        "ja": "京都フェア 2027（天理日独文化工房、ケルン）",
+        "de": "Kyoto-Fair 2027 der Tenri KulturWerkstatt Köln",
+        "en": "Kyoto Fair 2027 at the Tenri KulturWerkstatt, Cologne"
+      },
+      "hint": {
+        "ja": "2026年は12月16・18・19日に開催。2027年は未発表。",
+        "de": "2026 am 16., 18. und 19. Dezember. Für 2027 noch nichts angekündigt.",
+        "en": "Held on 16, 18 and 19 December in 2026. Nothing announced yet for 2027."
+      },
+      "city": "Köln",
+      "category": "market",
+      "japan": 3,
+      "expected": "2027-12",
+      "url": "https://www.tenri-kw.de/veranstaltungen/",
+      "last_checked": "2026-12-22"
     }
   ],
   "permanent": [
