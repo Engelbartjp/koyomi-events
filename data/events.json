@@ -2,9 +2,9 @@
   "meta": {
     "name": "KOYOMI 暦",
     "schema_version": 1,
-    "updated": "2026-12-22T02:00:00+01:00",
-    "updated_by": "weekly agent",
-    "next_update": "2026-12-28",
+    "updated": "2026-12-22T14:00:00+01:00",
+    "updated_by": "biweekly agent",
+    "next_update": "2027-01-02",
     "note": {
       "ja": "掲載情報は主催者の公式発表に基づきます。お出かけ前に公式サイトをご確認ください。",
       "de": "Angaben nach Veröffentlichungen der Veranstalter, ohne Gewähr. Bitte vor dem Besuch auf der offiziellen Seite prüfen.",
@@ -46,6 +46,42 @@
         "ja": "クリスマスの週。ベルリンでは山本二三展が残りわずか、27日はフランクフルトで『かぐや姫の物語』、ミュンヘンの歌舞伎展は26日も開館。",
         "de": "Weihnachtswoche: in Berlin die letzten Wochen mit Nizo Yamamotos Anime-Welten, am 27. Prinzessin Kaguya in Frankfurt, und Kabuki in München ist auch am 26. geöffnet.",
         "en": "Christmas week: the final weeks of Nizo Yamamoto's anime worlds in Berlin, Princess Kaguya in Frankfurt on the 27th, and Kabuki in Munich open on the 26th too."
+      }
+    },
+    "2026-12-28": {
+      "berlin": "ponyo-arsenal-daumenkino-2027",
+      "germany": [
+        "eko-joya-no-kane-2026",
+        "kyohei-sorita-essen-2026"
+      ],
+      "note": {
+        "ja": "年越しの週。デュッセルドルフの恵光寺で除夜の鐘、エッセンでは反田恭平のベートーヴェン、ベルリンは『ポニョ』で新年を。",
+        "de": "Jahreswechsel: 108 Glockenschläge am EKŌ-Tempel in Düsseldorf, Kyohei Sorita mit Beethoven in Essen und Ponyo zum Neujahrswochenende in Berlin.",
+        "en": "Turn of the year: 108 bell strikes at the EKŌ temple in Düsseldorf, Kyohei Sorita playing Beethoven in Essen, and Ponyo for the New Year weekend in Berlin."
+      }
+    },
+    "2027-01-04": {
+      "berlin": "ginza-berlin-tastings-2026-27",
+      "germany": [
+        "eyes-on-japan-duesseldorf-2027",
+        "anime-on-ice-2027"
+      ],
+      "note": {
+        "ja": "新年最初の週末。8日はベルリンで蒸留酒の県めぐり、デュッセルドルフで日本映画祭が開幕、ポツダムではアニメとスケート。",
+        "de": "Das erste Wochenende im neuen Jahr: am 8. in Berlin eine Spirituosenreise durch Japans Präfekturen, in Düsseldorf starten die Japanischen Filmtage, in Potsdam trifft Anime auf Eisbahn.",
+        "en": "The first weekend of the year: a tour of Japanese spirits by prefecture in Berlin on the 8th, the Japanese film days open in Düsseldorf, and anime meets ice rink in Potsdam."
+      }
+    },
+    "2027-01-11": {
+      "berlin": "dumb-type-2020-berlin-2027",
+      "germany": [
+        "djg-bayern-shinnenkai-2027",
+        "hansakai-8-hamburg-2027"
+      ],
+      "note": {
+        "ja": "ダムタイプ『2020』がベルリンで欧州初演。ミュンヘンは新年会、ハンブルクは日独ビジネスの交流会。",
+        "de": "Dumb Type zeigen 2020 in Berlin zum ersten Mal in Europa. München feiert Shinnenkai, in Hamburg trifft sich das deutsch-japanische Business.",
+        "en": "Dumb Type bring 2020 to Berlin for its European premiere. Munich celebrates shinnenkai, and German-Japanese business meets in Hamburg."
       }
     }
   },
@@ -1080,7 +1116,7 @@
         "https://djg-muenchen.de/products/nomikai-djg-stammtisch-januar-2027",
         "https://djg-muenchen.de/products/nomikai-djg-stammtisch-februar-2027"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "djg-frankfurt-jazzy-shakuhachi-2026",
@@ -1156,7 +1192,7 @@
         "Ukiyo-e",
         "Holzschnitt"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kyoto-fair-tenri-koeln-2026",
@@ -1464,7 +1500,7 @@
         "https://www.visitberlin.de/en/event/japanese-craft-gin-tasting",
         "https://www.visitberlin.de/en/event/sake-tasting"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "jki-kontrapunkte-2026",
@@ -2037,7 +2073,7 @@
       "url": "https://eko-haus.de/eventmanager/ausstellung_guenter-figal/",
       "source": "eko-haus.de",
       "organizer": "EKŌ-Haus der Japanischen Kultur e.V.",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "eko-seminarreihe-japanische-philosophie-2027",
@@ -2074,7 +2110,7 @@
       "url": "https://eko-haus.de/eventmanager/2027-1_seminarreihe-philosophie/",
       "source": "eko-haus.de",
       "organizer": "EKŌ-Haus der Japanischen Kultur e.V.",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "anime-on-ice-2027",
@@ -2156,7 +2192,7 @@
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html",
         "https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-16"
     },
     {
       "id": "lilly-lulay-artificial-archives-muenchen",
@@ -2186,7 +2222,7 @@
       "sources": [
         "https://www.hausderkunst.de/veranstaltungen/kuratorische-einblicke-ausstellung-lilly-lulay-332996"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "animc-chemnitz-2027",
@@ -2225,7 +2261,7 @@
       "sources": [
         "https://www.messen.de/de/23335/chemnitz/animc/info"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "djg-frankfurt-neujahrsempfang-2027",
@@ -2265,7 +2301,7 @@
       "sources": [
         "https://www.djg-frankfurt.de/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "hansakai-8-hamburg-2027",
@@ -2380,7 +2416,7 @@
       "url": "https://www.djg-owl.de/event/nippon-cinema-a-samurai-in-time/",
       "source": "djg-owl.de",
       "organizer": "Kamera Filmkunsttheater und Deutsch-Japanische Gesellschaft Bielefeld e.V.",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "dumb-type-2020-berlin-2027",
@@ -2427,7 +2463,7 @@
         "https://www.berlin.de/tickets/tanz/s-n/2027-01-17-n-a-dba418da-3da6-41f3-87c0-c10dc2f52c3b/",
         "https://www.de.emb-japan.go.jp/itpr_ja/kultur_theater.html"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "japanische-filmreihe-muenchen-2027",
@@ -2437,17 +2473,17 @@
         "en": "Japanese Film Series 2027 in Munich"
       },
       "summary": {
-        "ja": "独日協会バイエルンとミュンヘン市立図書館による毎月恒例の日本映画上映会。『万引き家族』『乱』『かぐや姫の物語』『国宝』『おくりびと』など13作品を金曜夜に上映。",
-        "de": "Monatliche Reihe der DJG in Bayern und der Münchner Stadtbibliothek mit 13 japanischen Filmen, darunter Shoplifters, Ran, Die Legende der Prinzessin Kaguya, Kokuho und Nokan, jeweils freitags.",
-        "en": "Monthly series by the DJG in Bayern and the Münchner Stadtbibliothek featuring 13 Japanese films, including Shoplifters, Ran, The Tale of the Princess Kaguya, Kokuho and Departures, always on Fridays."
+        "ja": "独日協会バイエルンとミュンヘン市立図書館による毎月恒例の日本映画上映会。『万引き家族』『乱』『かぐや姫の物語』『国宝』『おくりびと』など14作品を金曜夜に上映。",
+        "de": "Monatliche Reihe der DJG in Bayern und der Münchner Stadtbibliothek mit 14 japanischen Filmen, darunter Shoplifters, Ran, Die Legende der Prinzessin Kaguya, Kokuho und Nokan, jeweils freitags.",
+        "en": "Monthly series by the DJG in Bayern and the Münchner Stadtbibliothek featuring 14 Japanese films, including Shoplifters, Ran, The Tale of the Princess Kaguya, Kokuho and Departures, always on Fridays."
       },
       "start": "2027-01-15",
-      "end": "2027-11-12",
+      "end": "2027-12-10",
       "date_status": "confirmed",
       "time": {
-        "ja": "毎回金曜19:00〜（1/15, 1/29, 2/12, 2/26, 3/12, 4/16, 4/30, 6/11, 7/16, 9/24, 10/8, 10/22, 11/12）",
-        "de": "jeweils Freitag 19 Uhr (15.1., 29.1., 12.2., 26.2., 12.3., 16.4., 30.4., 11.6., 16.7., 24.9., 8.10., 22.10., 12.11.)",
-        "en": "Fridays at 19:00 (15 Jan, 29 Jan, 12 Feb, 26 Feb, 12 Mar, 16 Apr, 30 Apr, 11 Jun, 16 Jul, 24 Sep, 8 Oct, 22 Oct, 12 Nov)"
+        "ja": "毎回金曜19:00〜（1/15, 1/29, 2/12, 2/26, 3/12, 4/16, 4/30, 6/11, 7/16, 9/24, 10/8, 10/22, 11/12, 12/10）",
+        "de": "jeweils Freitag 19 Uhr (15.1., 29.1., 12.2., 26.2., 12.3., 16.4., 30.4., 11.6., 16.7., 24.9., 8.10., 22.10., 12.11., 10.12.)",
+        "en": "Fridays at 19:00 (15 Jan, 29 Jan, 12 Feb, 26 Feb, 12 Mar, 16 Apr, 30 Apr, 11 Jun, 16 Jul, 24 Sep, 8 Oct, 22 Oct, 12 Nov, 10 Dec)"
       },
       "city": "München",
       "district": "Sendling",
@@ -2463,7 +2499,7 @@
         "https://djg-muenchen.de/pages/kino-japanische-filmreihe",
         "https://www.muenchenticket.de/event/japanische-filmreihe-2027-40587/454247"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "anime-rap-revolution-berlin-2027",
@@ -2503,7 +2539,7 @@
         "https://www.berlin.de/tickets/konzerte/anime-rap-revolution-vol-i/2027-01-16-anime-rap-revolution-vol-i-56e81696-43ab-47e2-bc04-982df1e0a2d3/",
         "https://www.berlin.de/en/tickets/party/anime-night-hangover-103f23b9-3d59-4982-9a1f-e9482313985b/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "djg-braunschweig-shinnenkai-2027",
@@ -2613,7 +2649,7 @@
         "https://sendesaal-bremen.de/programm/",
         "https://www.mvp.de/bremen/veranstaltungen/swt3-kotaro-fukuma/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "open-berlin-youth-cup-2027",
@@ -2654,7 +2690,7 @@
         "https://dkenb.de/wp-content/uploads/2026/10/Ausschreibung-Open-Berlin-Youth-Cup-de.pdf",
         "https://dkenb.de/wp-content/uploads/2026/10/Ausschreibung-Open-Berlin-Youth-Cup-en.pdf"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "wanowa-holzuntersetzer-2027",
@@ -2672,9 +2708,9 @@
       "end": "2027-01-16",
       "date_status": "confirmed",
       "time": {
-        "ja": "16:00〜",
-        "de": "16 Uhr",
-        "en": "16:00"
+        "ja": "15:30〜17:30",
+        "de": "15:30 bis 17:30 Uhr",
+        "en": "15:30 to 17:30"
       },
       "city": "Berlin",
       "district": "Moabit",
@@ -2688,7 +2724,7 @@
         "de": "Eintritt frei",
         "en": "Free admission"
       },
-      "url": "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/",
+      "url": "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/events/317536239/",
       "source": "meetup.com",
       "organizer": "Wanowa (Moabit)",
       "tags": [
@@ -2696,7 +2732,7 @@
         "Familie",
         "Monozukuri"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "linden-japanische-malerei-fuehrung-2027",
@@ -2734,7 +2770,7 @@
       "sources": [
         "https://lindenmuseum.de/ostasien/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "sorita-alte-oper-2027",
@@ -2807,7 +2843,7 @@
       "url": "https://djg-osnabrueck.de/?tribe_events=shinnenkai-neujahrsempfang-der-deutsch-japanischen-gesellschaft-osnabrueck-6",
       "source": "djg-osnabrueck.de",
       "organizer": "Deutsch-Japanische Gesellschaft Osnabrück e.V.",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "eko-film-nitaboh-2027",
@@ -2883,7 +2919,7 @@
       "sources": [
         "https://www.djw.de/de/veranstaltungen/weitere-veranstaltungen/saxon-japanese-new-years-reception"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "a-century-in-sound-ctm-2027",
@@ -2923,7 +2959,7 @@
       "sources": [
         "https://www.arsenal-berlin.de/assets/Kino/PDFs/27-01_A5_arsenal_programm_Web.pdf"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "nrw-forum-asia-pop-japan-vortraege-2027",
@@ -2995,7 +3031,7 @@
       },
       "url": "https://www.konzerthaus.de/de/programm/c-bechstein-klavierabend/13334",
       "source": "konzerthaus.de",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "musik-von-studio-ghibli-kunstpalast-2027",
@@ -3035,7 +3071,7 @@
       "sources": [
         "https://www.nrw-forum.de/ausstellungen/asia-pop"
       ],
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-22",
       "note": {
         "de": "Duo Izanami (Guillaume Masson, Marie Ishii); Nachholtermin für den 12.9.2026, Karten behalten Gültigkeit.",
         "ja": "デュオ・イザナミ（ギヨーム・マッソン、石井まり）出演。2026年9月12日公演の振替で、購入済みチケットは有効。",
@@ -3074,7 +3110,7 @@
       "sources": [
         "https://www.chisaii.de?section=location"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "eko-teezeremonie-2027-01",
@@ -3154,7 +3190,7 @@
       "sources": [
         "https://www.messen.de/de/rm9gspuh/news/mag-c-2027-moderatoren-duo-und-internationaler-cosplay-ausscheid"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "sound-of-epic-anime-muenchen-2027",
@@ -3191,7 +3227,7 @@
       "url": "https://www.gasteig.de/en/events/the-sound-of-epic-anime-2/",
       "source": "gasteig.de",
       "organizer": "MünchenEvent",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "chakai-boki-an-2027",
@@ -3236,7 +3272,7 @@
       "sources": [
         "https://www.humboldtforum.org/de/programm/termin/workshop/chakai-japanische-teezusammenkunft-im-teehaus-boki-an-161570/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-20"
     },
     {
       "id": "sleeping-flower-arsenal-2027",
@@ -3267,7 +3303,7 @@
       "japan": 1,
       "url": "https://www.arsenal-berlin.de/assets/Kino/PDFs/27-01_A5_arsenal_programm_Web.pdf",
       "source": "arsenal-berlin.de",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "animes-im-bambi-2027",
@@ -3300,7 +3336,7 @@
       "sources": [
         "https://mein-mmo.de/en/anime-in-cinema-2027-all-movies-coming-to-germany,1540033/"
       ],
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "district": "Stadtmitte"
     },
     {
@@ -3343,7 +3379,7 @@
         "Elektronik",
         "Noise"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "djw-asa-no-kai-eudi-2027-01",
@@ -3498,7 +3534,7 @@
         "CTM Festival",
         "Elektronik"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "eko-kulturseminar-gruener-tee-2027",
@@ -3535,7 +3571,7 @@
       "url": "https://eko-haus.de/eventmanager/kulturseminar-tee_2027-01-29/",
       "source": "eko-haus.de",
       "organizer": "EKŌ-Haus der Japanischen Kultur e.V.",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-21"
     },
     {
       "id": "eko-sumi-e-workshop-2027-01",
@@ -3691,7 +3727,7 @@
       "sources": [
         "https://www.monoofjapan.com/tour.php"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "djg-dresden-ikebana-workshop-2027-01",
@@ -3728,7 +3764,7 @@
       "url": "https://djg-dresden.de/event/ikebana-workshop-5/",
       "source": "djg-dresden.de",
       "organizer": "Deutsch-Japanische Gesellschaft Dresden e.V.",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "kokubu-berlin-2027-01",
@@ -3799,7 +3835,7 @@
       "japan": 3,
       "url": "https://www.monoofjapan.com/tour.php",
       "source": "monoofjapan.com",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "mono-muenchen-2027",
@@ -3825,7 +3861,7 @@
       "japan": 3,
       "url": "https://www.monoofjapan.com/tour.php",
       "source": "monoofjapan.com",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "time": {
         "ja": "20:30〜",
         "de": "20:30 Uhr",
@@ -3940,7 +3976,7 @@
       "sources": [
         "https://www.spielwarenmesse.de"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "sim-hamburg-2027",
@@ -5455,7 +5491,7 @@
       },
       "url": "https://www.konzerthaus.de/de/programm/the-music-of-sho-kuon/13544",
       "source": "konzerthaus.de",
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "alice-sara-ott-baden-baden-2027",
@@ -7347,19 +7383,19 @@
         "en": "DJG Augsburg und Schwaben Shinnenkai 2027"
       },
       "summary": {
-        "ja": "レストラン万葉の和食ビュッフェや音楽、恒例の鏡開きで新年を祝う独日協会の新年会。",
-        "de": "Neujahrsempfang mit japanischem Buffet des Restaurants Manyo, Musik und dem traditionellen Öffnen eines Sakefasses (Kagami-biraki).",
-        "en": "New Year reception with a Japanese buffet by Restaurant Manyo, music and the traditional opening of a sake barrel (kagami-biraki)."
+        "ja": "レストラン万葉の和食ビュッフェや音楽、恒例の鏡開きで新年を祝う独日協会の新年会。2027年は2月4日に開催、チケット情報は後日発表。",
+        "de": "Neujahrsempfang mit japanischem Buffet des Restaurants Manyo, Musik und dem traditionellen Öffnen eines Sakefasses (Kagami-biraki). 2027 abweichend am 4. Februar, Tickets folgen.",
+        "en": "New Year reception with a Japanese buffet by Restaurant Manyo, music and the traditional opening of a sake barrel (kagami-biraki). Moved to 4 February in 2027, tickets to follow."
       },
-      "start": "2027-01-19",
-      "end": "2027-01-19",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
       "date_status": "confirmed",
       "city": "Stadtbergen",
       "venue": "Bürgersaal Stadtbergen",
       "category": "community",
       "scale": "small",
       "japan": 3,
-      "url": "https://www.djg-augsburg.de/shinnenkai/",
+      "url": "https://www.djg-augsburg.de/events/shinnenkai-2027/",
       "source": "djg-augsburg.de",
       "organizer": "Deutsch-Japanische Gesellschaft in Augsburg und Schwaben e.V.",
       "tags": [
@@ -7367,7 +7403,16 @@
         "Sake",
         "Kagami-biraki"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22",
+      "address": "Am Hopfengarten 12, 86391 Stadtbergen",
+      "sources": [
+        "https://www.djg-augsburg.de/shinnenkai/"
+      ],
+      "time": {
+        "ja": "時間は後日発表",
+        "de": "Uhrzeit folgt",
+        "en": "Time to be announced"
+      }
     },
     {
       "id": "dsk-cup-go-muelheim-2026",
@@ -7703,7 +7748,7 @@
         "Geschichte",
         "Erzählung"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "japan-saga-of-a-nation-saarbruecken-2027",
@@ -7896,7 +7941,7 @@
         "Anime",
         "Orchester"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-22"
     },
     {
       "id": "stille-gesten-sho-miyake-jki-2027",
@@ -8684,6 +8729,314 @@
         "Craftkai"
       ],
       "last_checked": "2026-12-22"
+    },
+    {
+      "id": "bento-workshop-frisierkunst-2027-01",
+      "title": {
+        "ja": "お弁当づくりワークショップ（ツェーレンドルフ）",
+        "de": "Japanische Bento-Box: Workshop in Zehlendorf",
+        "en": "Japanese Bento Box Workshop in Zehlendorf"
+      },
+      "summary": {
+        "ja": "彩りや味の組み合わせを学びながら自分だけのお弁当を詰める2時間。弁当文化の話も。料理経験不要、英語で開催。",
+        "de": "Zwei Stunden, um die eigene Bento-Box zu packen, dazu Geschichten zur Bento-Kultur. Ohne Vorkenntnisse, auf Englisch.",
+        "en": "Two hours to assemble your own bento box, plus the stories behind the tradition. No experience needed, held in English."
+      },
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "price": {
+        "ja": "65.11ユーロ",
+        "de": "65,11 €",
+        "en": "€65.11"
+      },
+      "url": "https://www.eventbrite.com/e/japanische-bento-box-workshop-tickets-2006806486222",
+      "sources": [
+        "https://www.eventbrite.de/d/germany/japanese/",
+        "https://allevents.in/berlin/japanische-bento-box-workshop/100002006806486222"
+      ],
+      "city": "Berlin",
+      "district": "Zehlendorf",
+      "venue": "Kieztreff Frisierkunst",
+      "address": "Wilskistraße 34, 14169 Berlin",
+      "category": "food",
+      "scale": "small",
+      "japan": 3,
+      "source": "eventbrite.com",
+      "organizer": "Masaki Sakurai",
+      "tags": [
+        "Workshop",
+        "Kochen"
+      ],
+      "time": {
+        "ja": "11:00〜13:00",
+        "de": "11 bis 13 Uhr",
+        "en": "11:00 to 13:00"
+      },
+      "date_status": "confirmed",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "onigiri-workshop-frisierkunst-2027-01",
+      "title": {
+        "ja": "おにぎりワークショップ（ツェーレンドルフ）",
+        "de": "Onigiri-Workshop in Zehlendorf",
+        "en": "Onigiri Workshop in Zehlendorf"
+      },
+      "summary": {
+        "ja": "いろいろな具でおにぎりを握り、日本の食文化にも触れる。子どもも大人も歓迎、料理経験不要、英語で開催。",
+        "de": "Reisbällchen formen, Füllungen probieren und etwas über japanische Esskultur erfahren. Für Kinder und Erwachsene, ohne Vorkenntnisse, auf Englisch.",
+        "en": "Shape rice balls, try different fillings and learn about Japanese food culture. Children and adults welcome, no experience needed, held in English."
+      },
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "price": {
+        "ja": "43.80ユーロ",
+        "de": "43,80 €",
+        "en": "€43.80"
+      },
+      "url": "https://www.eventbrite.com/e/onigiri-workshop-tickets-2006807402964",
+      "sources": [
+        "https://www.eventbrite.de/d/germany/japanese/",
+        "https://allevents.in/berlin/onigiri-workshop/100002006807402964"
+      ],
+      "city": "Berlin",
+      "district": "Zehlendorf",
+      "venue": "Kieztreff Frisierkunst",
+      "address": "Wilskistraße 34, 14169 Berlin",
+      "category": "food",
+      "scale": "small",
+      "japan": 3,
+      "source": "eventbrite.com",
+      "organizer": "Masaki Sakurai",
+      "tags": [
+        "Workshop",
+        "Kochen"
+      ],
+      "time": {
+        "ja": "11:00〜13:00",
+        "de": "11 bis 13 Uhr",
+        "en": "11:00 to 13:00"
+      },
+      "date_status": "confirmed",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "wanowa-craft-open-studio-2027",
+      "title": {
+        "ja": "WANOWA 和の木工オープンスタジオ",
+        "de": "WANOWA: Japanese Craft Open Studio",
+        "en": "WANOWA: Japanese Craft Open Studio"
+      },
+      "summary": {
+        "ja": "日本の文様と伝統色で、木のランプ、トレイ、コースターのいずれかを作る土曜の午後。材料と道具込み、木工経験不要。英語とドイツ語。",
+        "de": "Samstagnachmittage in Charlottenburg: Holzlampe, Tablett oder Untersetzer mit traditionellen japanischen Mustern (Monyō) und Farben gestalten. Material und Werkzeug inklusive, Englisch und Deutsch. Plätze nur über wanowa.de.",
+        "en": "Saturday afternoons in Charlottenburg: make a wooden lamp, tray or coasters with traditional Japanese patterns (monyo) and colours. Materials and tools included, English and German. Book via wanowa.de only."
+      },
+      "start": "2027-01-30",
+      "end": "2027-02-27",
+      "time": {
+        "ja": "1/30、2/13、2/27 各14:30〜17:30",
+        "de": "30.1., 13.2. und 27.2., jeweils 14:30 bis 17:30 Uhr",
+        "en": "30 Jan, 13 Feb and 27 Feb, 14:30 to 17:30 each"
+      },
+      "city": "Berlin",
+      "district": "Charlottenburg",
+      "venue": "WANOWA Studio @ Bunch",
+      "address": "Fritschestraße 27, Aufgang A, 10585 Berlin",
+      "category": "culture",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "35〜119ユーロ（作るものによる）",
+        "de": "35 bis 119 €, je nach Werkstück",
+        "en": "€35 to €119, depending on the piece"
+      },
+      "url": "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/events/317900372/",
+      "source": "meetup.com",
+      "organizer": "WANOWA",
+      "tags": [
+        "Workshop",
+        "Holz",
+        "Monozukuri"
+      ],
+      "sources": [
+        "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/events/317900376/",
+        "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/events/317900379/"
+      ],
+      "date_status": "confirmed",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "djg-bayern-shinnenkai-2027",
+      "title": {
+        "ja": "バイエルン独日協会 新年会2027（ミュンヘン）",
+        "de": "Shinnenkai 2027: Neujahrsfeier der DJG in Bayern",
+        "en": "Shinnenkai 2027: New Year Party of DJG Bayern"
+      },
+      "summary": {
+        "ja": "多彩なステージプログラムと飲み物付きの新年会。会員以外も参加可。申し込みとお弁当の予約は1月6日まで、当日券あり（お弁当なし）。",
+        "de": "Neujahrsfeier mit Bühnenprogramm, auch für Nichtmitglieder. Getränke sind im Eintritt enthalten. Anmeldung und Bentō-Bestellung bis 6. Januar, für Kurzentschlossene gibt es eine Tageskasse ohne Bentō.",
+        "en": "New Year party with a stage programme, open to non-members. Drinks are included. Register and order a bento by 6 January; tickets on the door come without bento."
+      },
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "time": {
+        "ja": "11:00〜15:00",
+        "de": "11 bis 15 Uhr",
+        "en": "11:00 to 15:00"
+      },
+      "city": "München",
+      "district": "Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln",
+      "venue": "Pfarrheim St. Joachim",
+      "address": "Geisenhausenerstraße 24, München",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "14ユーロ、お弁当は別途20ユーロ",
+        "de": "14 €, Bentō zusätzlich 20 €",
+        "en": "€14, bento €20 extra"
+      },
+      "url": "https://djg-muenchen.de/products/shinnenkai-2027-%E6%96%B0-%E5%B9%B4-%E4%BC%9A",
+      "source": "djg-muenchen.de",
+      "organizer": "Deutsch-Japanische Gesellschaft in Bayern e.V.",
+      "tags": [
+        "Neujahr",
+        "Bento"
+      ],
+      "date_status": "confirmed",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "nippon-cinema-bielefeld-2027-q1",
+      "title": {
+        "ja": "ニッポン・シネマ 2027年1月〜3月（ビーレフェルト）",
+        "de": "Nippon Cinema Bielefeld: Januar bis März 2027",
+        "en": "Nippon Cinema Bielefeld: January to March 2027"
+      },
+      "summary": {
+        "ja": "ビーレフェルト独日協会と映画館カメラの日本映画シリーズ。1/28『A New Dawn』、2/11『A Missing Part』、2/25『火垂るの墓』、3/11『土を喰らう十二ヵ月』。",
+        "de": "Filmreihe der DJG Bielefeld im Kamera Filmkunsttheater: A New Dawn (28.1.), A Missing Part (11.2.), Die letzten Glühwürmchen (25.2.) und Das Zen Tagebuch (11.3.).",
+        "en": "Film series by DJG Bielefeld at the Kamera arthouse cinema: A New Dawn (28 Jan), A Missing Part (11 Feb), Grave of the Fireflies (25 Feb) and The Zen Diary (11 Mar)."
+      },
+      "start": "2027-01-28",
+      "end": "2027-03-11",
+      "time": {
+        "ja": "木曜19:30〜（2/25の開始時刻は要確認）",
+        "de": "donnerstags 19:30 Uhr (Beginn am 25.2. bitte beim Kino prüfen)",
+        "en": "Thursdays 19:30 (check with the cinema for the 25 Feb start time)"
+      },
+      "city": "Bielefeld",
+      "district": "Mitte",
+      "venue": "Kamera Filmkunsttheater",
+      "address": "Feilenstraße 2-4, 33602 Bielefeld",
+      "category": "film",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "14ユーロ（会員割引あり）",
+        "de": "14 € (ermäßigt für DJG-Mitglieder)",
+        "en": "€14 (discount for DJG members)"
+      },
+      "url": "https://www.djg-owl.de/events/",
+      "source": "djg-owl.de",
+      "organizer": "Kamera Filmkunsttheater und Deutsch-Japanische Gesellschaft Bielefeld e.V.",
+      "tags": [
+        "Filmreihe",
+        "Anime"
+      ],
+      "sources": [
+        "https://www.djg-owl.de/event/nippon-cinema-anime-a-new-dawn/",
+        "https://www.djg-owl.de/event/nippon-cinema-a-missing-part/",
+        "https://www.djg-owl.de/event/nippon-cinema-anime-die-letzten-gluehwuermchen/",
+        "https://www.djg-owl.de/event/nippon-cinema-das-zen-tagebuch/"
+      ],
+      "date_status": "confirmed",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "bolch-multivision-japan-achern-2027",
+      "title": {
+        "ja": "マルチビジョン・ショー「日本」（アッヘルン）",
+        "de": "Multivisionsshow Japan mit Oliver Bolch (Achern)",
+        "en": "Multivision Show: Japan with Oliver Bolch (Achern)"
+      },
+      "summary": {
+        "ja": "写真家オリヴァー・ボルヒが東京、京都、奈良、宮島から屋久島、北海道までを写真と語りで案内。",
+        "de": "Der Fotograf Oliver Bolch zeigt Japan von Tokio über Kyoto, Nara und Miyajima bis Yakushima und Hokkaido.",
+        "en": "Photographer Oliver Bolch presents Japan from Tokyo via Kyoto, Nara and Miyajima to Yakushima and Hokkaido."
+      },
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "time": {
+        "ja": "19:30〜",
+        "de": "19:30 Uhr",
+        "en": "19:30"
+      },
+      "city": "Achern",
+      "venue": "Kulturforum Illenau",
+      "address": "Illenauer Allee 77, 77855 Achern",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "20.80ユーロ〜",
+        "de": "ab 20,80 €",
+        "en": "From €20.80"
+      },
+      "url": "https://bz-ticket.de/event/368832872-multivisionsshow-japan-tickets-kulturforum-illenau-achern",
+      "source": "bz-ticket.de",
+      "organizer": "DERTOUR mit der Stadt Achern",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Fotografie"
+      ],
+      "lat": 48.629,
+      "lon": 8.074,
+      "date_status": "confirmed",
+      "last_checked": "2026-12-22"
+    },
+    {
+      "id": "kintsugi-berlin-workshops-2027",
+      "title": {
+        "ja": "金継ぎワークショップ（Kintsugi-Berlin）",
+        "de": "Kintsugi-Workshops bei Kintsugi-Berlin",
+        "en": "Kintsugi Workshops at Kintsugi-Berlin"
+      },
+      "summary": {
+        "ja": "とよださとこ主宰の金継ぎ教室。4/24と5/22は満席（5/22はキャンセル待ち可）、6/26と9/4は5月15日から予約開始。材料と道具込み。",
+        "de": "Kintsugi in Neukölln mit Satoko Toyoda, Material und Werkzeug inklusive. 24.4. und 22.5. sind ausgebucht (22.5. mit Warteliste), der 26.6. und der 4.9. sind ab 15. Mai buchbar.",
+        "en": "Kintsugi in Neukölln with Satoko Toyoda, materials and tools included. 24 Apr and 22 May are fully booked (waitlist for 22 May); 26 Jun and 4 Sep can be booked from 15 May."
+      },
+      "start": "2027-04-24",
+      "end": "2027-09-04",
+      "time": {
+        "ja": "4/24、5/22、6/26、9/4（土）各10:00〜12:30",
+        "de": "Samstag 24.4., 22.5., 26.6. und 4.9., jeweils 10 bis 12:30 Uhr",
+        "en": "Saturdays 24 Apr, 22 May, 26 Jun and 4 Sep, 10:00 to 12:30 each"
+      },
+      "city": "Berlin",
+      "district": "Neukölln",
+      "venue": "Kintsugi-Berlin",
+      "address": "Donaustraße 79, Berlin",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "200ユーロ",
+        "de": "200 €",
+        "en": "€200"
+      },
+      "url": "https://www.kintsugi-berlin.de/",
+      "source": "kintsugi-berlin.de",
+      "organizer": "Kintsugi-Berlin (Satoko Toyoda)",
+      "tags": [
+        "Kintsugi",
+        "Workshop"
+      ],
+      "last_checked": "2026-12-21",
+      "date_status": "confirmed"
     }
   ],
   "radar": [

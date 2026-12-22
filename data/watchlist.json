@@ -842,13 +842,13 @@
       "kind": "reihe",
       "name": "Nippon Cinema (DJG Bielefeld und Kamera Filmkunsttheater)",
       "status": "event:nippon-cinema-bielefeld-samurai-in-time-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "city": "Bielefeld",
       "typical": "monatlich",
       "note": "Japanische Filme und Anime im Programmkino.",
       "url": "https://www.djg-owl.de/",
       "added": "2026-12-13",
-      "last_note": "Folgeausgabe aus dem Bestand gesetzt, am 22.12. nicht neu an der Quelle geprüft"
+      "last_note": "Termine bis 11.3.2027 an der Quelle gelesen"
     },
     {
       "id": "djg-frankfurt-neujahrsempfang",
@@ -1286,7 +1286,7 @@
       "kind": "artist",
       "name": "MONO (Post-Rock, Tokio)",
       "status": "event:mono-berlin-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "city": "Deutschlandweit",
       "typical": "Europatourneen",
       "note": "Snowdrop European Tour 2027: Berlin 30.1., Dresden 31.1., München 1.2.2027.",
@@ -1310,7 +1310,7 @@
       "kind": "artist",
       "name": "Dumb Type (Kyoto)",
       "status": "event:dumb-type-2020-berlin-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "city": "Berlin",
       "typical": "Gastspiele",
       "note": "Europapremiere '2020' bei den Berliner Festspielen.",
@@ -1419,12 +1419,13 @@
       "kind": "social",
       "name": "Wanowa Moabit (Instagram)",
       "status": "event:wanowa-holzuntersetzer-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "city": "Berlin",
       "typical": "mehrmals im Monat",
       "note": "Japanische Monozukuri-Workshops (Holz, Kalligraphie, Origami, Essen) und Kinderspielgruppe.",
       "url": "https://instagram.com/wanowamoabit",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Über Meetup geprüft, Instagram nicht gelesen"
     },
     {
       "id": "social-anko-kai",
@@ -2311,11 +2312,33 @@
       "kind": "reihe",
       "city": "Berlin",
       "typical": "unregelmäßig",
-      "status": "event:djg-berlin-futomaki-workshop-2027-01",
+      "status": "event:bento-workshop-frisierkunst-2027-01",
       "url": "https://www.djg-berlin.de/veranstaltungen/",
       "last_checked": "2026-12-22",
       "added": "2026-12-22",
-      "last_note": "Bento 3.1. und Onigiri 10.1. nur auf Eventbrite, Veranstalter ungeklärt"
+      "last_note": "Bento 3.1. und Onigiri 10.1. aufgenommen (Eventbrite, Veranstalter Masaki Sakurai), dazu DJG-Workshop 30.1."
+    },
+    {
+      "id": "shinnenkai-djg-bayern",
+      "kind": "festival",
+      "name": "Shinnenkai der DJG in Bayern (München)",
+      "status": "event:djg-bayern-shinnenkai-2027",
+      "last_checked": "2026-12-22",
+      "city": "München",
+      "typical": "Januar",
+      "url": "https://djg-muenchen.de/collections/veranstaltungen",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "kintsugi-berlin-workshops",
+      "kind": "reihe",
+      "name": "Kintsugi-Berlin, Workshops mit Satoko Toyoda",
+      "status": "event:kintsugi-berlin-workshops-2027",
+      "last_checked": "2026-12-22",
+      "city": "Berlin",
+      "typical": "mehrmals im Jahr",
+      "url": "https://www.kintsugi-berlin.de/",
+      "added": "2026-12-22"
     }
   ]
 }

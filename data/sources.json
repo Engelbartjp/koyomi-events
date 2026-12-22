@@ -10,9 +10,9 @@
       "method": "search",
       "url": "https://www.visitberlin.de/de/veranstaltungen-berlin",
       "query": "site:visitberlin.de Japan | japanisch | Anime | Manga | Sake",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "Treffer nur Bestand (Ginza-Tastings, Mio Okido, Kokubu); viele Nodes robots_disallowed"
+      "last_note": "Domainsuche: Bestand; Yokaiwai Family Anime Markt robots_disallowed, offen"
     },
     {
       "id": "berlin-de",
@@ -23,9 +23,9 @@
       "method": "search",
       "url": "https://www.berlin.de/kultur-und-tickets/",
       "query": "site:berlin.de Japan | japanisch | Taiko | Anime",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "last_note": "Tickets-Detailseiten bestätigen Dumb Type 2020, S/N, Mononoke und Planet [wanderer] (4./5.12.2026). Suchfunktion per URL nicht abrufbar."
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Domainsuche: Kokubu, Waseda, Animesy, alles im Bestand"
     },
     {
       "id": "museumsportal",
@@ -75,7 +75,7 @@
       "note": "Auch die Schwesterseiten der Rubrik prüfen (Ausstellungen, Konzerte, Film) und die deutsche Fassung.",
       "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "22.12.: nur Rubrik Ausstellungen gelesen (alles im Bestand); Vorträge, Konzerte, Film offen, daher weiter fällig"
+      "last_note": "22.12.: Ausstellungen, Konzerte, Film, Theater gelesen, nur Bestand; Vorträge nur als Kopie vom 13.12., daher weiter fällig"
     },
     {
       "id": "smb-asiatische-kunst",
@@ -123,9 +123,9 @@
       "method": "search",
       "url": "https://babylonberlin.eu",
       "query": "site:babylonberlin.eu Japan | Anime",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "Startseite (Programm bis 27.12.2026): kein Japan-Film ab 14.12.; letzter Teil der Japan-Reihe (Japan #3 Sansho the Bailiff) am 13.12. Festivalseite zeigt alten Stand."
+      "last_note": "Startseite 22. bis 28.12.2026: kein Japan- oder Anime-Film, keine Japan-Reihe verlinkt"
     },
     {
       "id": "arsenal",
@@ -211,9 +211,9 @@
       "method": "search",
       "url": "https://rausgegangen.de/berlin/",
       "query": "site:rausgegangen.de Berlin Japan | japanisch | Anime | Matcha | Sake",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "rausgegangen.de/berlin/ direkt nicht abrufbar (client_error); per site:-Suche nur abgelaufene Events gefunden (Re:Bon 14.12.2025, The Art of Rice 20.12.2025, Berlin Ramen Festival, Kintsugi Nihon Mono ohne Datum, Chotto 4 Future ohne Datum). Kein neuer belegbarer Termin ab 14.12.2026."
+      "last_note": "Domainsuche: nur Abgelaufenes; Tag-Seite japan client_error"
     },
     {
       "id": "berlin-szene",
@@ -223,9 +223,9 @@
       "cadence": "weekly",
       "method": "search",
       "query": "Berlin japanisch Event diese Woche | Japanese event Berlin",
-      "last_checked": "2026-12-14",
-      "last_status": "new_found",
-      "last_note": "Ongaku Matsuri 23.01.2027 (Fontane-Haus) neu"
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Domainsuche tip, The Berliner, Mit Vergnügen, Berlin Food Stories: keine Termine 2027"
     },
     {
       "id": "berlin-gastro",
@@ -236,9 +236,9 @@
       "method": "search",
       "query": "Berlin Sake Tasting | Matcha Workshop | Ramen Pop-up | Kintsugi Workshop | Ikebana Workshop | Japanese pop-up Berlin",
       "note": "Gefundene Läden mit regelmäßigen Events als eigene Quelle ergänzen (z. B. Atelier Ginza, claï Studio).",
-      "last_checked": "2026-12-14",
-      "last_status": "no_new",
-      "last_note": "22.12.: nur eine gebündelte Suche, Ramen und Pop-up offen, daher weiter fällig"
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
+      "last_note": "Ginza-Tastings bestätigt; Kintsugi-Berlin mit Terminen 2027 gefunden; Ramen und Pop-ups ohne Treffer"
     },
     {
       "id": "berlin-galerien",
@@ -383,10 +383,10 @@
       "cadence": "biweekly",
       "method": "search",
       "query": "Deutsch-Japanische Gesellschaft in Bayern Veranstaltung",
-      "last_checked": "2026-12-14",
-      "last_status": "no_new",
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
       "url": "https://djg-muenchen.de/collections/veranstaltungen",
-      "last_note": "Nomikai 16.12./20.1./24.2., Haiku, Gesprächskreis; Filmreihe 2027 noch nicht online; Shinnenkai nur Mitglieder"
+      "last_note": "Shinnenkai 17.1.2027 neu"
     },
     {
       "id": "djg-hamburg",
@@ -472,9 +472,9 @@
       "method": "search",
       "url": "https://www.jetro.go.jp/germany/",
       "query": "JETRO Düsseldorf Veranstaltung | ジェトロ ドイツ 商談会 | ジャパンパビリオン ドイツ 出展",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "Neueste Topics 12.5.2026; Maschinenpavillonplan FY2026 nur electronica 2026; Spielwarenmesse-Programmseite bestätigt"
+      "last_note": "Startseite: neueste Meldung 12.5.2026; Suche nach Pavillons 2027: Bestand (BIOFACH, Spielwarenmesse, Ambiente)"
     },
     {
       "id": "djw",
@@ -644,9 +644,9 @@
       "method": "search",
       "url": "https://www.visitduesseldorf.de",
       "query": "site:visitduesseldorf.de Japan",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "22.12.: nur Domainsuche, keine Seite geöffnet, daher weiter fällig"
+      "last_note": "Domainsuche ohne neue Termine; Ghibli-Konzert 22.1. auf der Seite bestätigt"
     },
     {
       "id": "staedte-portale",
@@ -657,9 +657,9 @@
       "method": "search",
       "query": "<Stadt> Japan Veranstaltung | <Stadt> japanisch Fest",
       "note": "Pro Lauf alle zehn Städte mit den Kernbegriffen.",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-22",
       "last_status": "new_found",
-      "last_note": "22.12.: nur 7 von 14 Großstädten in einer Suche, daher weiter fällig"
+      "last_note": "Zwei weitere Suchen für die übrigen Großstädte, viel Rauschen; Shinnenkai München über djg-muenchen.de"
     },
     {
       "id": "museen-japan",
@@ -693,9 +693,9 @@
       "cadence": "weekly",
       "method": "search",
       "query": "<Stadt> Japan Fest | <Stadt> Japantag | <Stadt> japanisch Veranstaltung",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "last_status": "new_found",
-      "last_note": "22.12.: Gruppe 0 nur in zwei gebündelten Suchen, daher weiter fällig"
+      "last_note": "Gruppe 0 mit weiterer Suche abgeschlossen; Nebenfund Multivision Achern"
     },
     {
       "id": "animexx",
@@ -865,9 +865,9 @@
       "cadence": "weekly",
       "method": "search",
       "query": "ベルリン 公演 | ドイツ 公演 2027 | ベルリン 個展 | ドイツ 展覧会 日本人作家 | デュッセルドルフ イベント | ミュンヘン 日本 イベント | ハンブルク 日本 イベント | フランクフルト 日本 イベント",
-      "last_checked": "2026-12-14",
-      "last_status": "new_found",
-      "last_note": "22.12.: nur eine gebündelte japanische Suche, daher weiter fällig"
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "last_note": "Drei weitere japanische Suchen: Berlin und Tournee nur Rauschen, Messen nur Bestand"
     },
     {
       "id": "japan-club-duesseldorf",
@@ -904,7 +904,7 @@
       "query": "site:allevents.in Japan Berlin | Hamburg | München | Köln | Frankfurt | Düsseldorf",
       "last_checked": "2026-12-13",
       "last_status": "new_found",
-      "last_note": "Berlin japanese/japan/anime/manga/karaoke/sake/workshops/kintsugi/ikebana und Hamburg, München, Köln, Düsseldorf, Frankfurt, Leipzig abgerufen. Andere Städte fast nur Rauschen (teils alte Kopien). Funde: HOTARU (verifiziert), MMC 2027 (verifiziert), Ankokai, Shibori (offen)."
+      "last_note": "22.12.: nur Berlin gelesen, übrige Städte offen, daher weiter fällig"
     },
     {
       "id": "eventbrite",
@@ -915,9 +915,9 @@
       "method": "search",
       "url": "https://www.eventbrite.de/d/germany/japan/",
       "query": "site:eventbrite.de Japan | japanese",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "last_status": "new_found",
-      "last_note": "Listen /d/germany/japan, /japanese, /anime, /sake, /matsuri, /germany--berlin/japan abrufbar; einzelne Eventbrite-Eventseiten liefern client_error, daher Funde nur offen oder anderweitig belegt (Pokishi Con #2)."
+      "last_note": "Liste germany/japan gelesen (Seite 1). Einzelseiten client_error. Bento und Onigiri aufgenommen, Zenjiro, Izakaya, DesignWerkschau offen"
     },
     {
       "id": "meetup",
@@ -1013,9 +1013,10 @@
       "query": "site:berlin.de/tickets Japan | japanisch | Focus Japan",
       "region": "Berlin",
       "method": "search",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Domainsuche: alles im Bestand"
     },
     {
       "id": "konzerthaus-programm",
@@ -1203,7 +1204,7 @@
       "url": "https://www.djg-owl.de/",
       "region": "Bielefeld, OWL",
       "method": "fetch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "last_status": "new_found",
       "added": "2026-12-13"
     },
@@ -1380,7 +1381,7 @@
       "last_checked": "2026-12-13",
       "last_status": "new_found",
       "added": "2026-12-13",
-      "last_note": "Suche ?s=japan: Filmreihe 2027, Waseda Symphony Orchestra, Jupiter, Lilly Lulay, Raku X Wols, Drum Tao (abgesagt); alles an offizieller Stelle nachgeprüft"
+      "last_note": "22.12.: nur Kopie vom 13.12. erhalten, daher weiter fällig"
     },
     {
       "id": "muenchen-de-suche-japan",
@@ -1390,10 +1391,10 @@
       "url": "https://www.muenchen.de/veranstaltungen/event?search=japan",
       "region": "Bayern",
       "method": "fetch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "last_status": "no_new",
       "added": "2026-12-13",
-      "last_note": "Suchparameter search=japan greift nicht (ungefilterte Liste); nur Kabuki-Ausstellung (vorhanden)"
+      "last_note": "Suchfilter greift weiter nicht, nur Kabuki sichtbar"
     },
     {
       "id": "koeln-de-suche-japan",
@@ -1405,7 +1406,8 @@
       "method": "fetch",
       "last_checked": "2026-12-13",
       "last_status": "new_found",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "22.12.: nur Kopie vom 13.12. erhalten, daher weiter fällig"
     },
     {
       "id": "main-matsuri-site",
@@ -1634,8 +1636,8 @@
       "url": "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/",
       "region": "Berlin",
       "method": "fetch",
-      "last_checked": "2026-12-14",
-      "last_status": "no_new",
+      "last_checked": "2026-12-22",
+      "last_status": "new_found",
       "added": "2026-12-13",
       "last_note": "Nur Holzuntersetzer-Workshop 16.01.2027 (Bestand)"
     },
@@ -1649,7 +1651,8 @@
       "method": "fetch",
       "last_checked": "2026-12-13",
       "last_status": "new_found",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "22.12.: nur Kopie vom 13.12. erhalten, daher weiter fällig"
     },
     {
       "id": "musicofourdesire-jpop-berlin",
@@ -1659,9 +1662,10 @@
       "url": "https://events.musicofourdesire.com/events/Berlin/genre/j-pop",
       "region": "Berlin",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-22",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Nur Bekanntes: Wednesday Campanella 6.4., Zenbu Kimi No Sei Da 8.5.; MAD 26.3. ohne erkennbaren Japanbezug"
     },
     {
       "id": "allevents-berlin-anime",
@@ -1673,7 +1677,8 @@
       "method": "fetch",
       "last_checked": "2026-12-13",
       "last_status": "new_found",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "22.12.: nur Kopie vom 3.10. erhalten, daher weiter fällig"
     },
     {
       "id": "eventbrite-germany-japanese",
@@ -1683,9 +1688,10 @@
       "url": "https://www.eventbrite.de/d/germany/japanese/",
       "region": "bundesweit",
       "method": "fetch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-22",
       "last_status": "new_found",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "11 Einträge gelesen, siehe eventbrite"
     },
     {
       "id": "madame-claude-berlin",
@@ -2239,6 +2245,31 @@
       "cadence": "biweekly",
       "method": "fetch",
       "url": "https://www.arthouse-kinos.de/besonderes-events/unsere-filmreihen/animotion/",
+      "last_status": "new_found",
+      "last_checked": "2026-12-22",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "japan-stammtisch-muenchen",
+      "name": "Japan-Stammtisch München, Terminkalender (Hinweisquelle, Belege beim Veranstalter)",
+      "block": "D",
+      "region": "Bayern",
+      "cadence": "biweekly",
+      "method": "fetch",
+      "url": "https://www.japan-stammtisch.de/veranstaltungen",
+      "last_status": "new_found",
+      "last_checked": "2026-12-22",
+      "added": "2026-12-22",
+      "last_note": "61 Termine ab Januar 2027, sehr ergiebig; Belege zu Einzelterminen offen"
+    },
+    {
+      "id": "kintsugi-berlin",
+      "name": "Kintsugi-Berlin, Workshop-Termine",
+      "block": "A",
+      "region": "Berlin",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://www.kintsugi-berlin.de/",
       "last_status": "new_found",
       "last_checked": "2026-12-22",
       "added": "2026-12-22"
