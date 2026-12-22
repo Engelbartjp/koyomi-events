@@ -23,7 +23,7 @@ Cloudflare Pages: engelbart.digital/events/index.html lädt die Daten live
 | `data/events.json` | Alle Daten: Events, Wochen-Highlights, Radar (Termine folgen), Dauerorte |
 | `data/archive/` | Abgelaufene Events, vom Agenten verschoben |
 | `data/sources.json` | Quellenregister: jede Quelle mit Rhythmus und Datum der letzten Prüfung |
-| `data/watchlist.json` | Stammliste: wiederkehrende Events, Messeauftritte, Künstler, Social-Konten; muss jede Woche aufgelöst sein |
+| `data/watchlist.json` | Stammliste: wiederkehrende Events, Messeauftritte, Künstler, Social-Konten; immer aufgelöst, Prüfung gestaffelt |
 | `data/runs/` | Protokoll jedes Laufs (Abdeckung, Suchanfragen, Kandidaten, Verworfenes, Offenes) |
 | `scripts/validate.py` | Prüft Schema, Daten, Highlight-Regeln, verbotene Gedankenstriche |
 | `scripts/check_map.py` | Prüft, ob jedes kommende Event eine Position auf der Karte (Reiter 地図) hat |

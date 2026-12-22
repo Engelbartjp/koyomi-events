@@ -8,7 +8,7 @@ auf `main` pushst, ist ohne neues Deployment sofort online.
 Lauf: am 2. und 16. jedes Monats früh (Europe/Berlin). "Diese Woche" = laufende Kalenderwoche, Montag bis Sonntag.
 Wo unten "jede Woche" steht, gilt: in jedem Lauf.
 
-**Reihenfolge bei knappem Webkontingent:** 1. Termine der nächsten 10 Wochen nachprüfen, 2. offene Quellen aus dem
+**Reihenfolge bei knappem Webkontingent:** 1. Termine der nächsten 4 Wochen nachprüfen, 2. offene Quellen aus dem
 letzten Protokoll, 3. fällige Quellen und Neues, 4. Empfehlungen für vier Wochen, 5. prüfen, veröffentlichen, Bericht.
 
 ## Der Anspruch
@@ -37,7 +37,7 @@ Künstlerin in einer kleinen Galerie.
 |---|---|
 | `data/events.json` | Kalenderdaten (Events, Highlights, Radar, Dauerorte). Die Seite liest sie live. |
 | `data/sources.json` | Quellenregister mit Rhythmus (`weekly`, `biweekly`, `monthly`), `last_checked`, `last_status`. |
-| `data/watchlist.json` | Stammliste: wiederkehrende Events, Messeauftritte, Künstler, Social-Konten. Muss jede Woche aufgelöst sein. |
+| `data/watchlist.json` | Stammliste: wiederkehrende Events, Messeauftritte, Künstler, Social-Konten. Immer aufgelöst, Prüfung gestaffelt (Abschnitt 7). |
 | `data/runs/YYYY-MM-DD.md` | Protokoll jedes Laufs: Abdeckung, Suchanfragen, Kandidaten, Verworfenes, Offenes. |
 | `data/archive/<Jahr>.json` | Abgelaufene Events. |
 | `scripts/validate.py` | Prüft das Datenschema. Muss mit `OK` enden. |
@@ -75,7 +75,8 @@ Im Zweifel: **aufnehmen** mit `japan: 1` und den Fall im Protokoll notieren.
    `scripts/validate.py`, `scripts/coverage.py` und die **beiden letzten Protokolle** in
    `data/runs/` (besonders deren Abschnitt `## Offen`: diese Kandidaten zuerst klären).
 2. `python3 scripts/coverage.py --due --today <heute>` zeigt, welche Quellen fällig sind
-   und welche Stammlisten-Einträge offen sind. Das ist Deine Arbeitsliste.
+   und welche Stammlisten-Einträge offen sind, dazu unter `EVENT` die Termine, die nachgeprüft werden müssen.
+   Das ist Deine Arbeitsliste.
 3. Lege das Protokoll `data/runs/<heute>.md` an (Vorlage unten) und führe es während des
    Laufs fortlaufend.
 
@@ -89,9 +90,11 @@ Im Zweifel: **aufnehmen** mit `japan: 1` und den Fall im Protokoll notieren.
 
 ### 2. Bestehende Einträge prüfen
 
-- Alle Events, die in den nächsten 10 Wochen beginnen oder laufen: **in jedem Lauf** an der
+- Alle Events, die in den nächsten 4 Wochen beginnen oder laufen: **in jedem Lauf** an der
   Quelle prüfen (Datum, Uhrzeit, Ort, Preis, Absage, ausverkauft).
-- Alle übrigen Events: wenn `last_checked` älter als 28 Tage ist.
+- Alle späteren Events: einmal im Monat, also wenn `last_checked` 28 Tage oder länger zurückliegt.
+- Zeigt eine Seite mehrere Termine (Monatsprogramm, Tourplan, Terminliste), prüfst Du darüber alle auf einmal
+  statt jede Einzelseite abzurufen.
 - Radar: jede Woche prüfen, ob ein Datum bestätigt ist. Dann nach `events` verschieben.
 - `last_checked` auf heute setzen, wenn geprüft.
 
@@ -217,8 +220,10 @@ Instagram und Facebook sind für viele kleine Veranstalter die einzige Ankündig
   letzten Beiträge und Veranstaltungen. Nur lesen: nichts liken, folgen, kommentieren,
   teilen oder anmelden.
 - **Sonst:** Websuche mit `site:instagram.com` und `site:facebook.com/events` plus
-  Kernbegriffen und Städten, allevents.in (bündelt Facebook-Veranstaltungen), Eventbrite,
+  Kernbegriffen und Städten, allevents.in (bündelt Facebook-Veranstaltungen), Eventbrite (nur Übersichten),
   Meetup, rausgegangen, Linktree-Seiten von Veranstaltern.
+- **Eventbrite:** Nur die Übersichten abrufen (`eventbrite.de/d/...`), keine Einzelseiten (`/e/...`): Sie laden im
+  unbeaufsichtigten Lauf nicht und kosten Webaufrufe. Fehlende Angaben beim Veranstalter suchen, sonst unter `## Offen`.
 - Jedes Veranstalter-Konto, das Japan-Events ankündigt, trägst Du als `kind: social` in die
   Stammliste ein (Name, URL, Stadt). So wächst die Liste.
 - Ein Beitrag zählt nur als Beleg, wenn er vom **Konto des Veranstalters** stammt. Sonst
@@ -227,8 +232,15 @@ Instagram und Facebook sind für viele kleine Veranstalter die einzige Ankündig
 
 ### 7. Stammliste auflösen
 
-Jeder Eintrag in `data/watchlist.json` braucht in jedem Lauf einen gültigen `status` und
-`last_checked` von heute oder aus den letzten 14 Tagen:
+Jeder Eintrag in `data/watchlist.json` braucht immer einen gültigen `status`. Wie oft er geprüft wird, ist gestaffelt
+(`coverage.py` rechnet genauso):
+
+- **Naher Termin** (`event:<id>`, das in den nächsten 4 Wochen beginnt oder läuft): in jedem Lauf, egal welche Art.
+  Hast Du das Event gerade an der Quelle geprüft, zählt das auch für den Stammlisten-Eintrag: `last_checked` bei beiden setzen.
+- **Künstler und Conventions** (`kind` `artist` und `convention`) ohne nahen Termin: alle vier Wochen.
+- **Alles andere:** `last_checked` höchstens 14 Tage alt.
+
+Der `status` ist einer von diesen:
 
 - `event:<id>`: die nächste Ausgabe steht im Kalender.
 - `radar:<id>`: erwartet, aber noch ohne Datum. Radar-Eintrag anlegen.
@@ -239,8 +251,7 @@ Jeder Eintrag in `data/watchlist.json` braucht in jedem Lauf einen gültigen `st
 Ist die referenzierte Ausgabe vorbei, meldet `coverage.py` das: Dann die nächste Ausgabe
 suchen und als Event oder Radar eintragen. Neue wiederkehrende Formate, Messeauftritte,
 Künstler mit Deutschland-Bezug und Social-Konten, die Du findest, nimmst Du in die
-Stammliste auf. Künstler: jede Woche mindestens die Hälfte prüfen (Tourseite, Ticketportale,
-japanische Ankündigung), sodass jeder alle 14 Tage dran ist.
+Stammliste auf. Bei Künstlern prüfst Du Tourseite, Ticketportale und japanische Ankündigung.
 
 ### 8. Verifikation
 

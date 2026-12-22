@@ -917,7 +917,8 @@
       "query": "site:eventbrite.de Japan | japanese",
       "last_checked": "2026-12-22",
       "last_status": "new_found",
-      "last_note": "Liste germany/japan gelesen (Seite 1). Einzelseiten client_error. Bento und Onigiri aufgenommen, Zenjiro, Izakaya, DesignWerkschau offen"
+      "last_note": "Liste germany/japan gelesen (Seite 1). Einzelseiten client_error. Bento und Onigiri aufgenommen, Zenjiro, Izakaya, DesignWerkschau offen",
+      "note": "Nur diese Übersicht abrufen, keine Einzelseiten (/e/...)."
     },
     {
       "id": "meetup",
@@ -1691,7 +1692,8 @@
       "last_checked": "2026-12-22",
       "last_status": "new_found",
       "added": "2026-12-13",
-      "last_note": "11 Einträge gelesen, siehe eventbrite"
+      "last_note": "11 Einträge gelesen, siehe eventbrite",
+      "note": "Nur diese Übersicht abrufen, keine Einzelseiten (/e/...)."
     },
     {
       "id": "madame-claude-berlin",

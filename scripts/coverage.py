@@ -16,7 +16,7 @@ import json
 import pathlib
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CADENCE_DAYS = {"weekly": 6, "biweekly": 13, "monthly": 27}   # Läufe am 2. und 16., Abstand 14 bis 17 Tage
@@ -25,6 +25,11 @@ KINDS = {"festival", "convention", "konferenz", "messe", "messeauftritt", "markt
          "reihe", "natur", "artist", "social", "sonstiges"}
 ITEM_STATUS = re.compile(r"^(event|radar):[a-z0-9][a-z0-9-]*$|^none:.+$|^open$")
 WATCH_DAYS = 14
+WATCH_DAYS_SLOW = 27                      # Künstler und Conventions: alle vier Wochen
+SLOW_KINDS = {"artist", "convention"}
+NEAR_DAYS = 28                            # naher Termin: beginnt in den nächsten vier Wochen oder läuft
+NEAR_CHECK_DAYS = 6                       # naher Termin: in jedem Lauf prüfen (auch bei Läufen außer der Reihe)
+EVENT_CHECK_DAYS = 27                     # spätere Termine: einmal im Monat prüfen
 DASHES = re.compile("[–—―]")
 
 
@@ -38,6 +43,12 @@ def parse(d):
         return date.fromisoformat(d) if d else None
     except ValueError:
         return None
+
+
+def is_near(ev, today):
+    """Event is running or starts within NEAR_DAYS."""
+    start, end = parse(ev.get("start")), parse(ev.get("end"))
+    return bool(start and end and end >= today and start <= today + timedelta(days=NEAR_DAYS))
 
 
 def main():
@@ -125,8 +136,25 @@ def main():
             else:
                 errors.append(f"watch {iid}: radar '{ref}' not found")
         lc = parse(it.get("last_checked"))
-        if status != "open" and (not lc or (today - lc).days > WATCH_DAYS):
+        if kind == "event" and ref in events and is_near(events[ref], today):
+            limit = NEAR_CHECK_DAYS
+        elif it.get("kind") in SLOW_KINDS:
+            limit = WATCH_DAYS_SLOW
+        else:
+            limit = WATCH_DAYS
+        if status != "open" and (not lc or (today - lc).days > limit):
             gaps.append(f"watch stale: {iid} (last {it.get('last_checked')})")
+
+    # ---- events: due for re-checking (work list only, does not block)
+    due_events = []
+    for ev in sorted(events.values(), key=lambda e: e.get("start") or ""):
+        end, lc = parse(ev.get("end")), parse(ev.get("last_checked"))
+        if not end or end < today:
+            continue
+        near = is_near(ev, today)
+        if not lc or (today - lc).days > (NEAR_CHECK_DAYS if near else EVENT_CHECK_DAYS):
+            due_events.append(f"{'nah' if near else 'später'}: {ev['id']} "
+                              f"({ev.get('start')}, last {ev.get('last_checked')})")
 
     # ---- events: parent references
     for ev in events.values():
@@ -153,6 +181,9 @@ def main():
         print("ERROR", e)
     for g in gaps:
         print("GAP  ", g)
+    if a.due:
+        for ev in due_events:
+            print("EVENT", ev)
     for n in notes:
         print("NOTE ", n)
     if a.schema_only:
@@ -160,7 +191,7 @@ def main():
         print("OK" if not errors else f"FAILED with {len(errors)} error(s)")
         return 0 if not errors else 1
     print(f"Quellen im Rhythmus geprüft: {checked}/{len(sources)}, "
-          f"Stammliste offen: {open_items}/{len(items)}, Lücken: {len(gaps)}")
+          f"Stammliste offen: {open_items}/{len(items)}, Termine nachzuprüfen: {len(due_events)}, Lücken: {len(gaps)}")
     if a.due:
         return 0 if not errors else 1
     print("OK" if not errors and not gaps else f"FAILED with {len(errors)} error(s), {len(gaps)} gap(s)")
