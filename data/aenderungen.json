@@ -1,0 +1,3399 @@
+{
+ "stand": "bc4fd1c93337a23f47175bf96b0c5d715bb69560",
+ "eintraege": [
+  {
+   "zeit": "2026-12-23T00:03",
+   "wer": "Agent",
+   "grund": "Radar aufgeräumt: fünf Regeln, bestätigte Termine in den Kalender",
+   "neu": [
+    {
+     "id": "yokoso-franzoesischer-dom-2026",
+     "titel": {
+      "ja": "YŌKOSO! 日本のアートと音楽の夕べ",
+      "de": "YŌKOSO! Weihnachtlich japanischer Kunst- und Konzertabend",
+      "en": "YŌKOSO! Japanese art and concert evening"
+     },
+     "start": "2026-12-28",
+     "ende": "2026-12-28",
+     "ort": "Berlin",
+     "url": "https://franzoesischer-dom.berlin/de/konzerte-events"
+    },
+    {
+     "id": "japanmarkt-berlin-2027-02-07",
+     "titel": {
+      "ja": "ジャパンマルクト・ベルリン（2027年2月）",
+      "de": "Japanmarkt Berlin im Februar 2027",
+      "en": "Japanmarkt Berlin in February 2027"
+     },
+     "start": "2027-02-07",
+     "ende": "2027-02-07",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/special/shopping/designmaerkte/5675278-1741634-japanmarkt-berlin.html"
+    },
+    {
+     "id": "japanmarkt-berlin-2027-04-18",
+     "titel": {
+      "ja": "ジャパンマルクト・ベルリン（2027年4月）",
+      "de": "Japanmarkt Berlin im April 2027",
+      "en": "Japanmarkt Berlin in April 2027"
+     },
+     "start": "2027-04-18",
+     "ende": "2027-04-18",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/special/shopping/designmaerkte/5675278-1741634-japanmarkt-berlin.html"
+    },
+    {
+     "id": "japanmarkt-berlin-2027-06-27",
+     "titel": {
+      "ja": "ジャパンマルクト・ベルリン（2027年6月）",
+      "de": "Japanmarkt Berlin im Juni 2027",
+      "en": "Japanmarkt Berlin in June 2027"
+     },
+     "start": "2027-06-27",
+     "ende": "2027-06-27",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/special/shopping/designmaerkte/5675278-1741634-japanmarkt-berlin.html"
+    },
+    {
+     "id": "japanmarkt-berlin-2027-12-05",
+     "titel": {
+      "ja": "ジャパンマルクト・ベルリン（2027年12月）",
+      "de": "Japanmarkt Berlin im Dezember 2027",
+      "en": "Japanmarkt Berlin in December 2027"
+     },
+     "start": "2027-12-05",
+     "ende": "2027-12-05",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/special/shopping/designmaerkte/5675278-1741634-japanmarkt-berlin.html"
+    },
+    {
+     "id": "japandult-sommer-2027",
+     "titel": {
+      "ja": "第25回 ジャパンダルト（夏祭り）",
+      "de": "25. JAPANDULT München: Japanisches Sommerfest",
+      "en": "25th JAPANDULT Munich: Japanese summer festival"
+     },
+     "start": "2027-07-11",
+     "ende": "2027-07-11",
+     "ort": "München",
+     "url": "https://bewerbung.japanevents.shop/event-details/25-japandult-japanisches-sommerfest"
+    },
+    {
+     "id": "japandult-winter-2027",
+     "titel": {
+      "ja": "第26回 ジャパンダルト（クリスマス市）",
+      "de": "26. JAPANDULT München: Japanischer Weihnachtsmarkt",
+      "en": "26th JAPANDULT Munich: Japanese Christmas market"
+     },
+     "start": "2027-12-19",
+     "ende": "2027-12-19",
+     "ort": "München",
+     "url": "https://bewerbung.japanevents.shop/event-details/26-japandult-japanischer-weihnachtsmarkt"
+    },
+    {
+     "id": "animany-2027",
+     "titel": {
+      "ja": "Animany Convention Vol. 5（ボン）",
+      "de": "Animany Convention Vol. 5 (Bonn)",
+      "en": "Animany Convention Vol. 5 (Bonn)"
+     },
+     "start": "2027-06-19",
+     "ende": "2027-06-20",
+     "ort": "Bonn",
+     "url": "https://www.animany-convention.de/",
+     "aus_radar": true
+    },
+    {
+     "id": "anime-marathon-2027",
+     "titel": {
+      "ja": "アニメ・マラソン2027（ケーニヒスルッター）",
+      "de": "Anime Marathon 2027 (Königslutter)",
+      "en": "Anime Marathon 2027 (Königslutter)"
+     },
+     "start": "2027-05-28",
+     "ende": "2027-05-30",
+     "ort": "Königslutter am Elm",
+     "url": "https://anime-marathon.de/",
+     "aus_radar": true
+    },
+    {
+     "id": "wednesday-campanella-berlin-2027",
+     "titel": {
+      "ja": "水曜日のカンパネラ ベルリン公演",
+      "de": "Wednesday Campanella live in Berlin",
+      "en": "Wednesday Campanella live in Berlin"
+     },
+     "start": "2027-04-06",
+     "ende": "2027-04-06",
+     "ort": "Berlin",
+     "url": "https://dice.fm/venue/kantine-am-berghain-o6mr",
+     "aus_radar": true
+    },
+    {
+     "id": "zenbu-kimi-no-sei-da-berlin-2027",
+     "titel": {
+      "ja": "ぜんぶ君のせいだ。 ベルリン公演",
+      "de": "Zenbu Kimi no Sei da. live in Berlin",
+      "en": "Zenbu Kimi no Sei da. live in Berlin"
+     },
+     "start": "2027-05-08",
+     "ende": "2027-05-08",
+     "ort": "Berlin",
+     "url": "https://kiminosei.com/de/live",
+     "aus_radar": true
+    },
+    {
+     "id": "zenbu-kimi-no-sei-da-nuernberg-2027",
+     "titel": {
+      "ja": "ぜんぶ君のせいだ。 ニュルンベルク公演",
+      "de": "Zenbu Kimi no Sei da. live in Nürnberg",
+      "en": "Zenbu Kimi no Sei da. live in Nuremberg"
+     },
+     "start": "2027-07-16",
+     "ende": "2027-07-16",
+     "ort": "Nürnberg",
+     "url": "https://kiminosei.com/de/live"
+    },
+    {
+     "id": "zenbu-kimi-no-sei-da-koeln-2027",
+     "titel": {
+      "ja": "ぜんぶ君のせいだ。 ケルン公演",
+      "de": "Zenbu Kimi no Sei da. live in Köln",
+      "en": "Zenbu Kimi no Sei da. live in Cologne"
+     },
+     "start": "2027-07-18",
+     "ende": "2027-07-18",
+     "ort": "Köln",
+     "url": "https://kiminosei.com/de/live"
+    },
+    {
+     "id": "yumekai-2027",
+     "titel": {
+      "ja": "ユメカイ2027（メミンゲン）",
+      "de": "YumeKai 2027 (Memmingen)",
+      "en": "YumeKai 2027 (Memmingen)"
+     },
+     "start": "2027-08-21",
+     "ende": "2027-08-22",
+     "ort": "Memmingen",
+     "url": "https://www.yumekai.de/",
+     "aus_radar": true
+    },
+    {
+     "id": "kendo-dem-2027",
+     "titel": {
+      "ja": "ドイツ剣道選手権2027（フランクフルト）",
+      "de": "Deutsche Kendo-Meisterschaften 2027 (DEM und DMM)",
+      "en": "German Kendo Championships 2027 (DEM and DMM)"
+     },
+     "start": "2027-03-20",
+     "ende": "2027-03-21",
+     "ort": "Frankfurt am Main",
+     "url": "https://dkenb.de/events/event/dem-und-dmm-2027-in-frankfurt/",
+     "aus_radar": true
+    },
+    {
+     "id": "despairsray-berlin-2027",
+     "titel": {
+      "ja": "D'espairsRay「REVENANT」ベルリン公演",
+      "de": "D'espairsRay: REVENANT World Tour (Berlin)",
+      "en": "D'espairsRay: REVENANT World Tour (Berlin)"
+     },
+     "start": "2027-03-11",
+     "ende": "2027-03-11",
+     "ort": "Berlin",
+     "url": "https://hole-berlin.de/events/"
+    },
+    {
+     "id": "hayato-sumino-rsb-berlin-2027",
+     "titel": {
+      "ja": "角野隼斗 × ベルリン放送交響楽団（指揮：ピンチャー）",
+      "de": "Hayato Sumino mit dem Rundfunk-Sinfonieorchester Berlin",
+      "en": "Hayato Sumino with the Rundfunk-Sinfonieorchester Berlin"
+     },
+     "start": "2027-06-24",
+     "ende": "2027-06-24",
+     "ort": "Berlin",
+     "url": "https://www.roc-berlin.de/konzerte/matthias-pintscher-hayato-sumino/",
+     "aus_radar": true
+    },
+    {
+     "id": "waseda-symphony-bayreuth-2027",
+     "titel": {
+      "ja": "早稲田大学交響楽団 ヨーロッパ公演（林英哲）バイロイト",
+      "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi (Bayreuth)",
+      "en": "Waseda Symphony Orchestra Tokyo with Eitetsu Hayashi (Bayreuth)"
+     },
+     "start": "2027-03-03",
+     "ende": "2027-03-03",
+     "ort": "Bayreuth",
+     "url": "https://www.kulturfreunde-bayreuth.de/waseda-symphony-orchestra/",
+     "aus_radar": true
+    },
+    {
+     "id": "frankenmexx-1-2027",
+     "titel": {
+      "ja": "FrankenMEXX 2027 #1（ニュルンベルク）",
+      "de": "FrankenMEXX 2027 #1 (Nürnberg)",
+      "en": "FrankenMEXX 2027 #1 (Nuremberg)"
+     },
+     "start": "2027-04-24",
+     "ende": "2027-04-24",
+     "ort": "Nürnberg",
+     "url": "https://frankenmexx.de/termine/"
+    },
+    {
+     "id": "frankenmexx-2-2027",
+     "titel": {
+      "ja": "FrankenMEXX 2027 #2（ニュルンベルク）",
+      "de": "FrankenMEXX 2027 #2 (Nürnberg)",
+      "en": "FrankenMEXX 2027 #2 (Nuremberg)"
+     },
+     "start": "2027-11-20",
+     "ende": "2027-11-20",
+     "ort": "Nürnberg",
+     "url": "https://frankenmexx.de/termine/"
+    },
+    {
+     "id": "samt-siegen-2027",
+     "titel": {
+      "ja": "SAMT CON 2027（ジーゲン）",
+      "de": "SAMT CON 2027 (Siegen)",
+      "en": "SAMT CON 2027 (Siegen)"
+     },
+     "start": "2027-05-08",
+     "ende": "2027-05-09",
+     "ort": "Siegen",
+     "url": "https://samt-con.de/tickets",
+     "aus_radar": true
+    }
+   ],
+   "radar": {
+    "neu": 0,
+    "weg": 29
+   }
+  },
+  {
+   "zeit": "2026-12-22T13:48",
+   "wer": "Agent",
+   "grund": "KOYOMI 2026-12-22: 7 neue Events, Shinnenkai Augsburg verschoben, Empfehlungen bis KW 2",
+   "verschoben": [
+    {
+     "id": "japanische-filmreihe-muenchen-2027",
+     "titel": {
+      "ja": "日本映画シリーズ2027（ミュンヘン）",
+      "de": "Japanische Filmreihe 2027 in München",
+      "en": "Japanese Film Series 2027 in Munich"
+     },
+     "start": "2027-01-15",
+     "ende": "2027-12-10",
+     "ort": "München",
+     "url": "https://www.muenchenticket.de/event/japanische-filmreihe-2027-40587",
+     "details": [
+      {
+       "feld": "Ende",
+       "alt": "2027-11-12",
+       "neu": "2027-12-10"
+      },
+      {
+       "feld": "Uhrzeit",
+       "alt": "jeweils Freitag 19 Uhr (15.1., 29.1., 12.2., 26.2., 12.3., 16.4., 30.4., 11.6., 16.7., 24.9., 8.10., 22.10., 12.11.)",
+       "neu": "jeweils Freitag 19 Uhr (15.1., 29.1., 12.2., 26.2., 12.3., 16.4., 30.4., 11.6., 16.7., 24.9., 8.10., 22.10., 12.11., 10.12.)"
+      }
+     ]
+    },
+    {
+     "id": "djg-augsburg-shinnenkai-2027",
+     "titel": {
+      "ja": "アウクスブルク・シュヴァーベン独日協会 新年会2027",
+      "de": "Shinnenkai 2027 der DJG in Augsburg und Schwaben",
+      "en": "DJG Augsburg und Schwaben Shinnenkai 2027"
+     },
+     "start": "2027-02-04",
+     "ende": "2027-02-04",
+     "ort": "Stadtbergen",
+     "url": "https://www.djg-augsburg.de/events/shinnenkai-2027/",
+     "details": [
+      {
+       "feld": "Beginn",
+       "alt": "2027-01-19",
+       "neu": "2027-02-04"
+      },
+      {
+       "feld": "Ende",
+       "alt": "2027-01-19",
+       "neu": "2027-02-04"
+      },
+      {
+       "feld": "Adresse",
+       "alt": "",
+       "neu": "Am Hopfengarten 12, 86391 Stadtbergen"
+      },
+      {
+       "feld": "Uhrzeit",
+       "alt": "",
+       "neu": "Uhrzeit folgt"
+      },
+      {
+       "feld": "Quelle",
+       "alt": "https://www.djg-augsburg.de/shinnenkai/",
+       "neu": "https://www.djg-augsburg.de/events/shinnenkai-2027/"
+      }
+     ]
+    }
+   ],
+   "geaendert": [
+    {
+     "id": "wanowa-holzuntersetzer-2027",
+     "titel": {
+      "ja": "わのわ 日本の木工コースター・ワークショップ（無料）",
+      "de": "Wanowa: Japanischer Holz-Untersetzer-Workshop",
+      "en": "Wanowa: Japanese wooden coaster workshop"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-16",
+     "ort": "Berlin",
+     "url": "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/events/317536239/",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "16 Uhr",
+       "neu": "15:30 bis 17:30 Uhr"
+      },
+      {
+       "feld": "Quelle",
+       "alt": "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/",
+       "neu": "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/events/317536239/"
+      }
+     ]
+    }
+   ],
+   "neu": [
+    {
+     "id": "bento-workshop-frisierkunst-2027-01",
+     "titel": {
+      "ja": "お弁当づくりワークショップ（ツェーレンドルフ）",
+      "de": "Japanische Bento-Box: Workshop in Zehlendorf",
+      "en": "Japanese Bento Box Workshop in Zehlendorf"
+     },
+     "start": "2027-01-03",
+     "ende": "2027-01-03",
+     "ort": "Berlin",
+     "url": "https://www.eventbrite.com/e/japanische-bento-box-workshop-tickets-2006806486222"
+    },
+    {
+     "id": "onigiri-workshop-frisierkunst-2027-01",
+     "titel": {
+      "ja": "おにぎりワークショップ（ツェーレンドルフ）",
+      "de": "Onigiri-Workshop in Zehlendorf",
+      "en": "Onigiri Workshop in Zehlendorf"
+     },
+     "start": "2027-01-10",
+     "ende": "2027-01-10",
+     "ort": "Berlin",
+     "url": "https://www.eventbrite.com/e/onigiri-workshop-tickets-2006807402964"
+    },
+    {
+     "id": "wanowa-craft-open-studio-2027",
+     "titel": {
+      "ja": "WANOWA 和の木工オープンスタジオ",
+      "de": "WANOWA: Japanese Craft Open Studio",
+      "en": "WANOWA: Japanese Craft Open Studio"
+     },
+     "start": "2027-01-30",
+     "ende": "2027-02-27",
+     "ort": "Berlin",
+     "url": "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/events/317900372/"
+    },
+    {
+     "id": "djg-bayern-shinnenkai-2027",
+     "titel": {
+      "ja": "バイエルン独日協会 新年会2027（ミュンヘン）",
+      "de": "Shinnenkai 2027: Neujahrsfeier der DJG in Bayern",
+      "en": "Shinnenkai 2027: New Year Party of DJG Bayern"
+     },
+     "start": "2027-01-17",
+     "ende": "2027-01-17",
+     "ort": "München",
+     "url": "https://djg-muenchen.de/products/shinnenkai-2027-%E6%96%B0-%E5%B9%B4-%E4%BC%9A"
+    },
+    {
+     "id": "nippon-cinema-bielefeld-2027-q1",
+     "titel": {
+      "ja": "ニッポン・シネマ 2027年1月〜3月（ビーレフェルト）",
+      "de": "Nippon Cinema Bielefeld: Januar bis März 2027",
+      "en": "Nippon Cinema Bielefeld: January to March 2027"
+     },
+     "start": "2027-01-28",
+     "ende": "2027-03-11",
+     "ort": "Bielefeld",
+     "url": "https://www.djg-owl.de/events/"
+    },
+    {
+     "id": "bolch-multivision-japan-achern-2027",
+     "titel": {
+      "ja": "マルチビジョン・ショー「日本」（アッヘルン）",
+      "de": "Multivisionsshow Japan mit Oliver Bolch (Achern)",
+      "en": "Multivision Show: Japan with Oliver Bolch (Achern)"
+     },
+     "start": "2027-01-26",
+     "ende": "2027-01-26",
+     "ort": "Achern",
+     "url": "https://bz-ticket.de/event/368832872-multivisionsshow-japan-tickets-kulturforum-illenau-achern"
+    },
+    {
+     "id": "kintsugi-berlin-workshops-2027",
+     "titel": {
+      "ja": "金継ぎワークショップ（Kintsugi-Berlin）",
+      "de": "Kintsugi-Workshops bei Kintsugi-Berlin",
+      "en": "Kintsugi Workshops at Kintsugi-Berlin"
+     },
+     "start": "2027-04-24",
+     "ende": "2027-09-04",
+     "ort": "Berlin",
+     "url": "https://www.kintsugi-berlin.de/"
+    }
+   ]
+  },
+  {
+   "zeit": "2026-12-22T10:57",
+   "wer": "Agent",
+   "grund": "Dorian Bracht: neun Kurstermine 2027",
+   "neu": [
+    {
+     "id": "dorian-bracht-tools-2027-01-28",
+     "titel": {
+      "ja": "鉋・鑿・鋸入門（ドリアン・ブラハト）",
+      "de": "Umgang mit japanischem Handwerkzeug mit Dorian Bracht",
+      "en": "Japanese Hand Tools with Dorian Bracht"
+     },
+     "start": "2027-01-28",
+     "ende": "2027-01-29",
+     "ort": "Berlin",
+     "url": "https://craftkai.com/workshop/japanese-hand-tools-dorian-bracht-berlin"
+    },
+    {
+     "id": "dorian-bracht-int-2027-02-25",
+     "titel": {
+      "ja": "木組み集中講座（ドリアン・ブラハト）",
+      "de": "Holzverbindungen Intensivkurs mit Dorian Bracht",
+      "en": "Wood Joinery Intensive with Dorian Bracht"
+     },
+     "start": "2027-02-25",
+     "ende": "2027-02-28",
+     "ort": "Berlin",
+     "url": "https://craftkai.com/workshop/wood-joinery-intensive-dorian-bracht-berlin"
+    },
+    {
+     "id": "dorian-bracht-app-2027-03-18",
+     "titel": {
+      "ja": "日本の木組みを家具に生かす（ドリアン・ブラハト）",
+      "de": "Japanische Verbindungen anwenden mit Dorian Bracht",
+      "en": "Applying Japanese Joinery with Dorian Bracht"
+     },
+     "start": "2027-03-18",
+     "ende": "2027-03-21",
+     "ort": "Berlin",
+     "url": "https://craftkai.com/workshop/applying-japanese-joinery-dorian-bracht-berlin"
+    },
+    {
+     "id": "dorian-bracht-int-2027-04-20",
+     "titel": {
+      "ja": "木組み集中講座（ドリアン・ブラハト）",
+      "de": "Holzverbindungen Intensivkurs mit Dorian Bracht",
+      "en": "Wood Joinery Intensive with Dorian Bracht"
+     },
+     "start": "2027-04-20",
+     "ende": "2027-04-23",
+     "ort": "Berlin",
+     "url": "https://craftkai.com/workshop/wood-joinery-intensive-dorian-bracht-berlin"
+    },
+    {
+     "id": "dorian-bracht-int-2027-05-27",
+     "titel": {
+      "ja": "木組み集中講座（ドリアン・ブラハト）",
+      "de": "Holzverbindungen Intensivkurs mit Dorian Bracht",
+      "en": "Wood Joinery Intensive with Dorian Bracht"
+     },
+     "start": "2027-05-27",
+     "ende": "2027-05-30",
+     "ort": "Berlin",
+     "url": "https://craftkai.com/workshop/wood-joinery-intensive-dorian-bracht-berlin"
+    },
+    {
+     "id": "dorian-bracht-app-2027-06-24",
+     "titel": {
+      "ja": "日本の木組みを家具に生かす（ドリアン・ブラハト）",
+      "de": "Japanische Verbindungen anwenden mit Dorian Bracht",
+      "en": "Applying Japanese Joinery with Dorian Bracht"
+     },
+     "start": "2027-06-24",
+     "ende": "2027-06-27",
+     "ort": "Berlin",
+     "url": "https://craftkai.com/workshop/applying-japanese-joinery-dorian-bracht-berlin"
+    },
+    {
+     "id": "dorian-bracht-stool-2027-09-22",
+     "titel": {
+      "ja": "水組のスツール（ドリアン・ブラハト）",
+      "de": "Der Hocker mit verdrehten Zinken (Mizu-Gumi) mit Dorian Bracht",
+      "en": "The Stool with Twisted Joints (Mizu-Gumi) with Dorian Bracht"
+     },
+     "start": "2027-09-22",
+     "ende": "2027-09-26",
+     "ort": "Berlin",
+     "url": "https://craftkai.com/workshop/twisted-joint-stool-mizu-gumi-dorian-bracht-berlin"
+    },
+    {
+     "id": "dorian-bracht-int-2027-11-18",
+     "titel": {
+      "ja": "木組み集中講座（ドリアン・ブラハト）",
+      "de": "Holzverbindungen Intensivkurs mit Dorian Bracht",
+      "en": "Wood Joinery Intensive with Dorian Bracht"
+     },
+     "start": "2027-11-18",
+     "ende": "2027-11-21",
+     "ort": "Berlin",
+     "url": "https://craftkai.com/workshop/wood-joinery-intensive-dorian-bracht-berlin"
+    },
+    {
+     "id": "dorian-bracht-app-2027-12-14",
+     "titel": {
+      "ja": "日本の木組みを家具に生かす（ドリアン・ブラハト）",
+      "de": "Japanische Verbindungen anwenden mit Dorian Bracht",
+      "en": "Applying Japanese Joinery with Dorian Bracht"
+     },
+     "start": "2027-12-14",
+     "ende": "2027-12-17",
+     "ort": "Berlin",
+     "url": "https://craftkai.com/workshop/applying-japanese-joinery-dorian-bracht-berlin"
+    }
+   ]
+  },
+  {
+   "zeit": "2026-12-22T04:38",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Craftkai-Fassung des Kalenders (Vorschau), Städtenamen in der Kartenliste je Sprache"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T03:20",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Karte: Regionalkarten Hamburg, München, Düsseldorf, Rhein-Main, Dresden/Leipzig"
+   ]
+  },
+  {
+   "zeit": "2026-12-22T01:30",
+   "wer": "Agent",
+   "grund": "KOYOMI KW 52: Teillauf, 12 neue Events (Stille Gesten Köln, Anime-Genga, Munichiwa, Wirtschaftstag), 23 Quellen offen",
+   "geaendert": [
+    {
+     "id": "langen-unter-einem-himmel",
+     "titel": {
+      "ja": "「同じ空の下で」日本美術の400年（ランゲン財団）",
+      "de": "Unter einem Himmel: 400 Jahre Götter, Menschen und Tiere in der japanischen Kunst",
+      "en": "Under One Sky: 400 Years of Gods, Humans and Animals in Japanese Art"
+     },
+     "start": "2026-10-11",
+     "ende": "2027-04-11",
+     "ort": "Neuss",
+     "url": "https://www.visitduesseldorf.de/event/unter-einem-himmel.-400-jahre-goetter-menschen-und-tiere-in-der-japanischen-kunst-95154e2a19",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "",
+       "neu": "Di bis So und an Feiertagen 10 bis 18 Uhr; vom 15.12.2026 bis 4.1.2027 geschlossen"
+      }
+     ]
+    },
+    {
+     "id": "kabuki-muenchen",
+     "titel": {
+      "ja": "歌舞伎展：芝居・版画・ファン文化（ミュンヘン五大陸博物館）",
+      "de": "Kabuki: Schauspiel, Drucke, Fankultur",
+      "en": "Kabuki: Theatre, Prints, Fan Culture"
+     },
+     "start": "2026-10-23",
+     "ende": "2027-05-02",
+     "ort": "München",
+     "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/kabuki-schauspiel-drucke-fankultur",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "9:30 bis 17:30 Uhr",
+       "neu": "Di bis So 9:30 bis 17:30 Uhr (24. und 25.12. geschlossen, 26.12. geöffnet)"
+      }
+     ]
+    },
+    {
+     "id": "kurita-journey-of-light",
+     "titel": {
+      "ja": "栗田紘一郎「光の旅」（ヨハンナ・ブレーデ・フォトクンスト）",
+      "de": "Koichiro Kurita: Journey of Light",
+      "en": "Koichiro Kurita: Journey of Light"
+     },
+     "start": "2026-11-07",
+     "ende": "2027-02-26",
+     "ort": "Berlin",
+     "url": "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html",
+     "details": [
+      {
+       "feld": "Preis",
+       "alt": "",
+       "neu": "Eintritt frei"
+      }
+     ]
+    },
+    {
+     "id": "shibui-frankfurt",
+     "titel": {
+      "ja": "「渋い」文化の境界を越える美学（フランクフルト工芸美術館）",
+      "de": "Shibui. Eine Ästhetik jenseits kultureller Grenzen",
+      "en": "Shibui: An Aesthetic Beyond Cultural Borders"
+     },
+     "start": "2026-11-12",
+     "ende": "2027-08-15",
+     "ort": "Frankfurt am Main",
+     "url": "https://www.museumangewandtekunst.de/de/besuch/ausstellungen/meet-asian-art-shibui-eine-kultur-jenseits-der-grenzen/",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "",
+       "neu": "Di, Do bis So 10 bis 18 Uhr, Mi 10 bis 20 Uhr (24., 25., 31.12. und 1.1. geschlossen, 26.12. geöffnet)"
+      },
+      {
+       "feld": "Preis",
+       "alt": "",
+       "neu": "14 €, ermäßigt 7 €"
+      }
+     ]
+    },
+    {
+     "id": "ponyo-arsenal-daumenkino-2027",
+     "titel": {
+      "ja": "宮崎駿『崖の上のポニョ』子ども上映会（アルゼナール）",
+      "de": "Ponyo: Das große Abenteuer am Meer (Daumenkino im Arsenal)",
+      "en": "Ponyo on the Cliff by the Sea (Daumenkino at Arsenal)"
+     },
+     "start": "2027-01-02",
+     "ende": "2027-01-03",
+     "ort": "Berlin",
+     "url": "https://www.arsenal-berlin.de/kino/filmreihe/daumenkino/",
+     "details": [
+      {
+       "feld": "Quelle",
+       "alt": "https://www.arsenal-berlin.de/assets/Kino/PDFs/27-01_A5_arsenal_programm_Web.pdf",
+       "neu": "https://www.arsenal-berlin.de/kino/filmreihe/daumenkino/"
+      }
+     ]
+    },
+    {
+     "id": "anime-on-ice-2027",
+     "titel": {
+      "ja": "アニメ・オン・アイス 2027（ポツダム）",
+      "de": "Anime on Ice 2027",
+      "en": "Anime on Ice 2027"
+     },
+     "start": "2027-01-08",
+     "ende": "2027-01-10",
+     "ort": "Potsdam",
+     "url": "https://www.animeonice.de/",
+     "details": [
+      {
+       "feld": "Preis",
+       "alt": "Tageskarte VVK 12 bis 16 €, Abendkasse 15 bis 20 € (Eislauf extra)",
+       "neu": "Tageskarte VVK 12 bis 16 €, Abendkasse 15 bis 20 €; Eislauf 17 € mit Leihschuhen, 10 € mit eigenen"
+      }
+     ]
+    },
+    {
+     "id": "eko-film-nitaboh-2027",
+     "titel": {
+      "ja": "映画上映『NITABOH 仁太坊 津軽三味線始祖外聞』（恵光日本文化センター）",
+      "de": "Filmvorführung: Nitaboh, The Founder of Tsugaru Shamisen",
+      "en": "Film screening: Nitaboh, The Founder of Tsugaru Shamisen"
+     },
+     "start": "2027-01-19",
+     "ende": "2027-01-19",
+     "ort": "Düsseldorf",
+     "url": "https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "18 Uhr",
+       "neu": "18 bis 20:10 Uhr"
+      },
+      {
+       "feld": "Quelle",
+       "alt": "https://www.eko-haus.de/",
+       "neu": "https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/"
+      }
+     ]
+    }
+   ],
+   "neu": [
+    {
+     "id": "stille-gesten-sho-miyake-jki-2027",
+     "titel": {
+      "ja": "三宅唱監督特集「静かなしぐさ」（ケルン日本文化会館）",
+      "de": "Stille Gesten: Filmreihe zu Shô Miyake",
+      "en": "Stille Gesten: Shô Miyake film series"
+     },
+     "start": "2027-01-07",
+     "ende": "2027-03-04",
+     "ort": "Köln",
+     "url": "https://co.jpf.go.jp/veranstaltungen/kalender/stille-gesten/"
+    },
+    {
+     "id": "anime-genga-tenri-koeln-2027",
+     "titel": {
+      "ja": "アニメ原画展（天理日独文化工房、ケルン）",
+      "de": "Anime-Genga: Ausstellung mit Originalzeichnungen",
+      "en": "Anime Genga: exhibition of original drawings"
+     },
+     "start": "2027-01-22",
+     "ende": "2027-02-20",
+     "ort": "Köln",
+     "url": "https://www.tenri-kw.de/veranstaltungen/ausstellung-anime-genga/"
+    },
+    {
+     "id": "daruma-linoldruck-tenri-koeln-2027-01",
+     "titel": {
+      "ja": "だるまのリノカット版画ワークショップ（ケルン）",
+      "de": "Workshop Daruma: japanischer Linoldruck",
+      "en": "Daruma workshop: Japanese linocut printing"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-16",
+     "ort": "Köln",
+     "url": "https://www.tenri-kw.de/veranstaltungen/workshop-durama/"
+    },
+    {
+     "id": "teezeremonie-tenri-koeln-2027-01",
+     "titel": {
+      "ja": "裏千家の茶会 向井宗悦（ケルン）",
+      "de": "Teezeremonie der Urasenke-Schule mit Soetsu Mukai",
+      "en": "Urasenke tea ceremony with Soetsu Mukai"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-16",
+     "ort": "Köln",
+     "url": "https://www.tenri-kw.de/veranstaltungen/teezeremonie-soetsu-mukai-urasenke-schule-972-739/"
+    },
+    {
+     "id": "mini-anime-workshop-tenri-koeln-2027",
+     "titel": {
+      "ja": "ミニアニメ制作ワークショップ（ケルン）",
+      "de": "Workshop: Erschaffe Deinen eigenen Mini-Anime (Anneko Artworks)",
+      "en": "Workshop: create your own mini anime (Anneko Artworks)"
+     },
+     "start": "2027-01-23",
+     "ende": "2027-03-20",
+     "ort": "Köln",
+     "url": "https://www.tenri-kw.de/veranstaltungen/workshop-mini-anime/"
+    },
+    {
+     "id": "watoji-buchbinden-tenri-koeln-2027",
+     "titel": {
+      "ja": "和綴じ製本ワークショップ ペトラ・パッフェンホルツ（ケルン）",
+      "de": "Japanisches Buchbinden Watoji mit Petra Paffenholz",
+      "en": "Watoji Japanese bookbinding with Petra Paffenholz"
+     },
+     "start": "2027-01-23",
+     "ende": "2027-03-20",
+     "ort": "Köln",
+     "url": "https://www.tenri-kw.de/veranstaltungen/"
+    },
+    {
+     "id": "djg-berlin-futomaki-workshop-2027-01",
+     "titel": {
+      "ja": "太巻き寿司ボックスのワークショップ（ベルリン独日協会）",
+      "de": "Workshop Futomaki-Sushi-Box (DJG Berlin)",
+      "en": "Futomaki sushi box workshop (DJG Berlin)"
+     },
+     "start": "2027-01-30",
+     "ende": "2027-01-30",
+     "ort": "Berlin",
+     "url": "https://www.djg-berlin.de/veranstaltungen/"
+    },
+    {
+     "id": "djg-berlin-88-tempel-shikoku-2027-02",
+     "titel": {
+      "ja": "講演「四国八十八ヶ所お遍路」（ベルリン独日協会）",
+      "de": "Vortrag: Der 88-Tempel-Pilgerweg auf Shikoku",
+      "en": "Talk: The 88 Temple Pilgrimage on Shikoku"
+     },
+     "start": "2027-02-08",
+     "ende": "2027-02-08",
+     "ort": "Berlin",
+     "url": "https://www.djg-berlin.de/veranstaltungen/"
+    },
+    {
+     "id": "munichiwa-2027",
+     "titel": {
+      "ja": "Munichiwa! 日独（バイエルン）ビジネス交流会 2027",
+      "de": "Munichiwa! Japanese-Bavarian Business Dialogue 2027",
+      "en": "Munichiwa! Japanese-Bavarian Business Dialogue 2027"
+     },
+     "start": "2027-02-18",
+     "ende": "2027-12-09",
+     "ort": "München",
+     "url": "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/",
+     "aus_radar": true
+    },
+    {
+     "id": "wirtschaftstag-japan-2027",
+     "titel": {
+      "ja": "日独経済シンポジウム 2027（Wirtschaftstag Japan）",
+      "de": "Wirtschaftstag Japan 2027",
+      "en": "Wirtschaftstag Japan 2027 (Japan Business Day)"
+     },
+     "start": "2027-05-24",
+     "ende": "2027-05-24",
+     "ort": "Düsseldorf",
+     "url": "https://www.ihk.de/duesseldorf/aussenwirtschaft/auslandsmaerkte/japan/japan-veranstaltungen-4432638",
+     "aus_radar": true
+    },
+    {
+     "id": "animotion-all-you-need-is-kill-frankfurt-2027",
+     "titel": {
+      "ja": "アニモーション：『All You Need Is Kill』上映（フランクフルト）",
+      "de": "Animotion: All You Need Is Kill in Frankfurt",
+      "en": "Animotion: All You Need Is Kill in Frankfurt"
+     },
+     "start": "2027-01-24",
+     "ende": "2027-01-24",
+     "ort": "Frankfurt am Main",
+     "url": "https://www.arthouse-kinos.de/besonderes-events/unsere-filmreihen/animotion/"
+    },
+    {
+     "id": "witch-holy-night-remscheid-2027",
+     "titel": {
+      "ja": "アニメナイト2027『魔法使いの夜』（レムシャイト）",
+      "de": "Anime Nights 2027: Witch on the Holy Night (CineStar Remscheid)",
+      "en": "Anime Nights 2027: Witch on the Holy Night (CineStar Remscheid)"
+     },
+     "start": "2027-01-26",
+     "ende": "2027-01-26",
+     "ort": "Remscheid",
+     "url": "https://www.cinestar.de/kino-remscheid/veranstaltung-witch-on-the-holy-night-anime-nights-2027"
+    }
+   ],
+   "radar": {
+    "neu": 1,
+    "weg": 2
+   }
+  },
+  {
+   "zeit": "2026-12-22T00:59",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Karte: Nur Berlin und Schriftzug Berlin öffnen direkt die Berlin-Karte"
+   ]
+  },
+  {
+   "zeit": "2026-12-17T00:09",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Englisch: Reiter English, alle Texte mit en, validate.py verlangt en"
+   ]
+  },
+  {
+   "zeit": "2026-12-16T23:59",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Seite: Karte nach UX-Review umgebaut (Terminliste neben der Karte, Berlin als Zoom, Tooltips, Handy-Blatt)"
+   ]
+  },
+  {
+   "zeit": "2026-12-16T23:48",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Seite: Karte (地図), lokale Schriften, Farben und Rechtslinks der Live-Seite in die Vorlage übernommen"
+   ]
+  },
+  {
+   "zeit": "2026-12-14T10:13",
+   "wer": "Agent",
+   "grund": "KOYOMI KW 51: 23 neue Events, Offene Punkte geklärt, Waseda-Tour komplett, Kaihō und Frühlingsfest Augsburg bestätigt",
+   "geaendert": [
+    {
+     "id": "nizo-yamamoto",
+     "titel": {
+      "ja": "山本二三展：アニメ背景美術の巨匠",
+      "de": "Nizo Yamamoto: Meister der Anime-Szenografie"
+     },
+     "start": "2026-10-03",
+     "ende": "2027-01-10",
+     "ort": "Berlin",
+     "url": "https://www.museumsportal-berlin.de/de/ausstellungen/nizo-yamamoto-meister-der-anime-szenografie/",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "Mo bis Fr 14 bis 19 Uhr, Sa und So 13 bis 17 Uhr",
+       "neu": "Mo bis Fr 14 bis 19 Uhr, Sa und So 13 bis 17 Uhr (24., 25., 31.12. und 1.1. geschlossen)"
+      }
+     ]
+    },
+    {
+     "id": "mao-fujita-wiesloch-2026",
+     "titel": {
+      "ja": "藤田真央 ピアノ・リサイタル（ヴィースロッホ）",
+      "de": "Mao Fujita: Klavierabend in Wiesloch"
+     },
+     "start": "2026-12-20",
+     "ende": "2026-12-20",
+     "ort": "Wiesloch",
+     "url": "https://maofujita.com/concert/2026/06/02/5151/",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "19 Uhr",
+       "neu": "19 Uhr (Einlass 18 Uhr)"
+      },
+      {
+       "feld": "Preis",
+       "alt": "",
+       "neu": "ab 26 € (inkl. Gebühren)"
+      }
+     ]
+    },
+    {
+     "id": "kyohei-sorita-essen-2026",
+     "titel": {
+      "ja": "反田恭平 × ユンゲ・ドイチェ・フィル ジルベスター・コンサート（エッセン）",
+      "de": "Silvesterkonzert Beethoven-Gala mit Kyohei Sorita und der Jungen Deutschen Philharmonie (Essen)"
+     },
+     "start": "2026-12-31",
+     "ende": "2026-12-31",
+     "ort": "Essen",
+     "url": "https://www.theater-essen.de/programm/a-z/silvesterkonzertbeethoven-gala-141984/",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "18 Uhr (Künstlerseite: 20 Uhr)",
+       "neu": "20 Uhr"
+      },
+      {
+       "feld": "Preis",
+       "alt": "25 bis 85 €",
+       "neu": "25 bis 75 €"
+      }
+     ]
+    },
+    {
+     "id": "okada-volksbuehne-2027",
+     "titel": {
+      "ja": "岡田利規 新作（フォルクスビューネ）",
+      "de": "Neue Produktion von Toshiki Okada an der Volksbühne"
+     },
+     "start": "2027-02-01",
+     "ende": "2027-02-28",
+     "ort": "Berlin",
+     "url": "https://volksbuehne-berlin.de/en/productions/eine-inszenierung-von-toshiki-okada/",
+     "details": [
+      {
+       "feld": "Quelle",
+       "alt": "https://www.berlinerfestspiele.de/en/programm/2026/focus-japan",
+       "neu": "https://volksbuehne-berlin.de/en/productions/eine-inszenierung-von-toshiki-okada/"
+      }
+     ]
+    },
+    {
+     "id": "hayato-sumino-ndr-elbphilharmonie-2027",
+     "titel": {
+      "ja": "角野隼斗×NDRエルプフィルハーモニー管弦楽団（アラン・ギルバート指揮）",
+      "de": "Hayato Sumino mit dem NDR Elbphilharmonie Orchester unter Alan Gilbert"
+     },
+     "start": "2027-02-11",
+     "ende": "2027-02-12",
+     "ort": "Hamburg",
+     "url": "https://www.elbphilharmonie.de/en/whats-on/ndr-elbphilharmonie-orchestra-hayato-sumino-alan-gilbert/27845",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "jeweils 20 Uhr (Einführung 19 Uhr)",
+       "neu": "20 Uhr"
+      },
+      {
+       "feld": "Preis",
+       "alt": "15 bis 98 € (ausverkauft, Restkarten gelegentlich an der Abendkasse)",
+       "neu": "15 bis 98 €"
+      }
+     ]
+    },
+    {
+     "id": "djg-dresden-ikebana-workshop-2027-04",
+     "titel": {
+      "ja": "ドレスデン独日協会 生け花ワークショップ（春）",
+      "de": "Ikebana-Workshop der DJG Dresden (Frühjahr)"
+     },
+     "start": "2027-04-10",
+     "ende": "2027-04-10",
+     "ort": "Dresden",
+     "url": "https://djg-dresden.de/event/ikebana-workshop-6/",
+     "details": [
+      {
+       "feld": "Adresse",
+       "alt": "Oskarstraße 1, 01219 Dresden",
+       "neu": "Oskarstr. 1, 01219 Dresden"
+      },
+      {
+       "feld": "Preis",
+       "alt": "80 € (Mitglieder 65 €, inkl. Pflanzenmaterial)",
+       "neu": "80 € inkl. Pflanzenmaterial, Mitglieder 65 €"
+      }
+     ]
+    },
+    {
+     "id": "attack-on-titan-symphony-berlin-2027",
+     "titel": {
+      "ja": "進撃の巨人 Symphony from Paradis 公式オーケストラコンサート（ベルリン）",
+      "de": "Attack on Titan: Symphony from Paradis, The Official Orchestra Concert (Berlin)"
+     },
+     "start": "2027-05-26",
+     "ende": "2027-05-27",
+     "ort": "Berlin",
+     "url": "https://www.visitberlin.de/de/event/attack-titan-symphony-paradis-official-orchestra-concert",
+     "details": [
+      {
+       "feld": "Preis",
+       "alt": "",
+       "neu": "ab 52 €"
+      }
+     ]
+    }
+   ],
+   "neu": [
+    {
+     "id": "koki-nakano-berlin-2027",
+     "titel": {
+      "ja": "中野公揮 ライブツアー「Alter Day」ベルリン公演",
+      "de": "Koki Nakano: Alter Day Tour (Colosseum Berlin)"
+     },
+     "start": "2027-02-27",
+     "ende": "2027-02-27",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/tickets/konzerte/koki-nakano-praesentiert-von-radioeins/2027-02-27-koki-nakano-31eefa5b-ac95-4761-bd63-7a8b84e0949f/"
+    },
+    {
+     "id": "junyan-chen-boulez-2027",
+     "titel": {
+      "ja": "ジュンヤン・チェン ピアノ・リサイタル（田中カレンのエチュードほか）",
+      "de": "Junyan Chen: Klavierwerke von Chin, Corea, Tanaka und Rachmaninow"
+     },
+     "start": "2027-04-21",
+     "ende": "2027-04-21",
+     "ort": "Berlin",
+     "url": "https://www.boulezsaal.de/en/event/junyan-chen-769759"
+    },
+    {
+     "id": "spirit-of-nippon-sinsheim",
+     "titel": {
+      "ja": "特別展「The Spirit of Nippon」日本の自動車文化（ジンスハイム技術博物館）",
+      "de": "The Spirit of Nippon: Japanische Automobilkultur im Technik Museum Sinsheim"
+     },
+     "start": "2026-10-24",
+     "ende": "2028-09-10",
+     "ort": "Sinsheim",
+     "url": "https://www.japan.travel/de/de/news/the-spirit-of-nippon-neue-sonderausstellung-des-technik-museum-sinsheim-zeigt-die-vielfalt-japanischer-automobilkultur/"
+    },
+    {
+     "id": "waseda-symphony-braunschweig-2027",
+     "titel": {
+      "ja": "早稲田大学交響楽団 ヨーロッパ公演（林英哲、英哲風雲の会）ブラウンシュヴァイク",
+      "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Braunschweig)"
+     },
+     "start": "2027-03-12",
+     "ende": "2027-03-12",
+     "ort": "Braunschweig",
+     "url": "https://staatstheater-braunschweig.de/produktion/4-meisterkonzert-2627"
+    },
+    {
+     "id": "waseda-symphony-wiesbaden-2027",
+     "titel": {
+      "ja": "早稲田大学交響楽団 ヨーロッパ公演（林英哲、英哲風雲の会）ヴィースバーデン",
+      "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Wiesbaden)"
+     },
+     "start": "2027-03-13",
+     "ende": "2027-03-13",
+     "ort": "Wiesbaden",
+     "url": "https://www.wiesbaden.de/en/kultur/kultur-erleben/musik/meisterkonzerte"
+    },
+    {
+     "id": "waseda-symphony-frankfurt-2027",
+     "titel": {
+      "ja": "早稲田大学交響楽団 ヨーロッパ公演（林英哲、英哲風雲の会）フランクフルト",
+      "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Frankfurt am Main)"
+     },
+     "start": "2027-03-15",
+     "ende": "2027-03-15",
+     "ort": "Frankfurt am Main",
+     "url": "https://www.alteoper.de/de/programm/waseda-symphony-orchestra-tokyo/19011"
+    },
+    {
+     "id": "waseda-symphony-stuttgart-2027",
+     "titel": {
+      "ja": "早稲田大学交響楽団 ヨーロッパ公演（林英哲、英哲風雲の会）シュトゥットガルト",
+      "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Stuttgart)"
+     },
+     "start": "2027-03-04",
+     "ende": "2027-03-04",
+     "ort": "Stuttgart",
+     "url": "https://www.stuttgart-tourist.de/en/e-wasedy-symphony-orchestra-tokyo"
+    },
+    {
+     "id": "hayato-sumino-wiesbaden-2027",
+     "titel": {
+      "ja": "角野隼斗＆ヴュルテンベルク室内管弦楽団「Bach and Beyond」（ヴィースバーデン）",
+      "de": "Hayato Sumino und das Württembergische Kammerorchester Heilbronn: Bach and Beyond (Wiesbaden)"
+     },
+     "start": "2027-05-26",
+     "ende": "2027-05-26",
+     "ort": "Wiesbaden",
+     "url": "https://www.wiesbaden.de/en/kultur/kultur-erleben/musik/meisterkonzerte"
+    },
+    {
+     "id": "djg-augsburg-shinnenkai-2027",
+     "titel": {
+      "ja": "アウクスブルク・シュヴァーベン独日協会 新年会2027",
+      "de": "Shinnenkai 2027 der DJG in Augsburg und Schwaben"
+     },
+     "start": "2027-01-19",
+     "ende": "2027-01-19",
+     "ort": "Stadtbergen",
+     "url": "https://www.djg-augsburg.de/shinnenkai/"
+    },
+    {
+     "id": "dsk-cup-go-muelheim-2026",
+     "titel": {
+      "ja": "第4回DSKカップ 囲碁大会（ミュールハイム・アン・デア・ルール）",
+      "de": "4. DSK Cup 2026: Go-Turnier in Mülheim an der Ruhr"
+     },
+     "start": "2026-12-19",
+     "ende": "2026-12-19",
+     "ort": "Mülheim an der Ruhr",
+     "url": "https://www.solarsiedlung.org/dsk/Ausschreibung/Ausschreibung_en/ausschreibung_en.html"
+    },
+    {
+     "id": "fruehlingsfest-augsburg-2027",
+     "titel": {
+      "ja": "第20回 日本の春祭り（アウクスブルク植物園）",
+      "de": "20. Japanisches Frühlingsfest im Botanischen Garten Augsburg"
+     },
+     "start": "2027-05-09",
+     "ende": "2027-05-09",
+     "ort": "Augsburg",
+     "url": "https://www.djg-augsburg.de/events/japanisches-fruehlingsfest-2027/"
+    },
+    {
+     "id": "kaiho-lenbachhaus-2027-ausstellung",
+     "titel": {
+      "ja": "解放：1945年以降の日本の女性アーティスト（レンバッハハウス）",
+      "de": "Kaihō. Japanische Künstlerinnen nach 1945"
+     },
+     "start": "2027-03-20",
+     "ende": "2027-09-05",
+     "ort": "München",
+     "url": "https://www.e-flux.com/announcements/6783909/kaih-japanese-women-artists-after-1945"
+    },
+    {
+     "id": "jlpt-berlin-2027-07",
+     "titel": {
+      "ja": "日本語能力試験 JLPT（2027年7月・ベルリン）",
+      "de": "Japanisch-Sprachtest JLPT (Juli 2027)"
+     },
+     "start": "2027-07-04",
+     "ende": "2027-07-04",
+     "ort": "Berlin",
+     "url": "https://jdzb.de/de/Japanischkurse/japanisch-sprachpruefung-jlpt"
+    },
+    {
+     "id": "jlpt-berlin-2027-12",
+     "titel": {
+      "ja": "日本語能力試験 JLPT（2027年12月・ベルリン）",
+      "de": "Japanisch-Sprachtest JLPT (Dezember 2027)"
+     },
+     "start": "2027-12-05",
+     "ende": "2027-12-05",
+     "ort": "Berlin",
+     "url": "https://jdzb.de/de/Japanischkurse/japanisch-sprachpruefung-jlpt"
+    },
+    {
+     "id": "ongaku-matsuri-2027-01",
+     "titel": {
+      "ja": "Ongaku Matsuri（音楽祭り）：アニメディスコ付きJミュージック・イベント",
+      "de": "Ongaku Matsuri: J-Music-Event mit Anime-Disco"
+     },
+     "start": "2027-01-23",
+     "ende": "2027-01-23",
+     "ort": "Berlin",
+     "url": "https://ongakumatsuri.de/"
+    },
+    {
+     "id": "jcc-kalligrafie-weihnachten-2026",
+     "titel": {
+      "ja": "ジャパニーズ・カルチャー・クラブ：クリスマス特別書道ワークショップ",
+      "de": "Japanese Culture Club: Calligraphy Christmas Special"
+     },
+     "start": "2026-12-19",
+     "ende": "2026-12-19",
+     "ort": "Berlin",
+     "url": "https://meetup.com/de-DE/meetup-group-pyGrxiTS"
+    },
+    {
+     "id": "tokyo-pavillon-e-world-2027",
+     "titel": {
+      "ja": "E-world energy & water 2027 東京パビリオン",
+      "de": "Tokio-Pavillon auf der E-world energy & water 2027"
+     },
+     "start": "2027-02-16",
+     "ende": "2027-02-18",
+     "ort": "Essen",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/06/2026060212"
+    },
+    {
+     "id": "japan-saga-of-a-nation-leverkusen-2027",
+     "titel": {
+      "ja": "語りと箏で綴る日本の歴史「JAPAN: The Saga of a Nation」（レバークーゼン公演）",
+      "de": "JAPAN: The Saga of a Nation (Leverkusen)"
+     },
+     "start": "2027-01-02",
+     "ende": "2027-01-02",
+     "ort": "Leverkusen",
+     "url": "https://www.dreamlight-labs.com/en/concert/6af456714e89d747df6785ce"
+    },
+    {
+     "id": "japan-saga-of-a-nation-saarbruecken-2027",
+     "titel": {
+      "ja": "語りと箏で綴る日本の歴史「JAPAN: The Saga of a Nation」（ザールブリュッケン公演）",
+      "de": "JAPAN: The Saga of a Nation (Saarbrücken)"
+     },
+     "start": "2027-02-13",
+     "ende": "2027-02-13",
+     "ort": "Saarbrücken",
+     "url": "https://www.dreamlight-labs.com/en/concert/6a04a9e73a6a78fce13b1b5e"
+    },
+    {
+     "id": "japan-saga-of-a-nation-muenchen-2027",
+     "titel": {
+      "ja": "語りと箏で綴る日本の歴史「JAPAN: The Saga of a Nation」（ミュンヘン公演）",
+      "de": "JAPAN: The Saga of a Nation (München)"
+     },
+     "start": "2027-05-09",
+     "ende": "2027-05-09",
+     "ort": "München",
+     "url": "https://www.dreamlight-labs.com/en/concert/6ae48c5503cd227578f1b1cf"
+    },
+    {
+     "id": "anime-legends-concert-tour-2027",
+     "titel": {
+      "ja": "アニメ・レジェンズ・コンサート（Tribute to Anime）ドイツツアー 2026/27",
+      "de": "ANIME LEGENDS CONCERT (Tribute to Anime): Deutschland-Tour 2026/2027"
+     },
+     "start": "2026-12-19",
+     "ende": "2027-12-03",
+     "ort": "Deutschlandweit",
+     "url": "https://www.dreamlight-labs.com/en/concerts/67f7b2195ec94c2e5681ab86"
+    },
+    {
+     "id": "anime-legends-concert-berlin-2027",
+     "titel": {
+      "ja": "アニメ・レジェンズ・コンサート ベルリン公演",
+      "de": "ANIME LEGENDS CONCERT (Tribute to Anime) in Berlin"
+     },
+     "start": "2027-06-12",
+     "ende": "2027-06-12",
+     "ort": "Berlin",
+     "url": "https://www.dreamlight-labs.com/en/concerts/67f7b2195ec94c2e5681ab86"
+    },
+    {
+     "id": "animesy-hamburg-2027",
+     "titel": {
+      "ja": "ジ・アニメシー アニメ・シンフォニー・オーケストラ（ハンブルク公演）",
+      "de": "The Animesy: The Anime Symphony Orchestra in Hamburg"
+     },
+     "start": "2027-01-23",
+     "ende": "2027-01-23",
+     "ort": "Hamburg",
+     "url": "https://www.elbphilharmonie.de/en/whats-on/the-animesy-orchester/28872"
+    }
+   ],
+   "radar": {
+    "neu": 13,
+    "weg": 3
+   }
+  },
+  {
+   "zeit": "2026-12-13T13:44",
+   "wer": "Agent",
+   "grund": "KOYOMI KW 51: Sonderlauf TOP-Fassung, 37 neue Events, alle Quellen geprüft",
+   "neu": [
+    {
+     "id": "djg-bayern-nomikai-2026-27",
+     "titel": {
+      "ja": "独日協会バイエルン 飲み会（定例スタムティッシュ）",
+      "de": "Nomikai: DJG-Stammtisch in München"
+     },
+     "start": "2026-12-16",
+     "ende": "2027-02-24",
+     "ort": "München",
+     "url": "https://djg-muenchen.de/collections/veranstaltungen"
+    },
+    {
+     "id": "lilly-lulay-artificial-archives-muenchen",
+     "titel": {
+      "ja": "リリー・ルライ「Artificial Archives」手彩色写真からAI生成画像へ",
+      "de": "Lilly Lulay: Artificial Archives. Von handkolorierten Fotografien zu KI-generierten Bildern"
+     },
+     "start": "2027-01-08",
+     "ende": "2027-02-07",
+     "ort": "München",
+     "url": "https://www.hausderkunst.de/eintauchen/lilly-lulay"
+    },
+    {
+     "id": "japanische-filmreihe-muenchen-2027",
+     "titel": {
+      "ja": "日本映画シリーズ2027（ミュンヘン）",
+      "de": "Japanische Filmreihe 2027 in München"
+     },
+     "start": "2027-01-15",
+     "ende": "2027-11-12",
+     "ort": "München",
+     "url": "https://www.muenchenticket.de/event/japanische-filmreihe-2027-40587",
+     "aus_radar": true
+    },
+    {
+     "id": "kotaro-fukuma-bremen-2027",
+     "titel": {
+      "ja": "福間洸太朗ピアノ・リサイタル「opus 22」（ブレーメン、ゼンデザール）",
+      "de": "Auf schwarzen und weißen Tasten III: Kotaro Fukuma, opus 22"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-16",
+     "ort": "Bremen",
+     "url": "https://sendesaal-bremen.de/konzerte/swt3-kotaro-fukuma/"
+    },
+    {
+     "id": "open-berlin-youth-cup-2027",
+     "titel": {
+      "ja": "オープン・ベルリン・ユースカップ 2027（剣道）",
+      "de": "Open Berlin Youth Cup 2027 (Kendo)"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-16",
+     "ort": "Berlin",
+     "url": "https://dkenb.de/events/event/open-berlin-youth-cup-2027/",
+     "aus_radar": true
+    },
+    {
+     "id": "musik-von-studio-ghibli-kunstpalast-2027",
+     "titel": {
+      "ja": "スタジオジブリの音楽 コンサート（デュッセルドルフ、クンストパラスト）",
+      "de": "Musik von Studio Ghibli: Konzert im Robert-Schumann-Saal"
+     },
+     "start": "2027-01-22",
+     "ende": "2027-01-22",
+     "ort": "Düsseldorf",
+     "url": "https://www.visitduesseldorf.de/en/calendar-of-events/the-music-of-studio-ghibli-df17b2f052"
+    },
+    {
+     "id": "chisaii-hamburg-2027",
+     "titel": {
+      "ja": "チサイ・アニメ・ファンミーティング 2027（ハンブルク）",
+      "de": "Chisaii Anime Fantreffen Hamburg 2027"
+     },
+     "start": "2027-01-23",
+     "ende": "2027-11-20",
+     "ort": "Hamburg",
+     "url": "https://www.chisaii.de?section=infos"
+    },
+    {
+     "id": "sound-of-epic-anime-muenchen-2027",
+     "titel": {
+      "ja": "ザ・サウンド・オブ・エピック・アニメ（ミュンヘン）",
+      "de": "The Sound of Epic Anime (München)"
+     },
+     "start": "2027-01-23",
+     "ende": "2027-01-23",
+     "ort": "München",
+     "url": "https://www.gasteig.de/en/events/the-sound-of-epic-anime-2/"
+    },
+    {
+     "id": "chakai-boki-an-2027",
+     "titel": {
+      "ja": "茶会：フンボルト・フォーラムの茶室「忘機庵」（2027年）",
+      "de": "Chakai: Japanische Teezusammenkunft im Teehaus Bōki-an (2027)"
+     },
+     "start": "2027-01-24",
+     "ende": "2027-04-11",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/tickets/bildung-vortraege/chakai-japanische-teezusammenkunft-im-teehaus-bki-an-nehmen-sie-an-einer-traditionellen-japanischen-teezeremonie-mit-verkostung-teil-bcbd0074-6609-4388-b4e2-9e1e85d7cf0d/"
+    },
+    {
+     "id": "yuko-araki-ctm-2027",
+     "titel": {
+      "ja": "荒木優子 ライブ（CTMフェスティバル2027「Otherworlding」、ベルグハイン）",
+      "de": "Yuko Araki live bei CTM 2027: Otherworlding (Berghain)"
+     },
+     "start": "2027-01-27",
+     "ende": "2027-01-27",
+     "ort": "Berlin",
+     "url": "https://www.berghain.berlin/en/event/82221/"
+    },
+    {
+     "id": "raku-x-wols-muenchen-2027",
+     "titel": {
+      "ja": "楽×ヴォルス「具体的なものは二次的である」",
+      "de": "Raku X Wols: Les choses concrètes sont secondaires"
+     },
+     "start": "2027-01-29",
+     "ende": "2027-05-23",
+     "ort": "München",
+     "url": "https://www.pinakothek-der-moderne.de/en/exhibitions/raku-x-wols/"
+    },
+    {
+     "id": "mio-okido-memoria-urbis-2027",
+     "titel": {
+      "ja": "大木戸澪「memoria urbis（都市の記憶）」展（シュパンダウ要塞ZAK）",
+      "de": "Mio Okido: memoria urbis"
+     },
+     "start": "2027-01-30",
+     "ende": "2027-04-25",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/en/tickets/exhibitions/mio-okido-memoria-urbis-d4b32f6b-5f18-4d7e-987f-744dfe83beda/"
+    },
+    {
+     "id": "divine-kaseki-eda-dock11-2027",
+     "titel": {
+      "ja": "笠井ゆう子＆江田恵「DIVINE」（ドック11）",
+      "de": "Yuko Kaseki und Megumi Eda: DIVINE"
+     },
+     "start": "2027-02-04",
+     "ende": "2027-02-07",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/en/tickets/dance/divine/2027-02-04-divine-7c04be07-4f16-4908-9311-458fbbfd5189/"
+    },
+    {
+     "id": "rei-nakamura-eclat-stuttgart-2027",
+     "titel": {
+      "ja": "中村玲（ピアノ）×SWR交響楽団：ECLAT音楽祭 オーケストラ演奏会",
+      "de": "ECLAT 2027: SWR JetztMusik Orchesterkonzert mit Rei Nakamura (Klavier)"
+     },
+     "start": "2027-02-05",
+     "ende": "2027-02-05",
+     "ort": "Stuttgart",
+     "url": "https://www.eclat.org/programm/"
+    },
+    {
+     "id": "sachiko-furuhata-berlin-2027",
+     "titel": {
+      "ja": "古畑祥子 ピアノ・リサイタル「ショパン・ピアノ」（ベルリン）",
+      "de": "Sachiko Furuhata: Klavierabend Chopin Piano"
+     },
+     "start": "2027-02-06",
+     "ende": "2027-02-06",
+     "ort": "Berlin",
+     "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57433/"
+    },
+    {
+     "id": "marske-japan-multivision-luebeck-2027",
+     "titel": {
+      "ja": "マルチビジョン・ショー「日本 日出ずる国へ」（リューベック）",
+      "de": "Japan: Im Land der aufgehenden Sonne, Multivisionsshow von Roland Marske (Lübeck)"
+     },
+     "start": "2027-02-07",
+     "ende": "2027-02-07",
+     "ort": "Lübeck",
+     "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/japan-im-land-der-aufgehenden-sonne-1/"
+    },
+    {
+     "id": "rei-nakamura-elbphilharmonie-visions-2027",
+     "titel": {
+      "ja": "中村玲（ピアノ）×SWR交響楽団：エルプフィルハーモニー「ヴィジョンズ」音楽祭",
+      "de": "SWR Symphonieorchester mit Rei Nakamura bei Elbphilharmonie Visions"
+     },
+     "start": "2027-02-07",
+     "ende": "2027-02-07",
+     "ort": "Hamburg",
+     "url": "https://www.elbphilharmonie.de/en/whats-on/swr-symphonieorchester-rei-nakamura-bas-wiegers/28172"
+    },
+    {
+     "id": "hayato-sumino-ndr-elbphilharmonie-2027",
+     "titel": {
+      "ja": "角野隼斗×NDRエルプフィルハーモニー管弦楽団（アラン・ギルバート指揮）",
+      "de": "Hayato Sumino mit dem NDR Elbphilharmonie Orchester unter Alan Gilbert"
+     },
+     "start": "2027-02-11",
+     "ende": "2027-02-12",
+     "ort": "Hamburg",
+     "url": "https://www.elbphilharmonie.de/en/whats-on/ndr-elbphilharmonie-orchestra-hayato-sumino-alan-gilbert/27845"
+    },
+    {
+     "id": "jki-odori-2027",
+     "titel": {
+      "ja": "文化講座「踊り」（ケルン日本文化会館）",
+      "de": "Kulturkurs Odori: Japanische Tänze im Japanischen Kulturinstitut Köln"
+     },
+     "start": "2027-02-20",
+     "ende": "2027-02-20",
+     "ort": "Köln",
+     "url": "https://co.jpf.go.jp/veranstaltungen/kalender/odori-2027/"
+    },
+    {
+     "id": "coda-nilo-muenchen-2027",
+     "titel": {
+      "ja": "Coda（小田和奏）× NILO アコースティック・シティポップ＆アニソン・ナイト（ミュンヘン）",
+      "de": "Kazuso Oda alias Coda feat. NILO: Acoustic City Pop & Anime Songs"
+     },
+     "start": "2027-02-23",
+     "ende": "2027-02-23",
+     "ort": "München",
+     "url": "https://www.tickettailor.com/events/officenilo/2500794"
+    },
+    {
+     "id": "lesung-sanner-hannover-2027",
+     "titel": {
+      "ja": "アンナ・カタリーナ・ザンナー朗読会「俳句の芸術」（ハノーファー）",
+      "de": "Lesung mit Anna Katharina Sanner: Die Kunst der Haikus"
+     },
+     "start": "2027-02-23",
+     "ende": "2027-02-23",
+     "ort": "Hannover",
+     "url": "https://www.hannover.de/Veranstaltungskalender/Lesungen-Vortr%C3%A4ge/Lesung-mit-Anna-Katharina-Sanner-Die-Kunst-der-Haikus"
+    },
+    {
+     "id": "chanoyu-humboldt-forum-2027",
+     "titel": {
+      "ja": "茶の湯：日本の茶道を見学（フンボルト・フォーラム、2027年）",
+      "de": "Chanoyu: Der Japanische Teeweg (Humboldt Forum, 2027)"
+     },
+     "start": "2027-02-28",
+     "ende": "2027-05-23",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/tickets/vermischtes/chanoyu-der-japanische-teeweg-erhalten-sie-einblicke-in-traditionelle-japanische-teezusammenkuenfte-7f481ff8-cb4f-4809-ba7b-232cbd821d9c/"
+    },
+    {
+     "id": "waseda-symphony-koeln-2027",
+     "titel": {
+      "ja": "早稲田大学交響楽団と林英哲・風雲の会 ドイツ公演（ケルン）",
+      "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Köln)"
+     },
+     "start": "2027-03-07",
+     "ende": "2027-03-07",
+     "ort": "Köln",
+     "url": "https://www.koelner-philharmonie.de/en/events/sieben-samurai/9137"
+    },
+    {
+     "id": "waseda-symphony-muenchen-2027",
+     "titel": {
+      "ja": "早稲田大学交響楽団と林英哲・風雲の会 ドイツ公演（ミュンヘン）",
+      "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (München)"
+     },
+     "start": "2027-03-08",
+     "ende": "2027-03-08",
+     "ort": "München",
+     "url": "https://www.gasteig.de/en/events/waseda-symphony-orchestra-tokyo/"
+    },
+    {
+     "id": "jupiter-muenchen-2027",
+     "titel": {
+      "ja": "Jupiter ヨーロッパツアー「Pantheon Tour」ミュンヘン公演",
+      "de": "Jupiter: Pantheon Tour 2027 in München"
+     },
+     "start": "2027-03-09",
+     "ende": "2027-03-09",
+     "ort": "München",
+     "url": "https://pretix.eu/vkbeats/jupiter-2/"
+    },
+    {
+     "id": "waseda-symphony-berlin-2027",
+     "titel": {
+      "ja": "早稲田大学交響楽団と林英哲・風雲の会 ドイツ公演（ベルリン）",
+      "de": "Waseda Symphony Orchestra Tokyo mit Eitetsu Hayashi und Eitetsu Fu-un no Kai (Berlin)"
+     },
+     "start": "2027-03-09",
+     "ende": "2027-03-09",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/en/tickets/classical-music/waseda-symphony-orchestra-tokyo-7c1f41aa-e1c2-436f-b8c0-377bf4d642b6/"
+    },
+    {
+     "id": "animesy-berlin-2027",
+     "titel": {
+      "ja": "The Animesy コンサート：ベスト・アニソン（ベルリン・フィルハーモニー）",
+      "de": "The Animesy im Konzert: Die besten Anime-Songs"
+     },
+     "start": "2027-03-10",
+     "ende": "2027-03-10",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/tickets/konzerte/the-animesy/2027-03-10-the-animesy-im-konzert-die-besten-anime-songs-30dc501b-dcef-4606-994a-5d26d4d87bf6/"
+    },
+    {
+     "id": "groitzsch-shogi-open-2027",
+     "titel": {
+      "ja": "グロイチュ将棋オープン2027",
+      "de": "Groitzsch Shogi Open 2027"
+     },
+     "start": "2027-03-13",
+     "ende": "2027-03-14",
+     "ort": "Groitzsch",
+     "url": "https://shogideutschland.de/Turniere/Groitzsch_2027AEN.html"
+    },
+    {
+     "id": "jki-japanisch-fuer-die-reise-2027",
+     "titel": {
+      "ja": "テーマ講座「旅行のための日本語」（ケルン日本文化会館）",
+      "de": "Themenkurs Japanisch für die Reise im Japanischen Kulturinstitut Köln"
+     },
+     "start": "2027-03-13",
+     "ende": "2027-03-13",
+     "ort": "Köln",
+     "url": "https://co.jpf.go.jp/veranstaltungen/kalender/japanisch-fuer-die-reise-2027/"
+    },
+    {
+     "id": "djg-dresden-ikebana-workshop-2027-04",
+     "titel": {
+      "ja": "ドレスデン独日協会 生け花ワークショップ（春）",
+      "de": "Ikebana-Workshop der DJG Dresden (Frühjahr)"
+     },
+     "start": "2027-04-10",
+     "ende": "2027-04-10",
+     "ort": "Dresden",
+     "url": "https://djg-dresden.de/event/ikebana-workshop-6/"
+    },
+    {
+     "id": "hagane-berlin-2027",
+     "titel": {
+      "ja": "HAGANE ヨーロッパツアー「Through The Night」ベルリン公演",
+      "de": "HAGANE: Through The Night European Tour (Berlin)"
+     },
+     "start": "2027-04-13",
+     "ende": "2027-04-13",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/en/tickets/rock-pop/hagane-through-the-night-european-tour-part-1-1e743abc-908c-41ee-8dd8-cf7353ae2413/"
+    },
+    {
+     "id": "uchida-dudamel-berliner-philharmoniker-2027",
+     "titel": {
+      "ja": "内田光子＆ドゥダメル指揮 ベルリン・フィル：ベートーヴェン ピアノ協奏曲第2番",
+      "de": "Gustavo Dudamel und Mitsuko Uchida mit den Berliner Philharmonikern"
+     },
+     "start": "2027-04-22",
+     "ende": "2027-04-24",
+     "ort": "Berlin",
+     "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57147/"
+    },
+    {
+     "id": "berliner-symphoniker-sumino-takemitsu-2027",
+     "titel": {
+      "ja": "ベルリン交響楽団「アルファ＆オメガ」：武満徹《弦楽のためのレクイエム》とベートーヴェン《皇帝》（ピアノ：ミライ・スミノ）",
+      "de": "Berliner Symphoniker: Alpha & Omega mit Takemitsus Requiem und Mirai Sumino (Klavier)"
+     },
+     "start": "2027-05-16",
+     "ende": "2027-05-16",
+     "ort": "Berlin",
+     "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57389/"
+    },
+    {
+     "id": "attack-on-titan-symphony-berlin-2027",
+     "titel": {
+      "ja": "進撃の巨人 Symphony from Paradis 公式オーケストラコンサート（ベルリン）",
+      "de": "Attack on Titan: Symphony from Paradis, The Official Orchestra Concert (Berlin)"
+     },
+     "start": "2027-05-26",
+     "ende": "2027-05-27",
+     "ort": "Berlin",
+     "url": "https://www.visitberlin.de/de/event/attack-titan-symphony-paradis-official-orchestra-concert"
+    },
+    {
+     "id": "kroenchen-con-2027",
+     "titel": {
+      "ja": "クレーンヒェン・コン 2027（ジーゲン）",
+      "de": "Krönchen Convention 2027 (Siegen)"
+     },
+     "start": "2027-07-24",
+     "ende": "2027-07-25",
+     "ort": "Siegen",
+     "url": "https://www.kroenchen-con.de/"
+    },
+    {
+     "id": "hikari-2027",
+     "titel": {
+      "ja": "夏ひかり ジャパン・フェスティバル・ベルリン 2027",
+      "de": "NATSU HIKARI Japan Festival Berlin 2027"
+     },
+     "start": "2027-08-07",
+     "ende": "2027-08-08",
+     "ort": "Berlin",
+     "url": "https://www.dreamlight-labs.com/en/festival/hikari-japan-festival",
+     "aus_radar": true
+    },
+    {
+     "id": "zelda-40th-concert-frankfurt-2027",
+     "titel": {
+      "ja": "ゼルダの伝説 40周年記念コンサート（フランクフルト）",
+      "de": "The Legend of Zelda 40th Anniversary Concert (Frankfurt)"
+     },
+     "start": "2027-09-10",
+     "ende": "2027-09-11",
+     "ort": "Frankfurt am Main",
+     "url": "https://zelda.gameconcerts.com/"
+    }
+   ],
+   "geaendert": [
+    {
+     "id": "ginza-berlin-tastings-2026-27",
+     "titel": {
+      "ja": "ギンザ・ベルリン 日本酒・ジャパニーズスピリッツ試飲会シリーズ",
+      "de": "Sake- und Japan-Spirituosen-Tastings bei Ginza Berlin"
+     },
+     "start": "2026-12-18",
+     "ende": "2027-03-20",
+     "ort": "Berlin",
+     "url": "https://en.ginza-berlin.com/collections/tastings",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "18:30 bis 20:30 Uhr (Whisky 17:30 Uhr)",
+       "neu": "18:30 bis 20:30 Uhr (Whisky am 20.3. 17:30 bis 19:30 Uhr)"
+      }
+     ]
+    },
+    {
+     "id": "mono-muenchen-2027",
+     "titel": {
+      "ja": "MONO「Snowdrop European Tour 2027」ミュンヘン公演",
+      "de": "MONO: Snowdrop European Tour 2027 in München"
+     },
+     "start": "2027-02-01",
+     "ende": "2027-02-01",
+     "ort": "München",
+     "url": "https://www.monoofjapan.com/tour.php",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "",
+       "neu": "20:30 Uhr"
+      }
+     ]
+    }
+   ],
+   "radar": {
+    "neu": 20,
+    "weg": 3
+   }
+  },
+  {
+   "zeit": "2026-12-13T13:21",
+   "wer": "Agent",
+   "grund": "KOYOMI KW 51: 134 neue Events, Stammliste aufgelöst, 59 neue Quellen",
+   "neu": [
+    {
+     "id": "mok-mondjahr-pferd",
+     "titel": {
+      "ja": "午年を祝して：東アジア美術の馬（ケルン東洋美術館）",
+      "de": "Zum Mondjahr des Pferdes"
+     },
+     "start": "2025-12-03",
+     "ende": "2027-01-31",
+     "ort": "Köln",
+     "url": "https://www.museum-fuer-ostasiatische-kunst.de/Celebrating-the-Lunar-Year-of-the-Horse"
+    },
+    {
+     "id": "jdzb-perspektiven-in-resonanz",
+     "titel": {
+      "ja": "日独対話展「共鳴するパースペクティブ」",
+      "de": "Perspektiven in Resonanz: Japanisch-Deutsche Dialogausstellung"
+     },
+     "start": "2026-08-27",
+     "ende": "2026-12-18",
+     "ort": "Berlin",
+     "url": "https://jdzb.de/de/veranstaltungen/perspektiven-resonanz-japanisch-deutsche-dialogausstellung"
+    },
+    {
+     "id": "yoriko-seto-lv-bremen",
+     "titel": {
+      "ja": "瀬戸頼子「Nach und nach」（ブレーメン州代表部）",
+      "de": "Yoriko Seto: Nach und nach"
+     },
+     "start": "2026-09-09",
+     "ende": "2027-01-29",
+     "ort": "Berlin",
+     "url": "https://www.diebevollmaechtigte.bremen.de/landesvertretung/die-kultur-botschaft/yoriko-seto-nach-und-nach-45662"
+    },
+    {
+     "id": "sakamoto-hamburger-bahnhof",
+     "titel": {
+      "ja": "坂本龍一展「seeing sound, hearing time」（ハンブルガー・バーンホフ）",
+      "de": "Ryuichi Sakamoto: seeing sound, hearing time"
+     },
+     "start": "2026-09-11",
+     "ende": "2027-06-20",
+     "ort": "Berlin",
+     "url": "https://www.smb.museum/ausstellungen/detail/ryuichi-sakamoto/"
+    },
+    {
+     "id": "undercover-showroom-mutare",
+     "titel": {
+      "ja": "Undercover Showroom：日地谷周二ほか三人展（ギャラリー・ムターレ）",
+      "de": "Undercover Showroom (Galerie mutare)"
+     },
+     "start": "2026-09-11",
+     "ende": "2027-01-30",
+     "ort": "Berlin",
+     "url": "https://www.galeriemutare.de/undercover-showroom/"
+    },
+    {
+     "id": "asia-pop-nrw-forum",
+     "titel": {
+      "ja": "ASIA POP展（NRWフォーラム）",
+      "de": "ASIA POP im NRW-Forum Düsseldorf"
+     },
+     "start": "2026-09-17",
+     "ende": "2027-05-23",
+     "ort": "Düsseldorf",
+     "url": "https://www.nrw-forum.de/ausstellungen/asia-pop"
+    },
+    {
+     "id": "shiota-verbundenheit-rostock",
+     "titel": {
+      "ja": "塩田千春「Verbundenheit（つながり）」展",
+      "de": "Chiharu Shiota: Verbundenheit"
+     },
+     "start": "2026-10-03",
+     "ende": "2027-01-10",
+     "ort": "Rostock",
+     "url": "https://www.kunsthallerostock.de/de/ausstellungen/ausstellung/2026/chiharu-chiota"
+    },
+    {
+     "id": "galerie-nord14-japan-unknown",
+     "titel": {
+      "ja": "写真展「JAPAN (UN)KNOWN」フィン・クヴェルト／イェルク・モイラー",
+      "de": "JAPAN (UN)KNOWN: Fotografien von Finn Kuwert und Jörg Meurer"
+     },
+     "start": "2026-10-12",
+     "ende": "2027-01-16",
+     "ort": "Münster",
+     "url": "https://nord14.com"
+    },
+    {
+     "id": "jki-kopfkino-trifft-leinwand-2026",
+     "titel": {
+      "ja": "映画シリーズ「頭の中の映画とスクリーン」日本文学の映画化",
+      "de": "Kopfkino trifft Leinwand: Japanische Literaturverfilmungen"
+     },
+     "start": "2026-10-15",
+     "ende": "2026-12-17",
+     "ort": "Köln",
+     "url": "https://co.jpf.go.jp/veranstaltungen/kalender/kopfkino-trifft-leinwand/"
+    },
+    {
+     "id": "atsushi-kaga-i-lost-you",
+     "titel": {
+      "ja": "加賀温「I lost you」（ターニャ・レイトン）",
+      "de": "Atsushi Kaga: I lost you"
+     },
+     "start": "2026-10-16",
+     "ende": "2026-12-19",
+     "ort": "Berlin",
+     "url": "https://www.tanyaleighton.com/exhibitions/i-lost-you"
+    },
+    {
+     "id": "jki-here-or-there",
+     "titel": {
+      "ja": "対話展「Here or There」ヌーラ・アフナン＝サマンダリ×矢作諒太",
+      "de": "Here or There: Dialogausstellung mit Nura Afnan-Samandari und Ryota Yahagi"
+     },
+     "start": "2026-10-16",
+     "ende": "2027-01-16",
+     "ort": "Köln",
+     "url": "https://co.jpf.go.jp/veranstaltungen/kalender/here-or-there/"
+    },
+    {
+     "id": "kurita-journey-of-light",
+     "titel": {
+      "ja": "栗田紘一郎「光の旅」（ヨハンナ・ブレーデ・フォトクンスト）",
+      "de": "Koichiro Kurita: Journey of Light"
+     },
+     "start": "2026-11-07",
+     "ende": "2027-02-26",
+     "ort": "Berlin",
+     "url": "https://www.de.emb-japan.go.jp/itpr_ja/kultur_ausstellungen.html"
+    },
+    {
+     "id": "meguru-q-gallery-2026",
+     "titel": {
+      "ja": "MEGURU：めぐる四季（Q Gallery Berlin）",
+      "de": "MEGURU: Die vier Jahreszeiten im Fluss von Vergänglichkeit und Erneuerung"
+     },
+     "start": "2026-11-07",
+     "ende": "2026-12-18",
+     "ort": "Berlin",
+     "url": "https://qgalleryberlin.de/pages/single-event/156"
+    },
+    {
+     "id": "shibui-frankfurt",
+     "titel": {
+      "ja": "「渋い」文化の境界を越える美学（フランクフルト工芸美術館）",
+      "de": "Shibui. Eine Ästhetik jenseits kultureller Grenzen"
+     },
+     "start": "2026-11-12",
+     "ende": "2027-08-15",
+     "ort": "Frankfurt am Main",
+     "url": "https://www.museumangewandtekunst.de/de/besuch/ausstellungen/meet-asian-art-shibui-eine-kultur-jenseits-der-grenzen/"
+    },
+    {
+     "id": "aki-inomata-carlier-gebauer",
+     "titel": {
+      "ja": "AKI INOMATA「貨幣の記憶」（carlier | gebauer）",
+      "de": "AKI INOMATA: Memory of Currency"
+     },
+     "start": "2026-11-21",
+     "ende": "2027-01-23",
+     "ort": "Berlin",
+     "url": "https://www.carliergebauer.com/exhibition/memory-of-currency/"
+    },
+    {
+     "id": "kotoba-schwerte",
+     "titel": {
+      "ja": "写真展「KOTOBA　日本の顔と言葉」セバスティアン・ショップ",
+      "de": "KOTOBA: Faces and Words of Japan, Fotografien von Sebastian Schopp"
+     },
+     "start": "2026-12-04",
+     "ende": "2027-01-15",
+     "ort": "Schwerte",
+     "url": "https://www.fotografieforumruhr.de/"
+    },
+    {
+     "id": "jdzb-schrift-in-bewegung",
+     "titel": {
+      "ja": "ポップアップ展「動く文字」JDZB書道講座作品展",
+      "de": "Pop-up-Ausstellung: Schrift in Bewegung"
+     },
+     "start": "2026-12-07",
+     "ende": "2027-03-05",
+     "ort": "Berlin",
+     "url": "https://jdzb.de/de/veranstaltungen/pop-ausstellung-schrift-bewegung"
+    },
+    {
+     "id": "hanako-hayakawa-yugi-no3",
+     "titel": {
+      "ja": "早川華子『遊戯 no.3』（ゾフィーエンゼーレ）",
+      "de": "Hanako Hayakawa: 遊戯 (Yugi) no.3"
+     },
+     "start": "2026-12-14",
+     "ende": "2026-12-15",
+     "ort": "Berlin",
+     "url": "https://sophiensaele.com/de/stueck/yugi-no3"
+    },
+    {
+     "id": "heaven-6-box-arsenal",
+     "titel": {
+      "ja": "大木裕之『天国の六つの箱』上映（アルゼナール）",
+      "de": "Hiroyuki Oki: Heaven-6-Box (Kino Arsenal)"
+     },
+     "start": "2026-12-14",
+     "ende": "2026-12-14",
+     "ort": "Berlin",
+     "url": "https://www.arsenal-berlin.de/kino/filmvorfuehrung/heaven-6-box-6094/"
+    },
+    {
+     "id": "mao-fujita-dresden-2026",
+     "titel": {
+      "ja": "藤田真央 × シュターツカペレ・ドレスデン 第4回シンフォニー・コンサート",
+      "de": "Mao Fujita mit der Staatskapelle Dresden: 4. Sinfoniekonzert"
+     },
+     "start": "2026-12-14",
+     "ende": "2026-12-15",
+     "ort": "Dresden",
+     "url": "https://www.staatskapelle-dresden.de/konzerte-und-tickets/details/2026-27/4-sinfoniekonzert/"
+    },
+    {
+     "id": "djw-socializing-duesseldorf-2026-12",
+     "titel": {
+      "ja": "DJWソーシャライジング・デュッセルドルフ（12月）",
+      "de": "DJW Socializing Düsseldorf (Dezember)"
+     },
+     "start": "2026-12-15",
+     "ende": "2026-12-15",
+     "ort": "Düsseldorf",
+     "url": "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/djw-socializing-december-2026"
+    },
+    {
+     "id": "mononoke-ichihara-volksbuehne",
+     "titel": {
+      "ja": "市原佐都子『Mononoke』（フォルクスビューネ）",
+      "de": "Satoko Ichihara: Mononoke (Volksbühne)"
+     },
+     "start": "2026-12-15",
+     "ende": "2027-01-02",
+     "ort": "Berlin",
+     "url": "https://www.volksbuehne-berlin.de/en/productions/mononoke/"
+    },
+    {
+     "id": "djg-frankfurt-jazzy-shakuhachi-2026",
+     "titel": {
+      "ja": "フランクフルト独日協会クリスマスコンサート「ジャジー尺八」",
+      "de": "Jazzy Shakuhachi: Weihnachtskonzert der DJG Frankfurt"
+     },
+     "start": "2026-12-16",
+     "ende": "2026-12-16",
+     "ort": "Frankfurt am Main",
+     "url": "https://www.djg-frankfurt.de/"
+    },
+    {
+     "id": "freunde-kunst-ostasiens-raum318",
+     "titel": {
+      "ja": "「東洋美術の友」第2部：新収蔵品に注目（フンボルト・フォーラム318室）",
+      "de": "Freunde der Kunst Ostasiens, Teil 2: Neuerwerbungen im Fokus"
+     },
+     "start": "2026-12-16",
+     "ende": "2027-03-01",
+     "ort": "Berlin",
+     "url": "https://www.smb.museum/museen-einrichtungen/museum-fuer-asiatische-kunst/ausstellungen/detail/freunde-der-kunst-ostasiens-teil-2-neuerwerbungen-im-fokus/"
+    },
+    {
+     "id": "kyoto-fair-tenri-koeln-2026",
+     "titel": {
+      "ja": "京都フェア（天理日独文化工房）",
+      "de": "Kyoto-Fair: Japanische Abende in der Tenri KulturWerkstatt"
+     },
+     "start": "2026-12-16",
+     "ende": "2026-12-19",
+     "ort": "Köln",
+     "url": "https://www.tenri-kw.de/veranstaltungen/kyoto-woche/"
+    },
+    {
+     "id": "djw-asa-no-kai-willich-2026-12",
+     "titel": {
+      "ja": "DJW朝の会「日独のレジリエンス サイバー攻撃への対応」",
+      "de": "DJW Asa no Kai: Resilience in Japan and Germany, Dealing with Cyberattacks"
+     },
+     "start": "2026-12-17",
+     "ende": "2026-12-17",
+     "ort": "Willich",
+     "url": "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/djw-asa-no-kai-202612"
+    },
+    {
+     "id": "lmu-japanzentrum-kolloquium-2026-27",
+     "titel": {
+      "ja": "ミュンヘン大学日本センター研究コロキウム（冬学期2026/27）",
+      "de": "Forschungskolloquium des Japan-Zentrums der LMU (Wintersemester 2026/27)"
+     },
+     "start": "2026-12-17",
+     "ende": "2027-01-14",
+     "ort": "München",
+     "url": "https://www.blog.japan.uni-muenchen.de/events/"
+    },
+    {
+     "id": "lmu-vortrag-shulatov-2026",
+     "titel": {
+      "ja": "講演「19世紀末〜20世紀初頭の日露関係」ヤロスラフ・シュラトフ（早稲田大学）",
+      "de": "Vortrag Prof. Yaroslav Shulatov: Russia-Japan relations in the late 19th and early 20th centuries"
+     },
+     "start": "2026-12-17",
+     "ende": "2026-12-17",
+     "ort": "München",
+     "url": "https://www.blog.japan.uni-muenchen.de/event/vortrag-von-prof-yaroslav-shulatov-shifts-and-patterns-in-russia-japan-relations-in-the-late-19th-and-early-20th-centuries/"
+    },
+    {
+     "id": "nippon-cinema-bielefeld-chihiro-2026",
+     "titel": {
+      "ja": "ニッポン・シネマ・アニメ『千と千尋の神隠し』（ビーレフェルト）",
+      "de": "Nippon Cinema Anime: Chihiros Reise ins Zauberland"
+     },
+     "start": "2026-12-17",
+     "ende": "2026-12-17",
+     "ort": "Bielefeld",
+     "url": "https://www.djg-owl.de/event/nippon-cinema-anime-chihiros-reise-ins-zauberland/"
+    },
+    {
+     "id": "all-over-you-hau3",
+     "titel": {
+      "ja": "シーナ・マクグランドルズ『all over you』（音楽：Tot Onyx）",
+      "de": "Sheena McGrandles: all over you (Musik: Tot Onyx)"
+     },
+     "start": "2026-12-18",
+     "ende": "2026-12-21",
+     "ort": "Berlin",
+     "url": "https://www.hebbel-am-ufer.de/programm/programmvorschau/"
+    },
+    {
+     "id": "calligraphy-meets-hip-hop-muenchen-2026",
+     "titel": {
+      "ja": "書道 meets ヒップホップ（ミュンヘン）",
+      "de": "Calligraphy meets Hip-Hop"
+     },
+     "start": "2026-12-18",
+     "ende": "2026-12-18",
+     "ort": "München",
+     "url": "https://djg-muenchen.de/products/calligraphy-meets-hip-hop"
+    },
+    {
+     "id": "ginza-berlin-tastings-2026-27",
+     "titel": {
+      "ja": "ギンザ・ベルリン 日本酒・ジャパニーズスピリッツ試飲会シリーズ",
+      "de": "Sake- und Japan-Spirituosen-Tastings bei Ginza Berlin"
+     },
+     "start": "2026-12-18",
+     "ende": "2027-03-20",
+     "ort": "Berlin",
+     "url": "https://en.ginza-berlin.com/collections/tastings"
+    },
+    {
+     "id": "jki-kontrapunkte-2026",
+     "titel": {
+      "ja": "コンサート「コントラプンクテ 日本とドイツの音楽」",
+      "de": "Kontrapunkte: Musik aus Japan und Deutschland"
+     },
+     "start": "2026-12-18",
+     "ende": "2026-12-18",
+     "ort": "Köln",
+     "url": "https://co.jpf.go.jp/veranstaltungen/kalender/kontrapunkte/"
+    },
+    {
+     "id": "weihnachtskonzert-japan-milbertshofen-2026",
+     "titel": {
+      "ja": "クリスマスコンサート：日本からの音楽の贈り物（ミュンヘン）",
+      "de": "Weihnachtskonzert: Ein musikalisches Geschenk aus Japan"
+     },
+     "start": "2026-12-18",
+     "ende": "2026-12-18",
+     "ort": "München",
+     "url": "https://www.kulturhaus-milbertshofen.de/veranstaltungen/"
+    },
+    {
+     "id": "koko-konzert-augsburg-2026",
+     "titel": {
+      "ja": "日本の音楽と能の舞「KOKO ここ」（アウクスブルク）",
+      "de": "Japanisches Konzert KOKO ここ"
+     },
+     "start": "2026-12-19",
+     "ende": "2026-12-19",
+     "ort": "Augsburg",
+     "url": "https://www.djg-augsburg.de/events/japanisches-konzert-koko-%e3%81%93%e3%81%93/"
+    },
+    {
+     "id": "tenri-mochitsuki-2026",
+     "titel": {
+      "ja": "餅つきワークショップ（天理日独文化工房）",
+      "de": "Workshop Omochi-tsuki: Mochi-Mitmachen"
+     },
+     "start": "2026-12-19",
+     "ende": "2026-12-19",
+     "ort": "Köln",
+     "url": "https://www.tenri-kw.de/veranstaltungen/workshop-omochi-tsuki-mochi-mitmachen/"
+    },
+    {
+     "id": "dso-yamada-bruckner-2026",
+     "titel": {
+      "ja": "山田和樹 指揮 ベルリン・ドイツ交響楽団：サーリアホ、バッハ（斎藤秀雄編）、ブルックナー第9番",
+      "de": "Kazuki Yamada und das DSO: Saariaho, Bach/Saitō, Bruckner 9"
+     },
+     "start": "2026-12-20",
+     "ende": "2026-12-20",
+     "ort": "Berlin",
+     "url": "https://www.dso-berlin.de/en/concert/yamada-philharmonie-berlin-20-12-2026/"
+    },
+    {
+     "id": "mao-fujita-wiesloch-2026",
+     "titel": {
+      "ja": "藤田真央 ピアノ・リサイタル（ヴィースロッホ）",
+      "de": "Mao Fujita: Klavierabend in Wiesloch"
+     },
+     "start": "2026-12-20",
+     "ende": "2026-12-20",
+     "ort": "Wiesloch",
+     "url": "https://maofujita.com/concert/2026/06/02/5151/"
+    },
+    {
+     "id": "animotion-kaguya-frankfurt-2026",
+     "titel": {
+      "ja": "アニモーション：高畑勲『かぐや姫の物語』上映（フランクフルト）",
+      "de": "Animotion: Die Legende der Prinzessin Kaguya (Isao Takahata) in Frankfurt"
+     },
+     "start": "2026-12-27",
+     "ende": "2026-12-27",
+     "ort": "Frankfurt am Main",
+     "url": "https://www.arthouse-kinos.de/filme/die-legende-der-prinzessin-kaguya-52433/"
+    },
+    {
+     "id": "hotaru-madame-claude-2026",
+     "titel": {
+      "ja": "HOTARU（ベルリン在住日本人デュオ）ライブ　エクスペリモンターク",
+      "de": "Experimontag mit HOTARU im Madame Claude"
+     },
+     "start": "2026-12-28",
+     "ende": "2026-12-28",
+     "ort": "Berlin",
+     "url": "https://madameclaude.de/"
+    },
+    {
+     "id": "eko-joya-no-kane-2026",
+     "titel": {
+      "ja": "恵光寺 除夜の鐘と除夜会",
+      "de": "Joya-no kane: Glockenläuten zum Jahreswechsel im EKŌ-Tempel"
+     },
+     "start": "2026-12-31",
+     "ende": "2026-12-31",
+     "ort": "Düsseldorf",
+     "url": "https://eko-haus.de/eventmanager/joya-no-kane_2026-12-31/"
+    },
+    {
+     "id": "kyohei-sorita-essen-2026",
+     "titel": {
+      "ja": "反田恭平 × ユンゲ・ドイチェ・フィル ジルベスター・コンサート（エッセン）",
+      "de": "Silvesterkonzert Beethoven-Gala mit Kyohei Sorita und der Jungen Deutschen Philharmonie (Essen)"
+     },
+     "start": "2026-12-31",
+     "ende": "2026-12-31",
+     "ort": "Essen",
+     "url": "https://www.theater-essen.de/programm/a-z/silvesterkonzertbeethoven-gala-141984/"
+    },
+    {
+     "id": "eko-gantan-e-2027",
+     "titel": {
+      "ja": "恵光寺 元旦会",
+      "de": "Gantan-e: Neujahrszeremonie im EKŌ-Tempel"
+     },
+     "start": "2027-01-01",
+     "ende": "2027-01-01",
+     "ort": "Düsseldorf",
+     "url": "https://eko-haus.de/eventmanager/gantan-e_2027-01-01/"
+    },
+    {
+     "id": "kyohei-sorita-bad-kissingen-2027",
+     "titel": {
+      "ja": "反田恭平 × ユンゲ・ドイチェ・フィルハーモニー「JEDEM MENSCHEN」（バート・キッシンゲン）",
+      "de": "JEDEM MENSCHEN: Neujahrskonzert mit Kyohei Sorita und der Jungen Deutschen Philharmonie (Bad Kissingen)"
+     },
+     "start": "2027-01-01",
+     "ende": "2027-01-01",
+     "ort": "Bad Kissingen",
+     "url": "https://www.bad-kissingen.de/detail/id=6a61e94663c33d0ccee8be4e"
+    },
+    {
+     "id": "kyohei-sorita-weikersheim-2027",
+     "titel": {
+      "ja": "反田恭平 × ユンゲ・ドイチェ・フィルハーモニー「JEDEM MENSCHEN」（ヴァイカースハイム）",
+      "de": "JEDEM MENSCHEN: Neujahrskonzert mit Kyohei Sorita und der Jungen Deutschen Philharmonie (Weikersheim)"
+     },
+     "start": "2027-01-02",
+     "ende": "2027-01-02",
+     "ort": "Weikersheim",
+     "url": "https://tauberphilharmonie.reservix.de/tickets-zweitakt-neujahrskonzert-in-weikersheim-tauberphilharmonie-konzertsaal-am-2-1-2027/e2560834"
+    },
+    {
+     "id": "ponyo-arsenal-daumenkino-2027",
+     "titel": {
+      "ja": "宮崎駿『崖の上のポニョ』子ども上映会（アルゼナール）",
+      "de": "Ponyo: Das große Abenteuer am Meer (Daumenkino im Arsenal)"
+     },
+     "start": "2027-01-02",
+     "ende": "2027-01-03",
+     "ort": "Berlin",
+     "url": "https://www.arsenal-berlin.de/assets/Kino/PDFs/27-01_A5_arsenal_programm_Web.pdf"
+    },
+    {
+     "id": "eko-figal-japanbilder-2027",
+     "titel": {
+      "ja": "ギュンター・フィガール写真展「Japanbilder」",
+      "de": "Japanbilder: Fotografien von Günter Figal"
+     },
+     "start": "2027-01-07",
+     "ende": "2027-03-20",
+     "ort": "Düsseldorf",
+     "url": "https://eko-haus.de/eventmanager/ausstellung_guenter-figal/"
+    },
+    {
+     "id": "eko-seminarreihe-japanische-philosophie-2027",
+     "titel": {
+      "ja": "連続セミナー「日本哲学入門」",
+      "de": "Seminarreihe: Einführung in die japanische Philosophie"
+     },
+     "start": "2027-01-07",
+     "ende": "2027-06-24",
+     "ort": "Düsseldorf",
+     "url": "https://eko-haus.de/eventmanager/2027-1_seminarreihe-philosophie/"
+    },
+    {
+     "id": "anime-on-ice-2027",
+     "titel": {
+      "ja": "アニメ・オン・アイス 2027（ポツダム）",
+      "de": "Anime on Ice 2027"
+     },
+     "start": "2027-01-08",
+     "ende": "2027-01-10",
+     "ort": "Potsdam",
+     "url": "https://www.animeonice.de/"
+    },
+    {
+     "id": "eyes-on-japan-duesseldorf-2027",
+     "titel": {
+      "ja": "第20回 デュッセルドルフ日本映画祭「EYES ON JAPAN」",
+      "de": "20. Japanische Filmtage Düsseldorf: EYES ON JAPAN"
+     },
+     "start": "2027-01-08",
+     "ende": "2027-01-24",
+     "ort": "Düsseldorf",
+     "url": "https://www.dus.emb-japan.go.jp/itpr_ja/eyesonjapan.html"
+    },
+    {
+     "id": "animc-chemnitz-2027",
+     "titel": {
+      "ja": "AniMC 2027（ケムニッツ）",
+      "de": "AniMC 2027 (Chemnitz)"
+     },
+     "start": "2027-01-09",
+     "ende": "2027-01-10",
+     "ort": "Chemnitz",
+     "url": "https://www.jackt-online.de/animc"
+    },
+    {
+     "id": "djg-frankfurt-neujahrsempfang-2027",
+     "titel": {
+      "ja": "フランクフルト独日協会 新年会2027",
+      "de": "Neujahrsempfang 2027 der DJG Frankfurt"
+     },
+     "start": "2027-01-11",
+     "ende": "2027-01-11",
+     "ort": "Frankfurt am Main",
+     "url": "https://www.djg-frankfurt.de/veranstaltungen/neujahrsempfang"
+    },
+    {
+     "id": "hansakai-8-hamburg-2027",
+     "titel": {
+      "ja": "ハンザ会 No.8：ハンブルク・ジャパン・ビジネス・アフターアワーズ",
+      "de": "Hansakai No. 8: Hamburg Japan Business After Hours"
+     },
+     "start": "2027-01-14",
+     "ende": "2027-01-14",
+     "ort": "Hamburg",
+     "url": "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/hansakai-no-8-hamburg-japan-business-after-hours"
+    },
+    {
+     "id": "kokubu-infinity-tour-2027",
+     "titel": {
+      "ja": "KOKUBU The Drums of Japan「INFINITY」ドイツツアー2027",
+      "de": "KOKUBU The Drums of Japan: INFINITY-Tour 2027 (Deutschlandtournee)"
+     },
+     "start": "2027-01-14",
+     "ende": "2027-08-08",
+     "ort": "Deutschlandweit",
+     "url": "https://www.regioactive.de/kokubu/tour-termine-tickets"
+    },
+    {
+     "id": "nippon-cinema-bielefeld-samurai-in-time-2027",
+     "titel": {
+      "ja": "ニッポン・シネマ『侍タイムスリッパー』（ビーレフェルト）",
+      "de": "Nippon Cinema: A Samurai in Time"
+     },
+     "start": "2027-01-14",
+     "ende": "2027-01-14",
+     "ort": "Bielefeld",
+     "url": "https://www.djg-owl.de/event/nippon-cinema-a-samurai-in-time/"
+    },
+    {
+     "id": "dumb-type-2020-berlin-2027",
+     "titel": {
+      "ja": "ダムタイプ『2020』ヨーロッパ初演（Focus Japan）",
+      "de": "Dumb Type: 2020 (Europapremiere, Focus Japan)"
+     },
+     "start": "2027-01-15",
+     "ende": "2027-01-17",
+     "ort": "Berlin",
+     "url": "https://www.berlinerfestspiele.de/performing-arts-season/programm/2026/spielplan/2020"
+    },
+    {
+     "id": "anime-rap-revolution-berlin-2027",
+     "titel": {
+      "ja": "アニメ・ラップ・レボリューション Vol. I（ベルリン）",
+      "de": "Anime Rap Revolution Vol. I"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-16",
+     "ort": "Berlin",
+     "url": "https://www.kesselhaus.net/en/calendar/-OqBQIgyn12MjGSYXXYS"
+    },
+    {
+     "id": "djg-braunschweig-shinnenkai-2027",
+     "titel": {
+      "ja": "ブラウンシュヴァイク独日協会 新年会2027",
+      "de": "Neujahrsfest / Shinnenkai 2027 der DJG Braunschweig"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-16",
+     "ort": "Braunschweig",
+     "url": "https://www.djg-bs.de/veranstaltungen/2027/01/neujahrsfest-shinnenkai-2027"
+    },
+    {
+     "id": "jnto-cmt-fahrrad-wanderreisen-2027",
+     "titel": {
+      "ja": "CMT「自転車＆ハイキング旅行」展 2027 日本政府観光局（JNTO）ブース",
+      "de": "Japan-Stand der JNTO auf der CMT Fahrrad- & WanderReisen 2027"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-18",
+     "ort": "Stuttgart",
+     "url": "https://www.jnto.go.jp/assets/pdf/statistics/market-info/eventschedule_11.pdf"
+    },
+    {
+     "id": "wanowa-holzuntersetzer-2027",
+     "titel": {
+      "ja": "わのわ 日本の木工コースター・ワークショップ（無料）",
+      "de": "Wanowa: Japanischer Holz-Untersetzer-Workshop"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-16",
+     "ort": "Berlin",
+     "url": "https://www.meetup.com/wanowa-meetups-japanese-diy-and-more/"
+    },
+    {
+     "id": "linden-japanische-malerei-fuehrung-2027",
+     "titel": {
+      "ja": "キュレーターツアー「19世紀の日本絵画」（リンデン博物館）",
+      "de": "Kuratorenführung: Japanische Malerei des 19. Jahrhunderts"
+     },
+     "start": "2027-01-17",
+     "ende": "2027-01-17",
+     "ort": "Stuttgart",
+     "url": "https://lindenmuseum.de/japanische-malerei-des-19-jahrhunderts/"
+    },
+    {
+     "id": "sorita-alte-oper-2027",
+     "titel": {
+      "ja": "反田恭平 フランクフルト・アルテオーパー「1822 ニューイヤー・コンサート」",
+      "de": "1822-Neujahrskonzert mit Kyohei Sorita (Klavier)"
+     },
+     "start": "2027-01-17",
+     "ende": "2027-01-17",
+     "ort": "Frankfurt am Main",
+     "url": "https://www.alteoper.de/de/programm/1822-neujahrskonzert/18882"
+    },
+    {
+     "id": "djg-osnabrueck-shinnenkai-2027",
+     "titel": {
+      "ja": "オスナブリュック独日協会 新年会",
+      "de": "Shinnenkai: Neujahrsempfang der DJG Osnabrück"
+     },
+     "start": "2027-01-19",
+     "ende": "2027-01-19",
+     "ort": "Osnabrück",
+     "url": "https://djg-osnabrueck.de/?tribe_events=shinnenkai-neujahrsempfang-der-deutsch-japanischen-gesellschaft-osnabrueck-6"
+    },
+    {
+     "id": "eko-film-nitaboh-2027",
+     "titel": {
+      "ja": "映画上映『NITABOH 仁太坊 津軽三味線始祖外聞』（恵光日本文化センター）",
+      "de": "Filmvorführung: Nitaboh, The Founder of Tsugaru Shamisen"
+     },
+     "start": "2027-01-19",
+     "ende": "2027-01-19",
+     "ort": "Düsseldorf",
+     "url": "https://www.eko-haus.de/"
+    },
+    {
+     "id": "saxon-japanese-new-years-reception-2027",
+     "titel": {
+      "ja": "ザクセン日独新年交流会2027（ドレスデン）",
+      "de": "Saxon-Japanese New Year's Reception 2027"
+     },
+     "start": "2027-01-20",
+     "ende": "2027-01-20",
+     "ort": "Dresden",
+     "url": "https://djg-dresden.de/event/saxon-japanese-new-years-reception-2027/"
+    },
+    {
+     "id": "a-century-in-sound-ctm-2027",
+     "titel": {
+      "ja": "『A Century in Sound』東京の音楽喫茶100年（CTMフェスティバル2027）",
+      "de": "A Century in Sound: 100 Jahre Ongaku Kissa in Tokio (CTM Festival 2027)"
+     },
+     "start": "2027-01-21",
+     "ende": "2027-01-24",
+     "ort": "Berlin",
+     "url": "https://www.ctm-festival.de/festival-2027/programme/features/a-century-in-sound"
+    },
+    {
+     "id": "nrw-forum-asia-pop-japan-vortraege-2027",
+     "titel": {
+      "ja": "NRWフォーラム「ASIA POP」関連講演：抹茶とBL",
+      "de": "ASIA POP Vortragsreihe: Matcha goes global und Boys Love"
+     },
+     "start": "2027-01-21",
+     "ende": "2027-01-28",
+     "ort": "Düsseldorf",
+     "url": "https://moja.phil.hhu.de/?p=28014"
+    },
+    {
+     "id": "wataru-hisasue-konzerthaus-2027",
+     "titel": {
+      "ja": "久末航 ピアノ・リサイタル（コンツェルトハウス、ベヒシュタイン・ピアノの夕べ）",
+      "de": "C. Bechstein Klavierabend mit Wataru Hisasue"
+     },
+     "start": "2027-01-21",
+     "ende": "2027-01-21",
+     "ort": "Berlin",
+     "url": "https://www.konzerthaus.de/de/programm/c-bechstein-klavierabend/13334"
+    },
+    {
+     "id": "eko-teezeremonie-2027-01",
+     "titel": {
+      "ja": "椅子式の茶会（恵光ハウス）",
+      "de": "Teezeremonie auf Stühlen im EKŌ-Saal"
+     },
+     "start": "2027-01-23",
+     "ende": "2027-01-23",
+     "ort": "Düsseldorf",
+     "url": "https://eko-haus.de/eventmanager/2027-01-23_teezeremonie-auf-stuehlen/"
+    },
+    {
+     "id": "mag-c-2027",
+     "titel": {
+      "ja": "MAG-C 2027（エアフルト）",
+      "de": "MAG-C 2027 (Erfurt)"
+     },
+     "start": "2027-01-23",
+     "ende": "2027-01-24",
+     "ort": "Erfurt",
+     "url": "https://www.mag-c.de/"
+    },
+    {
+     "id": "sleeping-flower-arsenal-2027",
+     "titel": {
+      "ja": "小口詩子『Sleeping Flower』上映（女性映像作家特集）",
+      "de": "Utako Koguchi: Sleeping Flower (Filmmakers' Choice im Arsenal)"
+     },
+     "start": "2027-01-25",
+     "ende": "2027-01-25",
+     "ort": "Berlin",
+     "url": "https://www.arsenal-berlin.de/assets/Kino/PDFs/27-01_A5_arsenal_programm_Web.pdf"
+    },
+    {
+     "id": "animes-im-bambi-2027",
+     "titel": {
+      "ja": "アニメ特集「Animes im Bambi 2027」（デュッセルドルフ）",
+      "de": "Filmreihe Animes im Bambi 2027"
+     },
+     "start": "2027-01-26",
+     "ende": "2027-01-30",
+     "ort": "Düsseldorf",
+     "url": "https://filmkunstkinos.de/specials/filmreihe-animes-im-bambi-2027/"
+    },
+    {
+     "id": "djw-asa-no-kai-eudi-2027-01",
+     "titel": {
+      "ja": "DJW朝の会：EUデジタルIDウォレットとCRM",
+      "de": "DJW Asa no Kai: EUDI Wallet und Customer Relationship Management"
+     },
+     "start": "2027-01-28",
+     "ende": "2027-01-28",
+     "ort": "Düsseldorf",
+     "url": "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/european-digital-identity-wallet-eudi-wallet-und-customer-relationship-management-crm"
+    },
+    {
+     "id": "yashima-staatskapelle-dresden-2027",
+     "titel": {
+      "ja": "八嶋恵利奈指揮 シュターツカペレ・ドレスデン 第2回室内演奏会（Aufführungsabend）",
+      "de": "Staatskapelle Dresden: 2. Aufführungsabend mit Erina Yashima"
+     },
+     "start": "2027-01-28",
+     "ende": "2027-01-28",
+     "ort": "Dresden",
+     "url": "https://www.staatskapelle-dresden.de/konzerte-und-tickets/details/2026-27/2-auffuehrungsabend/"
+    },
+    {
+     "id": "ambiente-2027-japan-style",
+     "titel": {
+      "ja": "アンビエンテ 2027「JAPAN STYLE」",
+      "de": "JAPAN STYLE auf der Ambiente 2027"
+     },
+     "start": "2027-01-29",
+     "ende": "2027-02-02",
+     "ort": "Frankfurt am Main",
+     "url": "https://www.pref.wakayama.lg.jp/prefg/061000/d00222767_d/fil/sankousiryo.pdf"
+    },
+    {
+     "id": "continuum-alva-noto-fennesz-2027",
+     "titel": {
+      "ja": "アルヴァ・ノト＆フェネス「CONTINUUM」坂本龍一へのオマージュ",
+      "de": "Alva Noto und Christian Fennesz: CONTINUUM. In the spirit of Ryuichi Sakamoto"
+     },
+     "start": "2027-01-29",
+     "ende": "2027-01-30",
+     "ort": "Berlin",
+     "url": "https://www.smb.museum/museen-einrichtungen/hamburger-bahnhof/veranstaltungen/detail/alva-noto-christian-fennesz-2027-01-29-200000-163931/"
+    },
+    {
+     "id": "eko-kulturseminar-gruener-tee-2027",
+     "titel": {
+      "ja": "文化セミナー「緑茶の世界」",
+      "de": "Kulturseminar: Die Welt des grünen Tees"
+     },
+     "start": "2027-01-29",
+     "ende": "2027-01-29",
+     "ort": "Düsseldorf",
+     "url": "https://eko-haus.de/eventmanager/kulturseminar-tee_2027-01-29/"
+    },
+    {
+     "id": "eko-sumi-e-workshop-2027-01",
+     "titel": {
+      "ja": "墨絵ワークショップ（恵光ハウス）",
+      "de": "Sumi-e Workshop: Maltechniken des Tuschebildes"
+     },
+     "start": "2027-01-29",
+     "ende": "2027-01-30",
+     "ort": "Düsseldorf",
+     "url": "https://eko-haus.de/eventmanager/2027jan_sumi-e/"
+    },
+    {
+     "id": "mono-berlin-2027",
+     "titel": {
+      "ja": "MONO「Snowdrop European Tour 2027」ベルリン公演",
+      "de": "MONO: Snowdrop European Tour 2027 in Berlin"
+     },
+     "start": "2027-01-30",
+     "ende": "2027-01-30",
+     "ort": "Berlin",
+     "url": "https://tickets.kj.de/produkte/95038-tickets-mono-metropol-berlin-am-30-01-2027"
+    },
+    {
+     "id": "djg-dresden-ikebana-workshop-2027-01",
+     "titel": {
+      "ja": "いけばなワークショップ（ドレスデン独日協会）",
+      "de": "Ikebana-Workshop der DJG Dresden"
+     },
+     "start": "2027-01-31",
+     "ende": "2027-01-31",
+     "ort": "Dresden",
+     "url": "https://djg-dresden.de/event/ikebana-workshop-5/"
+    },
+    {
+     "id": "kokubu-berlin-2027-01",
+     "titel": {
+      "ja": "KOKUBU The Drums of Japan「INFINITY」ベルリン公演（1月）",
+      "de": "KOKUBU The Drums of Japan: INFINITY-Tour 2027 (Berlin, Januar)"
+     },
+     "start": "2027-01-31",
+     "ende": "2027-01-31",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/tickets/show/kokubu-the-drums-of-japan/2027-01-31-kokubu-the-drums-of-japan-infinity-tour-2027-36b40170-ceda-4c5d-bd02-f9cd02df01a4/"
+    },
+    {
+     "id": "mono-dresden-2027",
+     "titel": {
+      "ja": "MONO「Snowdrop European Tour 2027」ドレスデン公演",
+      "de": "MONO: Snowdrop European Tour 2027 in Dresden"
+     },
+     "start": "2027-01-31",
+     "ende": "2027-01-31",
+     "ort": "Dresden",
+     "url": "https://www.monoofjapan.com/tour.php"
+    },
+    {
+     "id": "mono-muenchen-2027",
+     "titel": {
+      "ja": "MONO「Snowdrop European Tour 2027」ミュンヘン公演",
+      "de": "MONO: Snowdrop European Tour 2027 in München"
+     },
+     "start": "2027-02-01",
+     "ende": "2027-02-01",
+     "ort": "München",
+     "url": "https://www.monoofjapan.com/tour.php"
+    },
+    {
+     "id": "sim-koeln-2027",
+     "titel": {
+      "ja": "SiM「HOOMAN AFTER ALL WORLD TOUR」ケルン公演",
+      "de": "SiM: Hooman After All World Tour (Köln)"
+     },
+     "start": "2027-02-01",
+     "ende": "2027-02-01",
+     "ort": "Köln",
+     "url": "https://www.koeln.de/event/sim-hooman-after-all-world-tour/"
+    },
+    {
+     "id": "spielwarenmesse-2027-japan-pavilion",
+     "titel": {
+      "ja": "シュピールヴァーレンメッセ 2027 ジャパンパビリオン（ジェトロ）",
+      "de": "Japan-Pavillon der JETRO auf der Spielwarenmesse 2027"
+     },
+     "start": "2027-02-02",
+     "ende": "2027-02-06",
+     "ort": "Nürnberg",
+     "url": "https://www.jetro.go.jp/events/odb/f46012a821621c51.html"
+    },
+    {
+     "id": "sim-hamburg-2027",
+     "titel": {
+      "ja": "SiM「HOOMAN AFTER ALL WORLD TOUR」ハンブルク公演",
+      "de": "SiM: Hooman After All World Tour (Hamburg)"
+     },
+     "start": "2027-02-03",
+     "ende": "2027-02-03",
+     "ort": "Hamburg",
+     "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/sim-hooman-after-all-world-tour/"
+    },
+    {
+     "id": "sim-berlin-2027",
+     "titel": {
+      "ja": "SiM「HOOMAN AFTER ALL WORLD TOUR」ベルリン公演",
+      "de": "SiM: Hooman After All World Tour (Berlin)"
+     },
+     "start": "2027-02-04",
+     "ende": "2027-02-04",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/tickets/pop-rock/sim-hooman-after-all-world-tour/2027-02-04-sim-hooman-after-all-world-tour-9f7c4ad3-d095-4a1e-bb0c-4d4ab6bdd5a5/"
+    },
+    {
+     "id": "sim-frankfurt-2027",
+     "titel": {
+      "ja": "SiM「HOOMAN AFTER ALL WORLD TOUR」フランクフルト公演",
+      "de": "SiM: Hooman After All World Tour (Frankfurt am Main)"
+     },
+     "start": "2027-02-07",
+     "ende": "2027-02-07",
+     "ort": "Frankfurt am Main",
+     "url": "https://www.batschkapp.net/"
+    },
+    {
+     "id": "sim-muenchen-2027",
+     "titel": {
+      "ja": "SiM「HOOMAN AFTER ALL WORLD TOUR」ミュンヘン公演",
+      "de": "SiM: Hooman After All World Tour (München)"
+     },
+     "start": "2027-02-09",
+     "ende": "2027-02-09",
+     "ort": "München",
+     "url": "https://www.in-muenchen.de/events/sim.html"
+    },
+    {
+     "id": "empfang-deutsch-japanische-wirtschaft-2027",
+     "titel": {
+      "ja": "第4回 日独経済レセプション 2027（ドルトムント）",
+      "de": "4. Empfang der deutsch-japanischen Wirtschaft 2027"
+     },
+     "start": "2027-02-11",
+     "ende": "2027-02-11",
+     "ort": "Dortmund",
+     "url": "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/4-empfang-der-deutsch-japanischen-wirtschaft"
+    },
+    {
+     "id": "biofach-2027-japan-pavilion",
+     "titel": {
+      "ja": "BIOFACH 2027 ジャパンパビリオン（ジェトロ）",
+      "de": "Japan-Pavillon der JETRO auf der BIOFACH 2027"
+     },
+     "start": "2027-02-16",
+     "ende": "2027-02-19",
+     "ort": "Nürnberg",
+     "url": "https://www.jetro.go.jp/events/afb/19956925f42fbb24.html"
+    },
+    {
+     "id": "kyohei-sorita-polling-2027",
+     "titel": {
+      "ja": "反田恭平 ピアノ・リサイタル（ポリング）",
+      "de": "Kyohei Sorita: Klavierabend in Polling"
+     },
+     "start": "2027-02-17",
+     "ende": "2027-02-17",
+     "ort": "Polling",
+     "url": "https://muenchen.hoertnagel.de/hn/abos/zyklus-polling"
+    },
+    {
+     "id": "kyohei-sorita-berlin-2027",
+     "titel": {
+      "ja": "反田恭平 ピアノ・リサイタル（ベルリン）",
+      "de": "Kyohei Sorita: Klavierabend in Berlin"
+     },
+     "start": "2027-02-19",
+     "ende": "2027-02-19",
+     "ort": "Berlin",
+     "url": "https://www.musikadler.de/kda/veranstaltungen/kyohei-sorita"
+    },
+    {
+     "id": "kyohei-sorita-duesseldorf-2027",
+     "titel": {
+      "ja": "反田恭平 ピアノ・リサイタル（デュッセルドルフ）",
+      "de": "Kyohei Sorita: Klavierabend in Düsseldorf"
+     },
+     "start": "2027-02-21",
+     "ende": "2027-02-21",
+     "ort": "Düsseldorf",
+     "url": "https://www.tonhalle.de/veranstaltung/heinersdorff-sonderkonzerte/20377-kyohei-sorita"
+    },
+    {
+     "id": "japan-meets-berlin-brandenburg-2027",
+     "titel": {
+      "ja": "ジャパン・ミーツ・ベルリン・ブランデンブルク 2027",
+      "de": "Japan meets Berlin-Brandenburg 2027"
+     },
+     "start": "2027-02-25",
+     "ende": "2027-02-25",
+     "ort": "Berlin",
+     "url": "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/japan-meets-berlin-brandenburg-202702"
+    },
+    {
+     "id": "kyohei-sorita-stuttgart-2027",
+     "titel": {
+      "ja": "反田恭平 ピアノ・リサイタル（シュトゥットガルト）",
+      "de": "Kyohei Sorita: Klavierabend in Stuttgart"
+     },
+     "start": "2027-02-25",
+     "ende": "2027-02-25",
+     "ort": "Stuttgart",
+     "url": "https://www.stuttgartkonzert.de/sk/veranstaltungen/kyohei-sorita-25227"
+    },
+    {
+     "id": "kyohei-sorita-muenchen-2027",
+     "titel": {
+      "ja": "反田恭平 ピアノ・リサイタル（ミュンヘン）",
+      "de": "Kyohei Sorita: Klavierabend in München"
+     },
+     "start": "2027-02-28",
+     "ende": "2027-02-28",
+     "ort": "München",
+     "url": "https://kyoheisorita.com/concert/3152/"
+    },
+    {
+     "id": "eko-symposium-ki-2027",
+     "titel": {
+      "ja": "恵光ハウス・シンポジウム「人工知能と技術の哲学」",
+      "de": "Symposium: Künstliche Intelligenz und die Philosophie der Technik"
+     },
+     "start": "2027-03-05",
+     "ende": "2027-03-07",
+     "ort": "Düsseldorf",
+     "url": "https://eko-haus.de/eventmanager/symposium_ki-und-philosophie/"
+    },
+    {
+     "id": "bach-in-space-mona-asuka-2027",
+     "titel": {
+      "ja": "モナ・アスカ「Bach in Space」（コンツェルトハウス）",
+      "de": "Bach in Space mit Mona Asuka"
+     },
+     "start": "2027-03-12",
+     "ende": "2027-03-12",
+     "ort": "Berlin",
+     "url": "https://www.konzerthaus.de/de/programm/bach-in-space/13436"
+    },
+    {
+     "id": "jnto-itb-2027",
+     "titel": {
+      "ja": "ITBベルリン 2027 日本政府観光局（JNTO）ジャパンブース",
+      "de": "Japan-Stand der JNTO auf der ITB Berlin 2027"
+     },
+     "start": "2027-03-16",
+     "ende": "2027-03-18",
+     "ort": "Berlin",
+     "url": "https://www.jnto.go.jp/news/nf20260710_3.pdf"
+    },
+    {
+     "id": "kokubu-berlin-2027-03",
+     "titel": {
+      "ja": "KOKUBU The Drums of Japan「INFINITY」ベルリン公演（3月）",
+      "de": "KOKUBU The Drums of Japan: INFINITY-Tour 2027 (Berlin, März)"
+     },
+     "start": "2027-03-17",
+     "ende": "2027-03-18",
+     "ort": "Berlin",
+     "url": "https://www.berlin.de/tickets/show/kokubu-the-drums-of-japan/2027-03-17-kokubu-the-drums-of-japan-infinity-tour-2027-72be47e5-c49d-4ab1-ab73-983fec3373ea/"
+    },
+    {
+     "id": "music-of-sho-kuon-2027",
+     "titel": {
+      "ja": "The Music of Sho Kuon（コンツェルトハウス）",
+      "de": "The Music of Sho Kuon"
+     },
+     "start": "2027-03-19",
+     "ende": "2027-03-19",
+     "ort": "Berlin",
+     "url": "https://www.konzerthaus.de/de/programm/the-music-of-sho-kuon/13544"
+    },
+    {
+     "id": "alice-sara-ott-baden-baden-2027",
+     "titel": {
+      "ja": "アリス＝紗良・オット出演 バーデン＝バーデン・イースター音楽祭「合唱幻想曲とモーツァルト：レクイエム」",
+      "de": "Osterfestspiele Baden-Baden: Chorfantasie und Mozart-Requiem mit Alice Sara Ott"
+     },
+     "start": "2027-03-26",
+     "ende": "2027-03-26",
+     "ort": "Baden-Baden",
+     "url": "https://www.festspielhaus.de/en/program/mozart-requiem/97"
+    },
+    {
+     "id": "dso-yamada-dvorak-2027",
+     "titel": {
+      "ja": "山田和樹 指揮 ベルリン・ドイツ交響楽団：ドヴォルザーク チェロ協奏曲（独奏フェランデス）",
+      "de": "Kazuki Yamada und das DSO mit Pablo Ferrández: Lutosławski, Dvořák, Price"
+     },
+     "start": "2027-03-26",
+     "ende": "2027-03-26",
+     "ort": "Berlin",
+     "url": "https://www.dso-berlin.de/en/concert/yamada-philharmonie-berlin-26-03-2027/"
+    },
+    {
+     "id": "mari-fukumoto-orgel-2027",
+     "titel": {
+      "ja": "マリ・フクモト オルガン・アワー（聖土曜日、コンツェルトハウス）",
+      "de": "Orgelstunde am Karsamstag mit Mari Fukumoto"
+     },
+     "start": "2027-03-27",
+     "ende": "2027-03-27",
+     "ort": "Berlin",
+     "url": "https://www.konzerthaus.de/de/programm/orgelstunde-am-karsamstag/12611"
+    },
+    {
+     "id": "animuc-2027",
+     "titel": {
+      "ja": "Animuc 2027（フュルステンフェルトブルック）",
+      "de": "Animuc 2027"
+     },
+     "start": "2027-04-02",
+     "ende": "2027-04-04",
+     "ort": "Fürstenfeldbruck",
+     "url": "https://www.animuc.de/"
+    },
+    {
+     "id": "modern-art-ensemble-kubo-2027",
+     "titel": {
+      "ja": "モダン・アート・アンサンブル：久保摩耶子 新作初演（コンツェルトハウス）",
+      "de": "modern art ensemble: Uraufführung von Mayako Kubo"
+     },
+     "start": "2027-04-04",
+     "ende": "2027-04-04",
+     "ort": "Berlin",
+     "url": "https://www.konzerthaus.de/de/programm/modern-art-ensemble/13220"
+    },
+    {
+     "id": "anna-tsuchiya-koeln-2027",
+     "titel": {
+      "ja": "土屋アンナ ワールドツアー2027 ケルン公演",
+      "de": "Anna Tsuchiya: World Tour 2027 (Köln)"
+     },
+     "start": "2027-04-06",
+     "ende": "2027-04-06",
+     "ort": "Köln",
+     "url": "https://www.koeln.de/event/anna-tsuchiya-world-tour-2027"
+    },
+    {
+     "id": "djg-trier-miso-vortrag-2027",
+     "titel": {
+      "ja": "味噌の講演と試食（トリーア）",
+      "de": "Miso: Vortrag und Verkostung in Trier"
+     },
+     "start": "2027-04-09",
+     "ende": "2027-04-09",
+     "ort": "Trier",
+     "url": "https://djg-trier.de/event/miso-vortrag-und-verkostung/"
+    },
+    {
+     "id": "hikaru-kanki-boulez-2027",
+     "titel": {
+      "ja": "エマ・ニコロフスカ＆神吉駿：Ki i te 日本・ユーゲントシュティール・ジャズ",
+      "de": "Ema Nikolovska & Hikaru Kanki: Ki i te. Japan, Jugendstil, Jazz"
+     },
+     "start": "2027-04-13",
+     "ende": "2027-04-13",
+     "ort": "Berlin",
+     "url": "https://www.boulezsaal.de/de/event/ema-nikolovska-hikaru-kanki-769761"
+    },
+    {
+     "id": "mao-fujita-dortmund-2027",
+     "titel": {
+      "ja": "藤田真央 ピアノ・リサイタル（ドルトムント・コンツェルトハウス）",
+      "de": "Mao Fujita: Klavierabend im Konzerthaus Dortmund (Junge Wilde)"
+     },
+     "start": "2027-04-15",
+     "ende": "2027-04-15",
+     "ort": "Dortmund",
+     "url": "https://www.konzerthaus-dortmund.de/de/programm/15-04-2027-junge-wilde-mao-fujita/"
+    },
+    {
+     "id": "hanacon-2027",
+     "titel": {
+      "ja": "HanaCon 2027（ハノーファー）",
+      "de": "HanaCon 2027 (Hannover)"
+     },
+     "start": "2027-04-24",
+     "ende": "2027-04-25",
+     "ort": "Hannover",
+     "url": "https://www.hanacon.de/"
+    },
+    {
+     "id": "dso-yamada-dream-requiem-2027",
+     "titel": {
+      "ja": "山田和樹 指揮 ベルリン・ドイツ交響楽団：ルーファス・ウェインライト「ドリーム・レクイエム」",
+      "de": "Kazuki Yamada und das DSO: Rufus Wainwrights Dream Requiem"
+     },
+     "start": "2027-04-25",
+     "ende": "2027-04-25",
+     "ort": "Berlin",
+     "url": "https://www.dso-berlin.de/en/concert/yamada-philharmonie-berlin-25-04-2027/"
+    },
+    {
+     "id": "pokishi-con-2-2027",
+     "titel": {
+      "ja": "ポキシ・コン #2（ベルリン・マルツァーン）",
+      "de": "Pokishi Con #2"
+     },
+     "start": "2027-04-25",
+     "ende": "2027-04-25",
+     "ort": "Berlin",
+     "url": "https://pokishi.com/events/"
+    },
+    {
+     "id": "brso-yamada-takemitsu-2027",
+     "titel": {
+      "ja": "山田和樹 指揮 バイエルン放送交響楽団：武満徹、プロコフィエフ、ラフマニノフ",
+      "de": "Kazuki Yamada und das BRSO: Takemitsu, Prokofjew, Rachmaninow"
+     },
+     "start": "2027-04-29",
+     "ende": "2027-04-30",
+     "ort": "München",
+     "url": "https://www.brso.de/en/concerts/kazuki-yamada-anna-vinnitskaya/"
+    },
+    {
+     "id": "konzerthaus-kammerorchester-kusaka-2027",
+     "titel": {
+      "ja": "日下紗矢子指揮 コンツェルトハウス室内管弦楽団",
+      "de": "Konzerthaus Kammerorchester unter Sayako Kusaka"
+     },
+     "start": "2027-05-06",
+     "ende": "2027-05-06",
+     "ort": "Berlin",
+     "url": "https://www.konzerthaus.de/de/programm/konzerthaus-kammerorchester/12635"
+    },
+    {
+     "id": "dso-yamada-berlioz-2027",
+     "titel": {
+      "ja": "山田和樹 指揮 ベルリン・ドイツ交響楽団：ベルリオーズ「幻想交響曲」ほか",
+      "de": "Kazuki Yamada und das DSO mit Jean-Guihen Queyras: Bacewicz, Dutilleux, Berlioz"
+     },
+     "start": "2027-05-07",
+     "ende": "2027-05-08",
+     "ort": "Berlin",
+     "url": "https://www.dso-berlin.de/en/concert/yamada-philharmonie-berlin-07-08-05-2027/"
+    },
+    {
+     "id": "mmc-berlin-2027",
+     "titel": {
+      "ja": "MMC-Berlin 2027（メガ・マンガ・コンベンション）",
+      "de": "MMC-Berlin 2027 (Mega Manga Convention)"
+     },
+     "start": "2027-05-07",
+     "ende": "2027-05-09",
+     "ort": "Berlin",
+     "url": "https://www.mmc-berlin.com/"
+    },
+    {
+     "id": "mao-fujita-elbphilharmonie-2027",
+     "titel": {
+      "ja": "藤田真央 × フランス放送フィルハーモニー管弦楽団（エルプフィルハーモニー）",
+      "de": "Mao Fujita und das Orchestre Philharmonique de Radio France in der Elbphilharmonie"
+     },
+     "start": "2027-05-20",
+     "ende": "2027-05-20",
+     "ort": "Hamburg",
+     "url": "https://www.maisondelaradioetdelamusique.fr/evenement/hambourg-elbphilharmonie-0?s=1382809"
+    },
+    {
+     "id": "dso-yamada-never-give-up-2027",
+     "titel": {
+      "ja": "山田和樹 指揮 ベルリン・ドイツ交響楽団：ファジル・サイ チェロ協奏曲「ネヴァー・ギヴ・アップ」ほか",
+      "de": "Kazuki Yamada und das DSO mit Abel Selaocoe: Say, Schönberg, Strauss"
+     },
+     "start": "2027-05-23",
+     "ende": "2027-05-23",
+     "ort": "Berlin",
+     "url": "https://www.dso-berlin.de/en/concert/yamada-philharmonie-berlin-23-05-2027/"
+    },
+    {
+     "id": "kirschbluetenfest-hamburg-2027",
+     "titel": {
+      "ja": "ハンブルク桜祭り 2027（花火と日本祭）",
+      "de": "Japanisches Kirschblütenfest Hamburg 2027"
+     },
+     "start": "2027-05-28",
+     "ende": "2027-05-30",
+     "ort": "Hamburg",
+     "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/japanisches-kirschbluetenfest"
+    },
+    {
+     "id": "himari-muenchen-2027",
+     "titel": {
+      "ja": "HIMARI ヴァイオリン・リサイタル ミュンヘン（ミュンヘン・ムジーク主催）",
+      "de": "HIMARI (Violine) und Chelsea Wang (Klavier) in München"
+     },
+     "start": "2027-06-03",
+     "ende": "2027-06-03",
+     "ort": "München",
+     "url": "https://himari-info.com/concert/20270603_mm_munich_jp.html"
+    },
+    {
+     "id": "jenaco-2027",
+     "titel": {
+      "ja": "JenaCo 2027（イェーナ）",
+      "de": "JenaCo 2027 (Jena)"
+     },
+     "start": "2027-06-05",
+     "ende": "2027-06-06",
+     "ort": "Jena",
+     "url": "https://www.jenaco.de/"
+    },
+    {
+     "id": "mao-fujita-klavierfestival-ruhr-2027",
+     "titel": {
+      "ja": "藤田真央 ピアノ・リサイタル（ルール・ピアノ・フェスティバル、ボーフム）",
+      "de": "Mao Fujita beim Klavier-Festival Ruhr in Bochum"
+     },
+     "start": "2027-06-05",
+     "ende": "2027-06-05",
+     "ort": "Bochum",
+     "url": "https://www.klavierfestival.de/konzert/2027_mao-fujita/"
+    },
+    {
+     "id": "wie-mai-kai-2027",
+     "titel": {
+      "ja": "Wie.MAI.KAI 2027（フレアスハイム）",
+      "de": "Wie.MAI.KAI 2027 (Flörsheim am Main)"
+     },
+     "start": "2027-06-05",
+     "ende": "2027-06-06",
+     "ort": "Flörsheim am Main",
+     "url": "https://www.wiemaikai.de/"
+    },
+    {
+     "id": "argerich-sakai-duesseldorf-2027",
+     "titel": {
+      "ja": "マルタ・アルゲリッチ＆酒井茜 ピアノ・デュオ（ルール・ピアノ・フェスティバル）",
+      "de": "Martha Argerich und Akane Sakai: Klavierduo beim Klavier-Festival Ruhr"
+     },
+     "start": "2027-06-15",
+     "ende": "2027-06-15",
+     "ort": "Düsseldorf",
+     "url": "https://www.klavierfestival.de/kuenstler/akane-sakai/"
+    },
+    {
+     "id": "japan-filmfest-hamburg-2027",
+     "titel": {
+      "ja": "第28回 ハンブルク日本映画祭",
+      "de": "28. Japan-Filmfest Hamburg"
+     },
+     "start": "2027-06-16",
+     "ende": "2027-06-20",
+     "ort": "Hamburg",
+     "url": "https://jffh.de"
+    },
+    {
+     "id": "mao-fujita-muenchen-2027",
+     "titel": {
+      "ja": "藤田真央 × ミュンヘン・フィルハーモニー管弦楽団（ラハフ・シャニ指揮）",
+      "de": "Mao Fujita und die Münchner Philharmoniker: Beethovens Fünftes Klavierkonzert"
+     },
+     "start": "2027-06-16",
+     "ende": "2027-06-17",
+     "ort": "München",
+     "url": "https://www.mphil.de/en/concerts-tickets/calendar/concerts/beethoven-2027-06-16-19-30-00"
+    },
+    {
+     "id": "anime-messe-babelsberg-2027",
+     "titel": {
+      "ja": "アニメ・メッセ・バーベルスベルク2027",
+      "de": "Anime Messe Babelsberg 2027"
+     },
+     "start": "2027-07-22",
+     "ende": "2027-07-25",
+     "ort": "Potsdam",
+     "url": "https://www.animemesse.de/",
+     "aus_radar": true
+    },
+    {
+     "id": "animagic-2027",
+     "titel": {
+      "ja": "AnimagiC 2027（マンハイム）",
+      "de": "AnimagiC 2027 (Mannheim)"
+     },
+     "start": "2027-07-30",
+     "ende": "2027-08-01",
+     "ort": "Mannheim",
+     "url": "https://animagic.de/",
+     "aus_radar": true
+    },
+    {
+     "id": "main-matsuri-2027",
+     "titel": {
+      "ja": "マイン祭り 2027（オッフェンバッハ）",
+      "de": "Main Matsuri 2027"
+     },
+     "start": "2027-08-13",
+     "ende": "2027-08-15",
+     "ort": "Offenbach am Main",
+     "url": "https://www.main-matsuri.com"
+    },
+    {
+     "id": "nipponcon-bremen-2027",
+     "titel": {
+      "ja": "NipponCon 2027（ブレーメン）",
+      "de": "NipponCon 2027 (Bremen)"
+     },
+     "start": "2027-08-13",
+     "ende": "2027-08-15",
+     "ort": "Bremen",
+     "url": "https://www.nipponcon.de/",
+     "aus_radar": true
+    },
+    {
+     "id": "shiroco-2027",
+     "titel": {
+      "ja": "ShiroCo 2027（ケムニッツ）",
+      "de": "ShiroCo 2027 (Chemnitz)"
+     },
+     "start": "2027-09-04",
+     "ende": "2027-09-05",
+     "ort": "Chemnitz",
+     "url": "https://www.shiroco-chemnitz.de/"
+    },
+    {
+     "id": "mex-2027",
+     "titel": {
+      "ja": "MEX マンガ＆エンターテインメント・エキスポ2027",
+      "de": "MEX Manga & Entertainment Expo 2027"
+     },
+     "start": "2027-10-22",
+     "ende": "2027-10-24",
+     "ort": "Berlin",
+     "url": "https://www.messe-berlin.de/de/veranstaltungen/veranstaltungskalender/",
+     "aus_radar": true
+    }
+   ],
+   "geaendert": [
+    {
+     "id": "kabuki-muenchen",
+     "titel": {
+      "ja": "歌舞伎展：芝居・版画・ファン文化（ミュンヘン五大陸博物館）",
+      "de": "Kabuki: Schauspiel, Drucke, Fankultur"
+     },
+     "start": "2026-10-23",
+     "ende": "2027-05-02",
+     "ort": "München",
+     "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/kabuki-schauspiel-drucke-fankultur",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "",
+       "neu": "9:30 bis 17:30 Uhr"
+      }
+     ]
+    },
+    {
+     "id": "nippon-connection-2027",
+     "titel": {
+      "ja": "第27回 ニッポン・コネクション（フランクフルト）",
+      "de": "27. Nippon Connection Frankfurt"
+     },
+     "start": "2027-06-08",
+     "ende": "2027-06-13",
+     "ort": "Frankfurt am Main",
+     "url": "https://nipponconnection.com",
+     "details": [
+      {
+       "feld": "Ort",
+       "alt": "Künstlerhaus Mousonturm und weitere Spielorte",
+       "neu": "Künstler*innenhaus Mousonturm, Produktionshaus NAXOS und weitere Spielorte"
+      },
+      {
+       "feld": "Adresse",
+       "alt": "Frankfurt am Main",
+       "neu": "Waldschmidtstraße 4, Frankfurt am Main"
+      }
+     ]
+    },
+    {
+     "id": "dokomi-2027",
+     "titel": {
+      "ja": "DoKomi 2027（デュッセルドルフ）",
+      "de": "DoKomi 2027"
+     },
+     "start": "2027-07-09",
+     "ende": "2027-07-11",
+     "ort": "Düsseldorf",
+     "url": "https://www.dokomi.de",
+     "details": [
+      {
+       "feld": "Ort",
+       "alt": "Messe Düsseldorf und Congress Center Süd",
+       "neu": "Messe Düsseldorf"
+      },
+      {
+       "feld": "Uhrzeit",
+       "alt": "",
+       "neu": "Fr 13 bis 20 Uhr, Sa 10 bis 20 Uhr, So 10 bis 18 Uhr"
+      }
+     ]
+    }
+   ],
+   "entfernt": [
+    {
+     "id": "mkg-inspiration-japan",
+     "titel": {
+      "ja": "インスピレーション・ジャパン（ハンブルク美術工芸博物館）",
+      "de": "Inspiration Japan (MK&G Hamburg)"
+     },
+     "start": "2026-12-01",
+     "ende": "2027-01-03",
+     "ort": "Hamburg",
+     "url": "https://www.hamburg.de/kultur/ausstellung/inspiration-japan-381216"
+    },
+    {
+     "id": "planet-wanderer",
+     "titel": {
+      "ja": "ダミアン・ジャレ × 名和晃平『Planet [wanderer]』",
+      "de": "Damien Jalet und Kohei Nawa: Planet [wanderer]"
+     },
+     "start": "2027-01-15",
+     "ende": "2027-01-17",
+     "ort": "Berlin",
+     "url": "https://www.berlinerfestspiele.de/en/programm/2026/focus-japan"
+    }
+   ],
+   "radar": {
+    "neu": 24,
+    "weg": 4
+   }
+  },
+  {
+   "zeit": "2026-12-13T12:31",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Seite: automatische Browser-Übersetzung abschalten (eigener DE-Modus)"
+   ]
+  },
+  {
+   "zeit": "2026-12-13T11:38",
+   "wer": "Claude",
+   "grund": "",
+   "seite": [
+    "Seite: Japanisch als Standardsprache"
+   ]
+  },
+  {
+   "zeit": "2026-12-13T11:34",
+   "wer": "Agent",
+   "grund": "KOYOMI: Kalenderdaten, Seite und woechentliche Pipeline",
+   "start": 20,
+   "seite": [
+    "KOYOMI: Kalenderdaten, Seite und woechentliche Pipeline"
+   ]
+  }
+ ]
+}
