@@ -1,10 +1,15 @@
-# KOYOMI 暦: Anleitung für den wöchentlichen Agenten
+# KOYOMI 暦: Anleitung für den zweiwöchentlichen Agenten
 
-Du pflegst den Japan-Veranstaltungskalender für **engelbart.digital/events**.
-Die Seite liest `data/events.json` live aus diesem Repository. Jede Änderung, die Du
+Du pflegst den Japan-Veranstaltungskalender für **calendar.craftkai.com/deutschland/** (gemeinsame Vorlage mit dem
+Japan-Kalender in `Engelbartjp/kogei-koyomi`, Ordner `shared/`) und **engelbart.digital/events**.
+Beide Seiten lesen `data/events.json` live aus diesem Repository. Jede Änderung, die Du
 auf `main` pushst, ist ohne neues Deployment sofort online.
 
-Lauf: jeden Montag früh (Europe/Berlin). "Diese Woche" = Montag bis Sonntag ab heute.
+Lauf: am 2. und 16. jedes Monats früh (Europe/Berlin). "Diese Woche" = laufende Kalenderwoche, Montag bis Sonntag.
+Wo unten "jede Woche" steht, gilt: in jedem Lauf.
+
+**Reihenfolge bei knappem Webkontingent:** 1. Termine der nächsten 10 Wochen nachprüfen, 2. offene Quellen aus dem
+letzten Protokoll, 3. fällige Quellen und Neues, 4. Empfehlungen für vier Wochen, 5. prüfen, veröffentlichen, Bericht.
 
 ## Der Anspruch
 
@@ -84,7 +89,7 @@ Im Zweifel: **aufnehmen** mit `japan: 1` und den Fall im Protokoll notieren.
 
 ### 2. Bestehende Einträge prüfen
 
-- Alle Events, die in den nächsten 8 Wochen beginnen oder laufen: **jede Woche** an der
+- Alle Events, die in den nächsten 10 Wochen beginnen oder laufen: **in jedem Lauf** an der
   Quelle prüfen (Datum, Uhrzeit, Ort, Preis, Absage, ausverkauft).
 - Alle übrigen Events: wenn `last_checked` älter als 28 Tage ist.
 - Radar: jede Woche prüfen, ob ein Datum bestätigt ist. Dann nach `events` verschieben.
@@ -266,10 +271,12 @@ Bevor ein Kandidat in `events` kommt:
 
 ### 10. Wochen-Highlights
 
-Für den heutigen Montag (`highlights["YYYY-MM-DD"]`):
+Weil nur alle zwei Wochen ein Lauf stattfindet, legst Du die Empfehlungen für **vier Kalenderwochen im Voraus** fest:
+laufende Woche und die drei folgenden. Je Woche ein Eintrag, Schlüssel ist der Montag (`highlights["YYYY-MM-DD"]`).
+Bereits gesetzte Wochen prüfst Du und ersetzt abgesagte Termine. Fehlt eine Woche, wählt die Seite selbst aus und schreibt das dazu.
 
 - genau **1 Berlin-Event** (`berlin`) und **bis zu 2 Events außerhalb Berlins** (`germany`).
-- Alle drei müssen in dieser Woche tatsächlich stattfinden oder laufen.
+- Alle drei müssen in der jeweiligen Woche tatsächlich stattfinden oder laufen.
 - Kriterien: hoher Japanbezug, Besonderheit, "nur diese Woche" oder "letzte Chance",
   Mischung der Kategorien, Business ausdrücklich erlaubt. Kleine, überraschende Formate
   dürfen große schlagen.
@@ -286,14 +293,15 @@ Für den heutigen Montag (`highlights["YYYY-MM-DD"]`):
    `GAP` heißt: die Stadt hat keine Koordinaten auf der Karte. Dann beim Event `lat` und
    `lon` (Zahlen, WGS84, Stadtzentrum) ergänzen. `INFO`-Zeilen zu Ortsteilen
    (Berlin, Hamburg, München, Düsseldorf): Ortsteil nachtragen, wenn der Ort bekannt ist.
-4. Erst wenn alle drei Skripte `OK` melden, veröffentlichen. Musst Du den Lauf vorher
-   beenden (Zeit, Fehler), veröffentliche trotzdem die geprüften Datenänderungen und
-   schreibe im Protokoll und im Bericht genau, was offen geblieben ist.
+4. **Veröffentlicht wird nur, wenn `validate.py` und `check_map.py` mit `OK` enden.** Sonst nichts pushen: Die letzte gute
+   Fassung bleibt online, und Gerd bekommt im Bericht den Grund. Meldet nur `coverage.py` Lücken, weil das Webkontingent
+   verbraucht ist, veröffentlichst Du die geprüften Änderungen und listest die offenen Quellen unter `## Offen` auf.
+   Der nächste Lauf beginnt damit.
 
 ### 12. Veröffentlichen
 
-`meta.updated` (ISO-Zeit mit +01:00/+02:00), `meta.updated_by` = "weekly agent",
-`meta.next_update` = nächster Montag. Commit `KOYOMI KW <nr>: <kurze Zusammenfassung>`
+`meta.updated` (ISO-Zeit mit +01:00/+02:00), `meta.updated_by` = "biweekly agent",
+`meta.next_update` = nächster 2. oder 16.. Commit `KOYOMI KW <nr>: <kurze Zusammenfassung>`
 mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md`
 und ggf. Archiv. Push auf `main`. Die Seite `site/events/index.html` nicht neu bauen.
 

@@ -19,7 +19,7 @@ import sys
 from datetime import date
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CADENCE_DAYS = {"weekly": 6, "biweekly": 14, "monthly": 31}
+CADENCE_DAYS = {"weekly": 6, "biweekly": 13, "monthly": 27}   # Läufe am 2. und 16., Abstand 14 bis 17 Tage
 SOURCE_STATUS = {"new_found", "no_new", "unreachable", "moved"}
 KINDS = {"festival", "convention", "konferenz", "messe", "messeauftritt", "markt",
          "reihe", "natur", "artist", "social", "sonstiges"}
