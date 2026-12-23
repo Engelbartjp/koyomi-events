@@ -2,7 +2,7 @@
   "meta": {
     "name": "KOYOMI 暦",
     "schema_version": 1,
-    "updated": "2026-12-23T00:01:49+01:00",
+    "updated": "2026-12-23T05:38:32+01:00",
     "updated_by": "biweekly agent",
     "next_update": "2027-01-02",
     "note": {
@@ -118,7 +118,12 @@
       "sources": [
         "https://www.koeln.de/event/zum-mondjahr-des-pferdes/2027-01-21/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23",
+      "time": {
+        "ja": "火〜日 11:00〜17:00、第1木曜〜22:00（12月24・25・31日、1月1日休館）",
+        "de": "Di bis So 11 bis 17 Uhr, 1. Donnerstag im Monat bis 22 Uhr (24., 25., 31.12. und 1.1. geschlossen)",
+        "en": "Tue to Sun 11:00 to 17:00, first Thursday of the month until 22:00 (closed 24, 25, 31 Dec and 1 Jan)"
+      }
     },
     {
       "id": "jdzb-perspektiven-in-resonanz",
@@ -568,9 +573,9 @@
         "en": "Kabuki: Theatre, Prints, Fan Culture"
       },
       "summary": {
-        "ja": "3世紀にわたる浮世絵、豪華な衣装、現代の上演映像で歌舞伎の世界を紹介。",
-        "de": "Farbholzschnitte aus über drei Jahrhunderten, prachtvolle Textilien und Filmausschnitte heutiger Inszenierungen.",
-        "en": "Colour woodblock prints spanning more than three centuries, splendid textiles and film clips of present-day productions."
+        "ja": "3世紀にわたる浮世絵、豪華な衣装、現代の上演映像で歌舞伎の世界を紹介。館長ツアー1月31日11時、学芸員ツアー2月7日と3月21日の各14時（1月17日は満席）。",
+        "de": "Farbholzschnitte aus über drei Jahrhunderten, prachtvolle Textilien und Filmausschnitte heutiger Inszenierungen. Führungen: Direktorin am 31.1. um 11 Uhr, Kurator am 7.2. und 21.3. um 14 Uhr (17.1. ausgebucht).",
+        "en": "Colour woodblock prints spanning more than three centuries, splendid textiles and film clips of present-day productions. Tours: with the director on 31 Jan at 11:00, with the curator on 7 Feb and 21 March at 14:00 (17 Jan fully booked)."
       },
       "start": "2026-10-23",
       "end": "2027-05-02",
@@ -583,14 +588,15 @@
       "japan": 3,
       "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/kabuki-schauspiel-drucke-fankultur",
       "source": "muenchen.de",
-      "last_checked": "2026-12-22",
+      "last_checked": "2026-12-23",
       "time": {
         "ja": "火〜日 9:30〜17:30（12月24・25日休館、26日は開館）",
         "de": "Di bis So 9:30 bis 17:30 Uhr (24. und 25.12. geschlossen, 26.12. geöffnet)",
         "en": "Tue to Sun 9:30 to 17:30 (closed 24 and 25 Dec, open 26 Dec)"
       },
       "sources": [
-        "https://www.museum-fuenf-kontinente.de/services/opening-times-and-tickets.html"
+        "https://www.museum-fuenf-kontinente.de/services/opening-times-and-tickets.html",
+        "https://www.museum-fuenf-kontinente.de/programm/kalender"
       ],
       "district": "Lehel"
     },
@@ -1301,7 +1307,7 @@
       "url": "https://www.blog.japan.uni-muenchen.de/events/",
       "source": "blog.japan.uni-muenchen.de",
       "organizer": "Japan-Zentrum der LMU München",
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "lmu-vortrag-shulatov-2026",
@@ -1755,7 +1761,7 @@
       "sources": [
         "https://nipponconnection.com/de/festival/nippon-specials/"
       ],
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "hotaru-madame-claude-2026",
@@ -1789,14 +1795,14 @@
         "de": "Spende",
         "en": "Donation"
       },
-      "url": "https://madameclaude.de/",
+      "url": "https://madameclaude.de/event/hotaru-mirco-magnani-valentina-bardazzijurassique-parque-dj-set/",
       "source": "madameclaude.de",
       "organizer": "Madame Claude",
       "sources": [
         "https://www.regioactive.de/party/experimontag-hotaru-mirco-magnani-valentina-bardazzi-jurassique-parque-dj-set-berlin-madame-claude-2026-12-28-XG99J5FvWT",
         "https://allevents.in/berlin/experimontag-hotaru-mirco-magnani-and-valentina-bardazzi-jurassique-parque-dj-set/200031236045147"
       ],
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "eko-joya-no-kane-2026",
@@ -1837,7 +1843,7 @@
         "https://eko-haus.de/eventmanager/joya-e_2026-12-31/",
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "kyohei-sorita-essen-2026",
@@ -1867,9 +1873,9 @@
       "scale": "medium",
       "japan": 2,
       "price": {
-        "de": "25 bis 75 €",
-        "ja": "25〜75ユーロ",
-        "en": "€25 to €75"
+        "ja": "15〜55ユーロ",
+        "de": "15 bis 55 €",
+        "en": "€15 to €55"
       },
       "url": "https://www.theater-essen.de/programm/a-z/silvesterkonzertbeethoven-gala-141984/",
       "source": "theater-essen.de",
@@ -1877,7 +1883,7 @@
       "sources": [
         "https://kyoheisorita.com/concert/3207/"
       ],
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "eko-gantan-e-2027",
@@ -1918,7 +1924,7 @@
         "https://eko-haus.de/veranstaltungen/",
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "kyohei-sorita-bad-kissingen-2027",
@@ -1957,7 +1963,7 @@
       "sources": [
         "https://kyoheisorita.com/concert/3209/"
       ],
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "kyohei-sorita-weikersheim-2027",
@@ -1996,7 +2002,7 @@
       "sources": [
         "https://kyoheisorita.com/concert/3211/"
       ],
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "ponyo-arsenal-daumenkino-2027",
@@ -2073,7 +2079,7 @@
       "url": "https://eko-haus.de/eventmanager/ausstellung_guenter-figal/",
       "source": "eko-haus.de",
       "organizer": "EKŌ-Haus der Japanischen Kultur e.V.",
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "eko-seminarreihe-japanische-philosophie-2027",
@@ -2110,7 +2116,7 @@
       "url": "https://eko-haus.de/eventmanager/2027-1_seminarreihe-philosophie/",
       "source": "eko-haus.de",
       "organizer": "EKŌ-Haus der Japanischen Kultur e.V.",
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "anime-on-ice-2027",
@@ -2353,9 +2359,9 @@
         "en": "KOKUBU The Drums of Japan: INFINITY Tour 2027 (Germany tour)"
       },
       "summary": {
-        "ja": "和太鼓集団KOKUBUが新作「INFINITY」でドイツ全国47公演。ライプツィヒ、ハンブルク、ハノーファー、ドレスデン、ケルン、マンハイム、ベルリンほか。",
-        "de": "Die Taiko-Gruppe KOKUBU tourt mit der Show Infinity mit 47 Terminen durch Deutschland: Rheinbach (Vorpremiere), Hückelhoven, Ahlen, Soest, Solingen, Lüdenscheid, Koblenz, Göttingen, Leipzig, Magdeburg, Berlin, Lübeck, Emden, Hamburg, Lingen, Osnabrück, Cloppenburg, Paderborn, Hannover, Wolfsburg, Osterode am Harz, Luckenwalde, Dresden, Suhl, Zwickau, Hoyerswerda, Halle, Essen, Dortmund, Krefeld, Köln, Wörth am Rhein, Mannheim, Heidenheim, Coburg, Würzburg, Garching bei München, Rosenheim, Reutlingen, Öhringen, Bad Kissingen, Rüsselsheim, Würselen und Bad Elster.",
-        "en": "Taiko group KOKUBU tours Germany with its show Infinity, playing 47 dates: Rheinbach (preview), Hückelhoven, Ahlen, Soest, Solingen, Lüdenscheid, Koblenz, Göttingen, Leipzig, Magdeburg, Berlin, Lübeck, Emden, Hamburg, Lingen, Osnabrück, Cloppenburg, Paderborn, Hannover, Wolfsburg, Osterode am Harz, Luckenwalde, Dresden, Suhl, Zwickau, Hoyerswerda, Halle, Essen, Dortmund, Krefeld, Köln, Wörth am Rhein, Mannheim, Heidenheim, Coburg, Würzburg, Garching bei München, Rosenheim, Reutlingen, Öhringen, Bad Kissingen, Rüsselsheim, Würselen and Bad Elster."
+        "ja": "和太鼓集団KOKUBUが新作「INFINITY」でドイツ全国48公演。ライプツィヒ、ハンブルク、ハノーファー、ドレスデン、ケルン、マンハイム、ベルリンほか。",
+        "de": "Die Taiko-Gruppe KOKUBU tourt mit der Show Infinity mit 48 Terminen durch Deutschland: Rheinbach (Vorpremiere), Hückelhoven, Ahlen, Soest, Solingen, Lüdenscheid, Koblenz, Göttingen, Leipzig, Magdeburg, Berlin, Lübeck, Emden, Hamburg, Lingen, Osnabrück, Cloppenburg, Paderborn, Hannover, Wolfsburg, Osterode am Harz, Luckenwalde, Dresden, Suhl, Zwickau, Hoyerswerda, Halle, Essen, Dortmund, Krefeld, Köln, Wörth am Rhein, Mannheim, Heidenheim, Coburg, Würzburg, Garching bei München, Rosenheim, Reutlingen, Öhringen, Bad Kissingen, Rüsselsheim, Wiesmoor, Würselen und Bad Elster.",
+        "en": "Taiko group KOKUBU tours Germany with its show Infinity, playing 48 dates: Rheinbach (preview), Hückelhoven, Ahlen, Soest, Solingen, Lüdenscheid, Koblenz, Göttingen, Leipzig, Magdeburg, Berlin, Lübeck, Emden, Hamburg, Lingen, Osnabrück, Cloppenburg, Paderborn, Hannover, Wolfsburg, Osterode am Harz, Luckenwalde, Dresden, Suhl, Zwickau, Hoyerswerda, Halle, Essen, Dortmund, Krefeld, Köln, Wörth am Rhein, Mannheim, Heidenheim, Coburg, Würzburg, Garching bei München, Rosenheim, Reutlingen, Öhringen, Bad Kissingen, Rüsselsheim, Wiesmoor, Würselen and Bad Elster."
       },
       "start": "2027-01-14",
       "end": "2027-08-08",
@@ -2379,7 +2385,7 @@
         "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/kokubu-the-drums-of-japan-infinity-tour-2026-6/",
         "https://www.luebeck-tourismus.de/event/kokubu-the-drums-of-japan-infinity-tour-2027-2al70ze3"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "nippon-cinema-bielefeld-samurai-in-time-2027",
@@ -2807,7 +2813,7 @@
       "url": "https://www.alteoper.de/de/programm/1822-neujahrskonzert/18882",
       "source": "alteoper.de",
       "organizer": "Alte Oper Frankfurt",
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "djg-osnabrueck-shinnenkai-2027",
@@ -2879,7 +2885,7 @@
       },
       "url": "https://eko-haus.de/eventmanager/2027-01-19_film-nitaboh/",
       "source": "eko-haus.de",
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "saxon-japanese-new-years-reception-2027",
@@ -2919,7 +2925,7 @@
       "sources": [
         "https://www.djw.de/de/veranstaltungen/weitere-veranstaltungen/saxon-japanese-new-years-reception"
       ],
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "a-century-in-sound-ctm-2027",
@@ -2995,7 +3001,7 @@
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html",
         "https://www.nrw-forum.de/ausstellungen/asia-pop"
       ],
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "wataru-hisasue-konzerthaus-2027",
@@ -3151,7 +3157,7 @@
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
       "status": "sold_out",
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "mag-c-2027",
@@ -3571,7 +3577,7 @@
       "url": "https://eko-haus.de/eventmanager/kulturseminar-tee_2027-01-29/",
       "source": "eko-haus.de",
       "organizer": "EKŌ-Haus der Japanischen Kultur e.V.",
-      "last_checked": "2026-12-21"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "eko-sumi-e-workshop-2027-01",
@@ -3611,7 +3617,7 @@
       "sources": [
         "https://www.dus.emb-japan.go.jp/itpr_de/veranst_nrw.html"
       ],
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "raku-x-wols-muenchen-2027",
@@ -3764,7 +3770,7 @@
       "url": "https://djg-dresden.de/event/ikebana-workshop-5/",
       "source": "djg-dresden.de",
       "organizer": "Deutsch-Japanische Gesellschaft Dresden e.V.",
-      "last_checked": "2026-12-22"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "kokubu-berlin-2027-01",
@@ -3809,7 +3815,7 @@
         "https://www.mvp.de/berlin/veranstaltungen/kokubu-the-drums-of-japan-infinity-tour-2027-urania-berlin/",
         "https://www.regioactive.de/kokubu/tour-termine-tickets"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "mono-dresden-2027",
@@ -5430,7 +5436,7 @@
         "https://www.mvp.de/berlin/veranstaltungen/kokubu-the-drums-of-japan-infinity-tour-2027-urania-berlin/",
         "https://www.berlin.de/en/tickets/show/kokubu-the-drums-of-japan-c61ab0ae-51fa-4b8d-85ff-703e00142860/"
       ],
-      "last_checked": "2026-12-13"
+      "last_checked": "2026-12-23"
     },
     {
       "id": "mcc-leipzig-2027",
@@ -5835,7 +5841,7 @@
       "url": "https://djg-dresden.de/event/ikebana-workshop-6/",
       "source": "djg-dresden.de",
       "organizer": "Deutsch-Japanische Gesellschaft Dresden e.V.",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-23",
       "note": {
         "de": "Leitung Anna Klukowska-Kahlenberg; 7 Plätze; Anmeldung und Zahlung bis 25.3.2027.",
         "ja": "講師アンナ・クルコフスカ＝カーレンベルク。定員7名、申込・支払いは2027年3月25日まで。",
@@ -7900,7 +7906,15 @@
       "tags": [
         "Anime-Songs"
       ],
-      "last_checked": "2026-12-14"
+      "last_checked": "2026-12-23",
+      "time": {
+        "ja": "20:45〜（開場は45分前）",
+        "de": "20:45 Uhr (Einlass 45 Minuten vorher)",
+        "en": "20:45 (doors 45 minutes before)"
+      },
+      "sources": [
+        "https://www.dreamlight-labs.com/en/concert/6ac64e9eba0e8d746389e735"
+      ]
     },
     {
       "id": "animesy-hamburg-2027",
@@ -9678,6 +9692,778 @@
       "japan": 2,
       "url": "https://samt-con.de/tickets",
       "source": "samt-con.de",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "grenzgang-roadtrip-japan-aachen-2027",
+      "title": {
+        "ja": "ライブ・レポート「ロードトリップ・ジャパン」（アーヘン）",
+        "de": "Roadtrip Japan: Live-Reportage von David Groß (Aachen)",
+        "en": "Roadtrip Japan: live travel show by David Groß (Aachen)"
+      },
+      "summary": {
+        "ja": "日本在住のオーストリア人映像作家ダーヴィト・グロースが、フードトラックで本州から九州まで2000キロ余りを旅した記録を大画面と語りで紹介。",
+        "de": "Der in Japan lebende Filmemacher David Groß erzählt auf Großleinwand von über 2.000 Kilometern im Foodtruck von Honshu bis Kyushu, von Fukushima, Begegnungen und der Philosophie des Mottainai.",
+        "en": "Japan-based Austrian filmmaker David Groß tells of more than 2,000 kilometres in a food truck from Honshu to Kyushu, of Fukushima, chance encounters and the mottainai philosophy."
+      },
+      "start": "2027-03-06",
+      "end": "2027-03-06",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "14:00〜16:30",
+        "de": "14 bis 16:30 Uhr",
+        "en": "14:00 to 16:30"
+      },
+      "city": "Aachen",
+      "venue": "Eden Palast",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.grenzgang.de/programm/roadtrip-japan/",
+      "source": "grenzgang.de",
+      "organizer": "GRENZGANG",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Film"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "grenzgang-roadtrip-japan-duesseldorf-2027",
+      "title": {
+        "ja": "ライブ・レポート「ロードトリップ・ジャパン」（デュッセルドルフ）",
+        "de": "Roadtrip Japan: Live-Reportage von David Groß (Düsseldorf)",
+        "en": "Roadtrip Japan: live travel show by David Groß (Düsseldorf)"
+      },
+      "summary": {
+        "ja": "日本在住のオーストリア人映像作家ダーヴィト・グロースが、フードトラックで本州から九州まで2000キロ余りを旅した記録を大画面と語りで紹介。",
+        "de": "Der in Japan lebende Filmemacher David Groß erzählt auf Großleinwand von über 2.000 Kilometern im Foodtruck von Honshu bis Kyushu, von Fukushima, Begegnungen und der Philosophie des Mottainai.",
+        "en": "Japan-based Austrian filmmaker David Groß tells of more than 2,000 kilometres in a food truck from Honshu to Kyushu, of Fukushima, chance encounters and the mottainai philosophy."
+      },
+      "start": "2027-03-07",
+      "end": "2027-03-07",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "13:30〜16:00",
+        "de": "13:30 bis 16 Uhr",
+        "en": "13:30 to 16:00"
+      },
+      "city": "Düsseldorf",
+      "district": "Stadtmitte",
+      "venue": "Savoy Theater",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.grenzgang.de/programm/roadtrip-japan/",
+      "source": "grenzgang.de",
+      "organizer": "GRENZGANG",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Film"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "grenzgang-roadtrip-japan-bochum-2027",
+      "title": {
+        "ja": "ライブ・レポート「ロードトリップ・ジャパン」（ボーフム）",
+        "de": "Roadtrip Japan: Live-Reportage von David Groß (Bochum)",
+        "en": "Roadtrip Japan: live travel show by David Groß (Bochum)"
+      },
+      "summary": {
+        "ja": "日本在住のオーストリア人映像作家ダーヴィト・グロースが、フードトラックで本州から九州まで2000キロ余りを旅した記録を大画面と語りで紹介。",
+        "de": "Der in Japan lebende Filmemacher David Groß erzählt auf Großleinwand von über 2.000 Kilometern im Foodtruck von Honshu bis Kyushu, von Fukushima, Begegnungen und der Philosophie des Mottainai.",
+        "en": "Japan-based Austrian filmmaker David Groß tells of more than 2,000 kilometres in a food truck from Honshu to Kyushu, of Fukushima, chance encounters and the mottainai philosophy."
+      },
+      "start": "2027-03-09",
+      "end": "2027-03-09",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜21:30",
+        "de": "19 bis 21:30 Uhr",
+        "en": "19:00 to 21:30"
+      },
+      "city": "Bochum",
+      "venue": "Bahnhof Langendreer",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.grenzgang.de/programm/roadtrip-japan/",
+      "source": "grenzgang.de",
+      "organizer": "GRENZGANG",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Film"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "grenzgang-roadtrip-japan-muenster-2027",
+      "title": {
+        "ja": "ライブ・レポート「ロードトリップ・ジャパン」（ミュンスター）",
+        "de": "Roadtrip Japan: Live-Reportage von David Groß (Münster)",
+        "en": "Roadtrip Japan: live travel show by David Groß (Münster)"
+      },
+      "summary": {
+        "ja": "日本在住のオーストリア人映像作家ダーヴィト・グロースが、フードトラックで本州から九州まで2000キロ余りを旅した記録を大画面と語りで紹介。",
+        "de": "Der in Japan lebende Filmemacher David Groß erzählt auf Großleinwand von über 2.000 Kilometern im Foodtruck von Honshu bis Kyushu, von Fukushima, Begegnungen und der Philosophie des Mottainai.",
+        "en": "Japan-based Austrian filmmaker David Groß tells of more than 2,000 kilometres in a food truck from Honshu to Kyushu, of Fukushima, chance encounters and the mottainai philosophy."
+      },
+      "start": "2027-03-10",
+      "end": "2027-03-10",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜21:30",
+        "de": "19 bis 21:30 Uhr",
+        "en": "19:00 to 21:30"
+      },
+      "city": "Münster",
+      "venue": "Konzertsaal Friedenskapelle",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.grenzgang.de/programm/roadtrip-japan/",
+      "source": "grenzgang.de",
+      "organizer": "GRENZGANG",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Film"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "grenzgang-roadtrip-japan-krefeld-2027",
+      "title": {
+        "ja": "ライブ・レポート「ロードトリップ・ジャパン」（クレーフェルト）",
+        "de": "Roadtrip Japan: Live-Reportage von David Groß (Krefeld)",
+        "en": "Roadtrip Japan: live travel show by David Groß (Krefeld)"
+      },
+      "summary": {
+        "ja": "日本在住のオーストリア人映像作家ダーヴィト・グロースが、フードトラックで本州から九州まで2000キロ余りを旅した記録を大画面と語りで紹介。",
+        "de": "Der in Japan lebende Filmemacher David Groß erzählt auf Großleinwand von über 2.000 Kilometern im Foodtruck von Honshu bis Kyushu, von Fukushima, Begegnungen und der Philosophie des Mottainai.",
+        "en": "Japan-based Austrian filmmaker David Groß tells of more than 2,000 kilometres in a food truck from Honshu to Kyushu, of Fukushima, chance encounters and the mottainai philosophy."
+      },
+      "start": "2027-03-11",
+      "end": "2027-03-11",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜21:30",
+        "de": "19 bis 21:30 Uhr",
+        "en": "19:00 to 21:30"
+      },
+      "city": "Krefeld",
+      "venue": "Kulturfabrik Krefeld",
+      "address": "Dießemer Straße 13, 47799 Krefeld",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "26.85ユーロ〜",
+        "de": "ab 26,85 €",
+        "en": "From €26.85"
+      },
+      "url": "https://www.grenzgang.de/programm/roadtrip-japan/",
+      "source": "grenzgang.de",
+      "organizer": "GRENZGANG",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Film"
+      ],
+      "sources": [
+        "https://www.mvp.de/krefeld/veranstaltungen/grenzgang-roadtrip-japan-zwischen-kulturschock-und-kirschbluete/"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "grenzgang-roadtrip-japan-bonn-2027",
+      "title": {
+        "ja": "ライブ・レポート「ロードトリップ・ジャパン」（ボン）",
+        "de": "Roadtrip Japan: Live-Reportage von David Groß (Bonn)",
+        "en": "Roadtrip Japan: live travel show by David Groß (Bonn)"
+      },
+      "summary": {
+        "ja": "日本在住のオーストリア人映像作家ダーヴィト・グロースが、フードトラックで本州から九州まで2000キロ余りを旅した記録を大画面と語りで紹介。",
+        "de": "Der in Japan lebende Filmemacher David Groß erzählt auf Großleinwand von über 2.000 Kilometern im Foodtruck von Honshu bis Kyushu, von Fukushima, Begegnungen und der Philosophie des Mottainai.",
+        "en": "Japan-based Austrian filmmaker David Groß tells of more than 2,000 kilometres in a food truck from Honshu to Kyushu, of Fukushima, chance encounters and the mottainai philosophy."
+      },
+      "start": "2027-03-12",
+      "end": "2027-03-12",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "20:00〜22:30",
+        "de": "20 bis 22:30 Uhr",
+        "en": "20:00 to 22:30"
+      },
+      "city": "Bonn",
+      "venue": "WOKI",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.grenzgang.de/programm/roadtrip-japan/",
+      "source": "grenzgang.de",
+      "organizer": "GRENZGANG",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Film"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "grenzgang-roadtrip-japan-kerpen-2027",
+      "title": {
+        "ja": "ライブ・レポート「ロードトリップ・ジャパン」（ケルペン）",
+        "de": "Roadtrip Japan: Live-Reportage von David Groß (Kerpen)",
+        "en": "Roadtrip Japan: live travel show by David Groß (Kerpen)"
+      },
+      "summary": {
+        "ja": "日本在住のオーストリア人映像作家ダーヴィト・グロースが、フードトラックで本州から九州まで2000キロ余りを旅した記録を大画面と語りで紹介。",
+        "de": "Der in Japan lebende Filmemacher David Groß erzählt auf Großleinwand von über 2.000 Kilometern im Foodtruck von Honshu bis Kyushu, von Fukushima, Begegnungen und der Philosophie des Mottainai.",
+        "en": "Japan-based Austrian filmmaker David Groß tells of more than 2,000 kilometres in a food truck from Honshu to Kyushu, of Fukushima, chance encounters and the mottainai philosophy."
+      },
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜21:30",
+        "de": "19 bis 21:30 Uhr",
+        "en": "19:00 to 21:30"
+      },
+      "city": "Kerpen",
+      "venue": "Capitol Theater",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.grenzgang.de/programm/roadtrip-japan/",
+      "source": "grenzgang.de",
+      "organizer": "GRENZGANG",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Film"
+      ],
+      "lat": 50.87,
+      "lon": 6.696,
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "grenzgang-roadtrip-japan-koeln-2027",
+      "title": {
+        "ja": "ライブ・レポート「ロードトリップ・ジャパン」（ケルン）",
+        "de": "Roadtrip Japan: Live-Reportage von David Groß (Köln)",
+        "en": "Roadtrip Japan: live travel show by David Groß (Köln)"
+      },
+      "summary": {
+        "ja": "日本在住のオーストリア人映像作家ダーヴィト・グロースが、フードトラックで本州から九州まで2000キロ余りを旅した記録を大画面と語りで紹介。",
+        "de": "Der in Japan lebende Filmemacher David Groß erzählt auf Großleinwand von über 2.000 Kilometern im Foodtruck von Honshu bis Kyushu, von Fukushima, Begegnungen und der Philosophie des Mottainai.",
+        "en": "Japan-based Austrian filmmaker David Groß tells of more than 2,000 kilometres in a food truck from Honshu to Kyushu, of Fukushima, chance encounters and the mottainai philosophy."
+      },
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "14:00〜16:30",
+        "de": "14 bis 16:30 Uhr",
+        "en": "14:00 to 16:30"
+      },
+      "city": "Köln",
+      "district": "Altstadt-Süd",
+      "venue": "Bürgerhaus Stollwerck",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.grenzgang.de/programm/roadtrip-japan/",
+      "source": "grenzgang.de",
+      "organizer": "GRENZGANG",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Film"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "bolch-multivision-japan-heidelberg-2027",
+      "title": {
+        "ja": "マルチビジョン・ショー「日本」（ハイデルベルク）",
+        "de": "WunderWelten im Augustinum: Japan mit Oliver Bolch (Heidelberg)",
+        "en": "WunderWelten at the Augustinum: Japan with Oliver Bolch (Heidelberg)"
+      },
+      "summary": {
+        "ja": "写真家オリヴァー・ボルヒが東京、富士山、京都から屋久島、北海道までを写真と語りで案内。",
+        "de": "Der Fotograf Oliver Bolch zeigt Japan von Tokio, Fuji und Kyoto über Nara und Miyajima bis Yakushima und Hokkaido.",
+        "en": "Photographer Oliver Bolch presents Japan from Tokyo, Mount Fuji and Kyoto via Nara and Miyajima to Yakushima and Hokkaido."
+      },
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "15:30〜（開場15:00）",
+        "de": "15:30 Uhr (Einlass 15 Uhr)",
+        "en": "15:30 (doors 15:00)"
+      },
+      "city": "Heidelberg",
+      "venue": "Augustinum Heidelberg, Theatersaal",
+      "address": "Jaspersstraße 2, 69126 Heidelberg",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "16〜18ユーロ",
+        "de": "16 bis 18 €",
+        "en": "€16 to €18"
+      },
+      "url": "https://www.guidle.com/de/veranstaltungen/deutschland/heidelberg/wunderwelten-im-augustinum-japan-live-reportage-von-und-mit-oliver-bolch_Ag7PaMm",
+      "source": "guidle.com",
+      "organizer": "Collegium Augustinum gGmbH, Wohnstift Heidelberg",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Fotografie"
+      ],
+      "sources": [
+        "https://www.mvp.de/heidelberg/veranstaltungen/wunderwelten-im-augustinum-japan-live-reportage-von-und-mit/"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "sachiko-furuhata-leipzig-2027-01",
+      "title": {
+        "ja": "古畑祥子 ピアノ・リサイタル「ショパン・ピアノ」（ライプツィヒ）",
+        "de": "Sachiko Furuhata: Klavierabend Chopin Piano (Leipzig)",
+        "en": "Sachiko Furuhata: piano recital Chopin Piano (Leipzig)"
+      },
+      "summary": {
+        "ja": "ピアニスト古畑祥子がゲヴァントハウスのメンデルスゾーン・ザールに出演。ショパンのノクターンと練習曲、ムソルグスキー《展覧会の絵》。",
+        "de": "Die japanische Pianistin Sachiko Furuhata spielt im Mendelssohn-Saal des Gewandhauses: Nocturnes und Etüden von Chopin, das Andante spianato und Mussorgskis Bilder einer Ausstellung.",
+        "en": "Japanese pianist Sachiko Furuhata plays the Mendelssohn-Saal of the Gewandhaus: Chopin nocturnes and études, the Andante spianato and Mussorgsky's Pictures at an Exhibition."
+      },
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "17:00〜",
+        "de": "17 Uhr",
+        "en": "17:00"
+      },
+      "city": "Leipzig",
+      "venue": "Gewandhaus zu Leipzig, Mendelssohn-Saal",
+      "address": "Augustusplatz 8, 04109 Leipzig",
+      "category": "stage",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "28.39〜42.69ユーロ",
+        "de": "28,39 bis 42,69 €",
+        "en": "€28.39 to €42.69"
+      },
+      "url": "https://www.gewandhausorchester.de/veranstaltung/chopin-piano-10552/",
+      "source": "gewandhausorchester.de",
+      "organizer": "SF Music Promotion",
+      "sources": [
+        "https://www.regioactive.de/sachiko-furuhata-kersting/tour-termine-tickets"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "sachiko-furuhata-leipzig-2027-05",
+      "title": {
+        "ja": "古畑祥子 ピアノ・リサイタル「ショパン・ピアノ」（ライプツィヒ）",
+        "de": "Sachiko Furuhata: Klavierabend Chopin Piano (Leipzig)",
+        "en": "Sachiko Furuhata: piano recital Chopin Piano (Leipzig)"
+      },
+      "summary": {
+        "ja": "ピアニスト古畑祥子がゲヴァントハウスのメンデルスゾーン・ザールに出演。ショパンのノクターンと練習曲、リスト《愛の夢》第3番、《ダンテを読んで》ほか。",
+        "de": "Die japanische Pianistin Sachiko Furuhata spielt im Mendelssohn-Saal des Gewandhauses: Nocturnes und Etüden von Chopin, dazu Liszt mit Liebestraum Nr. 3 und Après une lecture de Dante.",
+        "en": "Japanese pianist Sachiko Furuhata plays the Mendelssohn-Saal of the Gewandhaus: Chopin nocturnes and études, plus Liszt with Liebestraum No. 3 and Après une lecture de Dante."
+      },
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "17:00〜",
+        "de": "17 Uhr",
+        "en": "17:00"
+      },
+      "city": "Leipzig",
+      "venue": "Gewandhaus zu Leipzig, Mendelssohn-Saal",
+      "address": "Augustusplatz 8, 04109 Leipzig",
+      "category": "stage",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "27.39〜40.39ユーロ",
+        "de": "27,39 bis 40,39 €",
+        "en": "€27.39 to €40.39"
+      },
+      "url": "https://www.gewandhausorchester.de/veranstaltung/chopin-piano-10387/",
+      "source": "gewandhausorchester.de",
+      "organizer": "SF Music Promotion",
+      "sources": [
+        "https://www.regioactive.de/sachiko-furuhata-kersting/tour-termine-tickets"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "mvhs-japan-europaeische-musik-2027",
+      "title": {
+        "ja": "レクチャー・コンサート「日本とヨーロッパ音楽」（ミュンヘン市民大学）",
+        "de": "Zwischen Tradition und westlichem Einfluss: Japan und die europäische Musik",
+        "en": "Between tradition and Western influence: Japan and European music"
+      },
+      "summary": {
+        "ja": "音楽学者のKumi Konaga博士が開国後の日本の西洋音楽受容と「君が代」の五つの版を語り、Akie Nakayamaがベートーヴェン、吉松隆、ラフマニノフを弾く。",
+        "de": "Konzert mit Vortrag: Die Musikwissenschaftlerin Dr. Kumi Konaga spricht über Japans Begegnung mit westlicher Musik und fünf Fassungen der Nationalhymne, Akie Nakayama spielt Beethoven, Yoshimatsu und Rachmaninow.",
+        "en": "Concert with talk: musicologist Dr Kumi Konaga on Japan's encounter with Western music and five versions of the national anthem, with Akie Nakayama playing Beethoven, Yoshimatsu and Rachmaninoff."
+      },
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "19:00〜20:30",
+        "de": "19 bis 20:30 Uhr",
+        "en": "19:00 to 20:30"
+      },
+      "city": "München",
+      "district": "Pasing",
+      "venue": "MVHS in Pasing",
+      "address": "Bäckerstraße 14, 81241 München",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "25ユーロ",
+        "de": "25 €",
+        "en": "€25"
+      },
+      "url": "https://www.mvhs.de/kurse/muenchen-unsere-stadt/zwischen-tradition-und-westlichem-einfluss-japan-und-die-europaeische-musik/konzert-mit-vortrag-460-C-X125101",
+      "source": "mvhs.de",
+      "organizer": "Münchner Volkshochschule, Asia-Europe Academy Förderkreis klassischer Musik e. V.",
+      "tags": [
+        "Vortrag",
+        "Konzert"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "mvhs-was-sie-ueber-japan-wissen-wollten-2027",
+      "title": {
+        "ja": "講演「日本についてずっと知りたかったこと」（ミュンヘン市民大学）",
+        "de": "Was Sie schon immer über Japan wissen wollten (Vortrag)",
+        "en": "What you always wanted to know about Japan (talk)"
+      },
+      "summary": {
+        "ja": "パウルス・カウフマン博士による日本入門の講演。ドイツ語。",
+        "de": "Vortragsabend der Münchner Volkshochschule mit Dr. Paulus Kaufmann.",
+        "en": "An evening talk at the Münchner Volkshochschule with Dr Paulus Kaufmann, in German."
+      },
+      "start": "2027-02-01",
+      "end": "2027-02-01",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "18:00〜",
+        "de": "18 Uhr",
+        "en": "18:00"
+      },
+      "city": "München",
+      "district": "Haidhausen",
+      "venue": "MVHS, Einstein 28",
+      "address": "Einsteinstraße 28, 81675 München",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "9ユーロ",
+        "de": "9 €",
+        "en": "€9"
+      },
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/mvhs-unterwegs/vortraege/asien-neuseeland/was-sie-schon-immer-ueber-japan-wissen-wollten-460-C-X183620",
+      "source": "mvhs.de",
+      "organizer": "Münchner Volkshochschule",
+      "tags": [
+        "Vortrag"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "mfk-manga-workshop-2027-01",
+      "title": {
+        "ja": "マンガ・ワークショップ（ミュンヘン五大陸博物館）",
+        "de": "Manga-Workshop im Museum Fünf Kontinente",
+        "en": "Manga workshop at the Museum Fünf Kontinente"
+      },
+      "summary": {
+        "ja": "コミック作家ベリン・ヨストとオリジナルのマンガキャラクターを描く。11時は若者と大人向け、14時は10歳以上の子ども向け。",
+        "de": "Mit der Comiczeichnerin Berrin Jost die eigene Mangafigur zeichnen: um 11 Uhr für Jugendliche und Erwachsene, um 14 Uhr für Kinder ab 10. Anmeldung per E-Mail an das Museum.",
+        "en": "Draw your own manga character with comic artist Berrin Jost: 11:00 for teens and adults, 14:00 for children aged 10 and up. Register with the museum by email."
+      },
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "11:00〜／14:00〜",
+        "de": "11 und 14 Uhr",
+        "en": "11:00 and 14:00"
+      },
+      "city": "München",
+      "district": "Lehel",
+      "venue": "Museum Fünf Kontinente",
+      "address": "Maximilianstraße 42, 80538 München",
+      "category": "pop",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "18ユーロ（材料費込み、11時の回）",
+        "de": "18 € inkl. Material (Workshop um 11 Uhr)",
+        "en": "€18 incl. materials (11:00 workshop)"
+      },
+      "url": "https://www.museum-fuenf-kontinente.de/programm/kalender/2027/januar/manga-workshop-jugendliche-erwachsene",
+      "source": "museum-fuenf-kontinente.de",
+      "organizer": "Museum Fünf Kontinente",
+      "parent": "kabuki-muenchen",
+      "sources": [
+        "https://www.museum-fuenf-kontinente.de/programm/kalender/2027/januar/manga-workshop-kinder"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "mfk-marzipan-tanpopo-2027-01",
+      "title": {
+        "ja": "日本の甘い芸術：洋菓子店タンポポのマジパン教室",
+        "de": "Süße Kunst aus Japan: Marzipan-Workshop mit der Konditorei Tanpopo",
+        "en": "Sweet art from Japan: marzipan workshop with Konditorei Tanpopo"
+      },
+      "summary": {
+        "ja": "タンポポのオーナー菓子職人、岡田さんの指導で招き猫と着物姿の女性をマジパンで作る。初心者歓迎、お茶とケーキ付き。",
+        "de": "Konditormeisterin Kanako Okada zeigt, wie aus Marzipan eine Winkekatze und eine Frau im traditionellen Gewand entstehen. Ohne Vorkenntnisse, mit Tee und Kuchen. Anmeldung per E-Mail an das Museum.",
+        "en": "Master confectioner Kanako Okada shows how to shape a maneki-neko and a woman in traditional dress from marzipan. No experience needed, tea and cake included. Register with the museum by email."
+      },
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "14:00〜",
+        "de": "14 Uhr",
+        "en": "14:00"
+      },
+      "city": "München",
+      "district": "Lehel",
+      "venue": "Museum Fünf Kontinente",
+      "address": "Maximilianstraße 42, 80538 München",
+      "category": "food",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "45ユーロ（材料、お茶、ケーキ込み）",
+        "de": "45 € inkl. Material, Tee und Kuchen",
+        "en": "€45 incl. materials, tea and cake"
+      },
+      "url": "https://www.museum-fuenf-kontinente.de/programm/kalender/2027/januar/suesse-kunst-japan-marzipan-workshop-konditorei-tanpopo",
+      "source": "museum-fuenf-kontinente.de",
+      "organizer": "Museum Fünf Kontinente",
+      "parent": "kabuki-muenchen",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "mfk-keshigomu-hanga-2027-02",
+      "title": {
+        "ja": "消しゴム版画ワークショップ（ミュンヘン五大陸博物館）",
+        "de": "Keshigomu Hanga: japanischer Radiergummi-Druck",
+        "en": "Keshigomu hanga: Japanese eraser printing"
+      },
+      "summary": {
+        "ja": "柔らかいゴム板に自分の図柄を彫り、紙に刷る。6日は大人向け、7日11時からは13歳以上の若者向け。",
+        "de": "Ein eigenes Motiv in eine weiche Gummiplatte schnitzen und auf Papier drucken: am 6.2. für Erwachsene, am 7.2. um 11 Uhr für Jugendliche ab 13. Anmeldung per E-Mail an das Museum.",
+        "en": "Carve your own motif into a soft rubber block and print it on paper: 6 Feb for adults, 7 Feb at 11:00 for teens aged 13 and up. Register with the museum by email."
+      },
+      "start": "2027-02-06",
+      "end": "2027-02-07",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "6日 10:00〜16:00／7日 11:00〜",
+        "de": "6.2. 10 bis 16 Uhr, 7.2. ab 11 Uhr",
+        "en": "6 Feb 10:00 to 16:00, 7 Feb from 11:00"
+      },
+      "city": "München",
+      "district": "Lehel",
+      "venue": "Museum Fünf Kontinente",
+      "address": "Maximilianstraße 42, 80538 München",
+      "category": "art",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "大人90ユーロ（材料費、歌舞伎展入場料込み）",
+        "de": "Erwachsene 90 € inkl. Material und Eintritt in die Kabuki-Ausstellung",
+        "en": "Adults €90 incl. materials and Kabuki exhibition admission"
+      },
+      "url": "https://www.museum-fuenf-kontinente.de/programm/kalender/2027/februar/keshigomu-hanga-japanischer-radiergummi-druck-erwachsene",
+      "source": "museum-fuenf-kontinente.de",
+      "organizer": "Museum Fünf Kontinente",
+      "parent": "kabuki-muenchen",
+      "sources": [
+        "https://www.museum-fuenf-kontinente.de/programm/kalender/2027/februar/keshigomu-hanga-japanischer-radiergummi-druck-jugendliche"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "mfk-sakura-krepppapier-2027-03",
+      "title": {
+        "ja": "クレープ紙で作る桜の枝（ミュンヘン五大陸博物館）",
+        "de": "Sakura aus Krepppapier: Papierblumen-Workshop",
+        "en": "Sakura from crepe paper: paper flower workshop"
+      },
+      "summary": {
+        "ja": "クレープ紙で桜の枝を作る大人向けワークショップ。切り方や花びらの形づくりを学ぶ。初心者も歓迎。",
+        "de": "Erwachsene fertigen einen Kirschblütenzweig aus Krepppapier, mit Materialkunde, Schneide- und Formtechniken. Für Anfänger und Fortgeschrittene. Anmeldung per E-Mail an das Museum.",
+        "en": "Adults craft a cherry blossom branch from crepe paper and learn cutting and shaping techniques. For beginners and advanced makers. Register with the museum by email."
+      },
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "13:00〜16:00",
+        "de": "13 bis 16 Uhr",
+        "en": "13:00 to 16:00"
+      },
+      "city": "München",
+      "district": "Lehel",
+      "venue": "Museum Fünf Kontinente",
+      "address": "Maximilianstraße 42, 80538 München",
+      "category": "art",
+      "scale": "small",
+      "japan": 2,
+      "price": {
+        "ja": "45ユーロ（材料費、歌舞伎展入場料込み）",
+        "de": "45 € inkl. Material und Eintritt in die Kabuki-Ausstellung",
+        "en": "€45 incl. materials and Kabuki exhibition admission"
+      },
+      "url": "https://www.museum-fuenf-kontinente.de/programm/kalender/2027/maerz/papierblumen-workshop-sakura-kirschbluete-krepppapier",
+      "source": "museum-fuenf-kontinente.de",
+      "organizer": "Museum Fünf Kontinente",
+      "parent": "kabuki-muenchen",
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "mkg-teezeremonie-hamburg-2027",
+      "title": {
+        "ja": "ハンブルク美術工芸博物館の茶会（茶室・Shōseian）",
+        "de": "Japanische Teezeremonie im MK&G Hamburg",
+        "en": "Japanese tea ceremony at the MK&G Hamburg"
+      },
+      "summary": {
+        "ja": "館内の茶室Shōseianで裏千家の点前を解説付きで披露。1月17日、2月21日、3月21日。",
+        "de": "Im Teehaus Shōseian des Museums wird die Teezeremonie nach der Urasenke-Schule vorgeführt und erklärt: am 17.1., 21.2. und 21.3.",
+        "en": "The tea ceremony in the Urasenke tradition, shown and explained in the museum's Shōseian teahouse: 17 Jan, 21 Feb and 21 March."
+      },
+      "start": "2027-01-17",
+      "end": "2027-03-21",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "各日14:00〜",
+        "de": "jeweils ab 14 Uhr",
+        "en": "from 14:00 each day"
+      },
+      "city": "Hamburg",
+      "district": "St. Georg",
+      "venue": "Museum für Kunst und Gewerbe Hamburg, Teehaus Shōseian",
+      "address": "Steintorplatz, 20099 Hamburg",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "2026年5月の回は6ユーロ（入館料別）",
+        "de": "Im Mai 2026 waren es 6 € zuzüglich Museumseintritt",
+        "en": "In May 2026 it was €6 plus museum admission"
+      },
+      "url": "https://www.mkg-hamburg.de/en/events/japanische-teezeremonie-36",
+      "source": "mkg-hamburg.de",
+      "organizer": "Museum für Kunst und Gewerbe Hamburg",
+      "sources": [
+        "https://www.mkg-hamburg.de/veranstaltungen/japanische-teezeremonie"
+      ],
+      "tags": [
+        "Teezeremonie"
+      ],
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "marske-japan-multivision-itzehoe-2027",
+      "title": {
+        "ja": "マルチビジョン・ショー「日本 日出ずる国へ」（イツェホー）",
+        "de": "Japan: Im Land der aufgehenden Sonne, Multivisionsshow von Roland Marske (Itzehoe)",
+        "en": "Japan: Im Land der aufgehenden Sonne, multivision show by Roland Marske (Itzehoe)"
+      },
+      "summary": {
+        "ja": "ベルリンの写真家ローランド・マルスケが、日本の文化、おもてなし、食、日常を写真と語りで紹介。",
+        "de": "Der Berliner Journalist und Fotograf Roland Marske zeigt Kultur, Gastfreundschaft, Küche und Alltag Japans, von vollen U-Bahnen bis zu komplizierten Toiletten.",
+        "en": "Berlin journalist and photographer Roland Marske presents Japan's culture, hospitality, food and everyday life, from packed subways to complicated toilets."
+      },
+      "start": "2027-02-28",
+      "end": "2027-02-28",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "11:00〜",
+        "de": "11 Uhr",
+        "en": "11:00"
+      },
+      "city": "Itzehoe",
+      "venue": "theater itzehoe",
+      "address": "Theaterplatz 1, 25524 Itzehoe",
+      "category": "community",
+      "scale": "small",
+      "japan": 3,
+      "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/japan-2/",
+      "source": "hamburg-tourism.de",
+      "tags": [
+        "Vortrag",
+        "Reisebericht",
+        "Fotografie"
+      ],
+      "lat": 53.925,
+      "lon": 9.516,
+      "last_checked": "2026-12-23"
+    },
+    {
+      "id": "mok-japan-workshops-koeln-2027",
+      "title": {
+        "ja": "ケルン東洋美術館の日本ワークショップ：襤褸、書道、生け花",
+        "de": "Japan-Workshops im Museum für Ostasiatische Kunst: Boro, Shodō, Ikebana",
+        "en": "Japan workshops at the Museum für Ostasiatische Kunst: boro, shodō, ikebana"
+      },
+      "summary": {
+        "ja": "襤褸とスローステッチ（1月7日、2月12日）、書道（1月23日から週末2日間）、生け花（2月13日）。いずれも満席、一部はキャンセル待ち受付。",
+        "de": "Boro und Slow Stitching (7.1. und 12.2.), japanische Kalligrafie (Wochenendkurs ab 23.1.) und Ikebana (13.2.). Alle Termine sind ausgebucht, teils mit Warteliste.",
+        "en": "Boro and slow stitching (7 Jan and 12 Feb), Japanese calligraphy (weekend course from 23 Jan) and ikebana (13 Feb). All dates are fully booked, some with a waiting list."
+      },
+      "start": "2027-01-07",
+      "end": "2027-02-13",
+      "date_status": "confirmed",
+      "time": {
+        "ja": "1月7日 16:00〜20:00、1月23日 12:00〜16:00、2月12日 12:00〜16:00、2月13日 13:00〜16:00",
+        "de": "7.1. 16 bis 20 Uhr, 23.1. 12 bis 16 Uhr, 12.2. 12 bis 16 Uhr, 13.2. 13 bis 16 Uhr",
+        "en": "7 Jan 16:00 to 20:00, 23 Jan 12:00 to 16:00, 12 Feb 12:00 to 16:00, 13 Feb 13:00 to 16:00"
+      },
+      "city": "Köln",
+      "district": "Neustadt-Süd",
+      "venue": "Museum für Ostasiatische Kunst",
+      "address": "Universitätsstraße 100, 50674 Köln",
+      "category": "culture",
+      "scale": "small",
+      "japan": 3,
+      "price": {
+        "ja": "21〜56ユーロ、材料費別",
+        "de": "21 bis 56 € zuzüglich Material",
+        "en": "€21 to €56 plus materials"
+      },
+      "url": "https://www.museum-fuer-ostasiatische-kunst.de/Programm",
+      "source": "museum-fuer-ostasiatische-kunst.de",
+      "organizer": "Museum für Ostasiatische Kunst Köln",
+      "status": "sold_out",
       "last_checked": "2026-12-23"
     }
   ],

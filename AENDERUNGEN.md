@@ -2,6 +2,35 @@
 
 Automatisch erzeugt von scripts/protokoll.py, neueste zuerst. Nicht von Hand ändern.
 
+## 2026-12-23 05:38 · Agent
+
+Nachlauf: 20 neue Termine, vor allem in München, Leipzig, Hamburg und Nordrhein-Westfalen, dazu Ergänzungen bei fünf Terminen
+
+- **Neu:** Roadtrip Japan: Live-Reportage von David Groß (Aachen) (2027-03-06, Aachen)
+- **Neu:** Roadtrip Japan: Live-Reportage von David Groß (Düsseldorf) (2027-03-07, Düsseldorf)
+- **Neu:** Roadtrip Japan: Live-Reportage von David Groß (Bochum) (2027-03-09, Bochum)
+- **Neu:** Roadtrip Japan: Live-Reportage von David Groß (Münster) (2027-03-10, Münster)
+- **Neu:** Roadtrip Japan: Live-Reportage von David Groß (Krefeld) (2027-03-11, Krefeld)
+- **Neu:** Roadtrip Japan: Live-Reportage von David Groß (Bonn) (2027-03-12, Bonn)
+- **Neu:** Roadtrip Japan: Live-Reportage von David Groß (Kerpen) (2027-03-13, Kerpen)
+- **Neu:** Roadtrip Japan: Live-Reportage von David Groß (Köln) (2027-03-14, Köln)
+- **Neu:** WunderWelten im Augustinum: Japan mit Oliver Bolch (Heidelberg) (2027-01-31, Heidelberg)
+- **Neu:** Sachiko Furuhata: Klavierabend Chopin Piano (Leipzig) (2027-01-16, Leipzig)
+- **Neu:** Sachiko Furuhata: Klavierabend Chopin Piano (Leipzig) (2027-05-01, Leipzig)
+- **Neu:** Zwischen Tradition und westlichem Einfluss: Japan und die europäische Musik (2027-02-06, München)
+- **Neu:** Was Sie schon immer über Japan wissen wollten (Vortrag) (2027-02-01, München)
+- **Neu:** Manga-Workshop im Museum Fünf Kontinente (2027-01-16, München)
+- **Neu:** Süße Kunst aus Japan: Marzipan-Workshop mit der Konditorei Tanpopo (2027-01-24, München)
+- **Neu:** Keshigomu Hanga: japanischer Radiergummi-Druck (2027-02-06, München)
+- **Neu:** Sakura aus Krepppapier: Papierblumen-Workshop (2027-03-21, München)
+- **Neu:** Japanische Teezeremonie im MK&G Hamburg (2027-01-17, Hamburg)
+- **Neu:** Japan: Im Land der aufgehenden Sonne, Multivisionsshow von Roland Marske (Itzehoe) (2027-02-28, Itzehoe)
+- **Neu:** Japan-Workshops im Museum für Ostasiatische Kunst: Boro, Shodō, Ikebana (2027-01-07, Köln)
+- **Geändert:** Zum Mondjahr des Pferdes (2025-12-03, Köln); Uhrzeit: leer → Di bis So 11 bis 17 Uhr, 1. Donnerstag im Monat bis 22 Uhr (24., 25., 31.12. und 1.1. geschlossen)
+- **Geändert:** Experimontag mit HOTARU im Madame Claude (2026-12-28, Berlin); Quelle: https://madameclaude.de/ → https://madameclaude.de/event/hotaru-mirco-magnani-valentina-bardazzijurassique-parque-dj-set/
+- **Geändert:** Silvesterkonzert Beethoven-Gala mit Kyohei Sorita und der Jungen Deutschen Philharmonie (Essen) (2026-12-31, Essen); Preis: 25 bis 75 € → 15 bis 55 €
+- **Geändert:** ANIME LEGENDS CONCERT (Tribute to Anime) in Berlin (2027-06-12, Berlin); Uhrzeit: leer → 20:45 Uhr (Einlass 45 Minuten vorher)
+
 ## 2026-12-23 00:52 · Claude
 
 Richtige Städte bei festen Orten außerhalb Berlins

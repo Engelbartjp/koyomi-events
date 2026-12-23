@@ -73,9 +73,9 @@
       "method": "fetch",
       "url": "https://www.de.emb-japan.go.jp/itpr_ja/kultur_vortraege.html",
       "note": "Auch die Schwesterseiten der Rubrik prüfen (Ausstellungen, Konzerte, Film) und die deutsche Fassung.",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-22",
       "last_status": "no_new",
-      "last_note": "22.12.: Ausstellungen, Konzerte, Film, Theater gelesen, nur Bestand; Vorträge nur als Kopie vom 13.12., daher weiter fällig"
+      "last_note": "Vorträge am 23.12. gelesen (Stand 7.12., nichts ab 23.12.), übrige Rubriken am 22.12."
     },
     {
       "id": "smb-asiatische-kunst",
@@ -671,7 +671,7 @@
       "query": "<Museum> Japan Ausstellung 2027",
       "last_checked": "2026-12-14",
       "last_status": "no_new",
-      "last_note": "Lenbachhaus nur veraltete Stände; Kaihō-Daten über e-flux/Mudam"
+      "last_note": "23.12.: nur Museum Fünf Kontinente, MOK Köln und MK&G gelesen; Rest offen. Vorher: Lenbachhaus nur veraltete Stände; Kaihō-Daten über e-flux/Mudam"
     },
     {
       "id": "japanische-gaerten",
@@ -1180,9 +1180,10 @@
       "url": "https://eko-haus.de/veranstaltungen/",
       "region": "Düsseldorf",
       "method": "fetch",
-      "last_checked": "2026-12-13",
-      "last_status": "new_found",
-      "added": "2026-12-13"
+      "last_checked": "2026-12-23",
+      "last_status": "no_new",
+      "added": "2026-12-13",
+      "last_note": "Englische Terminliste mit 20 Terminen, keine Absage"
     },
     {
       "id": "tenri-kw",
@@ -1241,7 +1242,7 @@
       "url": "https://djg-dresden.de/",
       "region": "Dresden",
       "method": "fetch",
-      "last_checked": "2026-12-14",
+      "last_checked": "2026-12-23",
       "last_status": "no_new",
       "added": "2026-12-13",
       "last_note": "Reception 20.1., Ikebana 31.1. und 10.4.2027 (Bestand)"
@@ -1353,10 +1354,10 @@
       "url": "https://www.blog.japan.uni-muenchen.de/events/",
       "region": "Bayern",
       "method": "fetch",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-23",
       "last_status": "no_new",
       "added": "2026-12-13",
-      "last_note": "Blog externe Veranstaltungen (Stand 24.11.2026): Kabuki (vorhanden), Vortrag Birumachi 14.01.2027 (Teil des vorhandenen Kolloquiums)"
+      "last_note": "Nur Vortrag Birumachi am 14.1.2027 (Bestand)"
     },
     {
       "id": "mikiko-sato-gallery",
@@ -2275,6 +2276,45 @@
       "last_status": "new_found",
       "last_checked": "2026-12-22",
       "added": "2026-12-22"
+    },
+    {
+      "id": "grenzgang-reportagen",
+      "name": "GRENZGANG Live-Reportagen (Vortragstourneen in NRW)",
+      "block": "D",
+      "region": "NRW",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://www.grenzgang.de/programm/roadtrip-japan/",
+      "last_checked": "2026-12-23",
+      "last_status": "new_found",
+      "added": "2026-12-23",
+      "last_note": "Roadtrip Japan mit 8 Terminen im März 2027"
+    },
+    {
+      "id": "museum-fuenf-kontinente-kalender",
+      "name": "Museum Fünf Kontinente München, Kalender",
+      "block": "D",
+      "region": "Bayern",
+      "cadence": "biweekly",
+      "method": "fetch",
+      "url": "https://www.museum-fuenf-kontinente.de/programm/kalender",
+      "last_checked": "2026-12-23",
+      "last_status": "new_found",
+      "added": "2026-12-23",
+      "last_note": "Begleitprogramm zur Kabuki-Ausstellung bis Mai 2027"
+    },
+    {
+      "id": "mok-koeln-programm",
+      "name": "Museum für Ostasiatische Kunst Köln, Programm",
+      "block": "D",
+      "region": "Köln",
+      "cadence": "monthly",
+      "method": "fetch",
+      "url": "https://www.museum-fuer-ostasiatische-kunst.de/Programm",
+      "last_checked": "2026-12-23",
+      "last_status": "new_found",
+      "added": "2026-12-23",
+      "last_note": "Japan-Workshops bis Februar 2027 ausgebucht"
     }
   ]
 }

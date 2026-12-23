@@ -452,7 +452,7 @@
       "city": "",
       "typical": "Tourankündigungen",
       "status": "event:kokubu-infinity-tour-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-23",
       "last_note": "INFINITY-Tour 2027: 47 Termine 14.1. bis 8.8.2027, Berlin Urania 31.1. sowie 17. und 18.3.2027 (kokubu-berlin-2027-01, kokubu-berlin-2027-03)."
     },
     {
@@ -831,7 +831,7 @@
       "kind": "sonstiges",
       "name": "Joya-no kane am EKŌ-Tempel Düsseldorf",
       "status": "event:eko-joya-no-kane-2026",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-23",
       "city": "Düsseldorf",
       "typical": "31. Dezember",
       "note": "Jährliches Glockenläuten zum Jahreswechsel, öffentlich.",
@@ -916,7 +916,7 @@
       "kind": "konferenz",
       "name": "Saxon-Japanese New Year's Reception (JETRO Berlin, DJG Dresden)",
       "status": "event:saxon-japanese-new-years-reception-2027",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-23",
       "city": "Dresden",
       "typical": "Januar",
       "note": "Business-Neujahrsempfang mit JETRO.",
@@ -1472,7 +1472,7 @@
       "kind": "artist",
       "name": "HOTARU (Tatsumi Ryusui, Makoto Sakamoto)",
       "status": "event:hotaru-madame-claude-2026",
-      "last_checked": "2026-12-13",
+      "last_checked": "2026-12-23",
       "city": "Berlin",
       "typical": "unregelmäßig",
       "note": "In Berlin lebendes japanisches Ambient-/Noise-Duo, auch Band Noctiluca.",
@@ -1521,13 +1521,14 @@
       "id": "artist-sachiko-furuhata",
       "kind": "artist",
       "name": "Sachiko Furuhata (Klavier, SF Music Promotion)",
-      "status": "event:sachiko-furuhata-berlin-2027",
-      "last_checked": "2026-12-13",
+      "status": "event:sachiko-furuhata-leipzig-2027-01",
+      "last_checked": "2026-12-23",
       "city": "Berlin",
       "typical": "jährlich Kammermusiksaal Berlin, Elbphilharmonie Hamburg",
       "note": "Berlin 28.2.2025, 9.1.2026, 6.2.2027; Hamburg Elbphilharmonie 14.6.2026.",
       "url": "https://www.berliner-philharmoniker.de/en/concert/calendar/57433/",
-      "added": "2026-12-13"
+      "added": "2026-12-13",
+      "last_note": "Tour laut regioactive auch Bonn 27.12.2026, Frankfurt 23.1., Essen 24.4., Köln 8.5., Augsburg 22.5., Bielefeld 29.5.2027; Belege offen"
     },
     {
       "id": "artist-koki-nakano",
@@ -2376,6 +2377,28 @@
       "status": "none:Termin nur auf Portalen gefunden. In den Kalender, sobald der Club Volta ihn zeigt",
       "last_checked": "2026-12-23",
       "last_note": "Berlin am 11.3. ist über das Hole44 belegt."
+    },
+    {
+      "id": "mkg-teezeremonie-hamburg",
+      "kind": "reihe",
+      "name": "Japanische Teezeremonie im MK&G Hamburg",
+      "city": "Hamburg",
+      "typical": "etwa monatlich, sonntags",
+      "status": "event:mkg-teezeremonie-hamburg-2027",
+      "last_checked": "2026-12-23",
+      "url": "https://www.mkg-hamburg.de/veranstaltungen/japanische-teezeremonie",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "mfk-kabuki-begleitprogramm",
+      "kind": "reihe",
+      "name": "Begleitprogramm zur Kabuki-Ausstellung, Museum Fünf Kontinente",
+      "city": "München",
+      "typical": "bis Mai 2027",
+      "status": "event:kabuki-muenchen",
+      "last_checked": "2026-12-23",
+      "url": "https://www.museum-fuenf-kontinente.de/programm/kalender",
+      "added": "2026-12-23"
     }
   ]
 }

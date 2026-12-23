@@ -1,6 +1,331 @@
 {
- "stand": "fdfd98d9ed4f8fa575e071e92a04960b798ef348",
+ "stand": "90a8bee7df21cb74241ae000385bdcd001556113",
  "eintraege": [
+  {
+   "zeit": "2026-12-23T05:38",
+   "wer": "Agent",
+   "grund": "Nachlauf: 20 neue Termine, vor allem in München, Leipzig, Hamburg und Nordrhein-Westfalen, dazu Ergänzungen bei fünf Terminen",
+   "geaendert": [
+    {
+     "id": "mok-mondjahr-pferd",
+     "titel": {
+      "ja": "午年を祝して：東アジア美術の馬（ケルン東洋美術館）",
+      "de": "Zum Mondjahr des Pferdes",
+      "en": "Zum Mondjahr des Pferdes (For the Lunar Year of the Horse)"
+     },
+     "start": "2025-12-03",
+     "ende": "2027-01-31",
+     "ort": "Köln",
+     "url": "https://www.museum-fuer-ostasiatische-kunst.de/Celebrating-the-Lunar-Year-of-the-Horse",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "",
+       "neu": "Di bis So 11 bis 17 Uhr, 1. Donnerstag im Monat bis 22 Uhr (24., 25., 31.12. und 1.1. geschlossen)"
+      }
+     ]
+    },
+    {
+     "id": "hotaru-madame-claude-2026",
+     "titel": {
+      "ja": "HOTARU（ベルリン在住日本人デュオ）ライブ　エクスペリモンターク",
+      "de": "Experimontag mit HOTARU im Madame Claude",
+      "en": "Experimontag with HOTARU at Madame Claude"
+     },
+     "start": "2026-12-28",
+     "ende": "2026-12-28",
+     "ort": "Berlin",
+     "url": "https://madameclaude.de/event/hotaru-mirco-magnani-valentina-bardazzijurassique-parque-dj-set/",
+     "details": [
+      {
+       "feld": "Quelle",
+       "alt": "https://madameclaude.de/",
+       "neu": "https://madameclaude.de/event/hotaru-mirco-magnani-valentina-bardazzijurassique-parque-dj-set/"
+      }
+     ]
+    },
+    {
+     "id": "kyohei-sorita-essen-2026",
+     "titel": {
+      "ja": "反田恭平 × ユンゲ・ドイチェ・フィル ジルベスター・コンサート（エッセン）",
+      "de": "Silvesterkonzert Beethoven-Gala mit Kyohei Sorita und der Jungen Deutschen Philharmonie (Essen)",
+      "en": "New Year's Eve Concert: Beethoven Gala with Kyohei Sorita and the Junge Deutsche Philharmonie (Essen)"
+     },
+     "start": "2026-12-31",
+     "ende": "2026-12-31",
+     "ort": "Essen",
+     "url": "https://www.theater-essen.de/programm/a-z/silvesterkonzertbeethoven-gala-141984/",
+     "details": [
+      {
+       "feld": "Preis",
+       "alt": "25 bis 75 €",
+       "neu": "15 bis 55 €"
+      }
+     ]
+    },
+    {
+     "id": "anime-legends-concert-berlin-2027",
+     "titel": {
+      "ja": "アニメ・レジェンズ・コンサート ベルリン公演",
+      "de": "ANIME LEGENDS CONCERT (Tribute to Anime) in Berlin",
+      "en": "ANIME LEGENDS CONCERT (Tribute to Anime) in Berlin"
+     },
+     "start": "2027-06-12",
+     "ende": "2027-06-12",
+     "ort": "Berlin",
+     "url": "https://www.dreamlight-labs.com/en/concerts/67f7b2195ec94c2e5681ab86",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "",
+       "neu": "20:45 Uhr (Einlass 45 Minuten vorher)"
+      }
+     ]
+    }
+   ],
+   "neu": [
+    {
+     "id": "grenzgang-roadtrip-japan-aachen-2027",
+     "titel": {
+      "ja": "ライブ・レポート「ロードトリップ・ジャパン」（アーヘン）",
+      "de": "Roadtrip Japan: Live-Reportage von David Groß (Aachen)",
+      "en": "Roadtrip Japan: live travel show by David Groß (Aachen)"
+     },
+     "start": "2027-03-06",
+     "ende": "2027-03-06",
+     "ort": "Aachen",
+     "url": "https://www.grenzgang.de/programm/roadtrip-japan/"
+    },
+    {
+     "id": "grenzgang-roadtrip-japan-duesseldorf-2027",
+     "titel": {
+      "ja": "ライブ・レポート「ロードトリップ・ジャパン」（デュッセルドルフ）",
+      "de": "Roadtrip Japan: Live-Reportage von David Groß (Düsseldorf)",
+      "en": "Roadtrip Japan: live travel show by David Groß (Düsseldorf)"
+     },
+     "start": "2027-03-07",
+     "ende": "2027-03-07",
+     "ort": "Düsseldorf",
+     "url": "https://www.grenzgang.de/programm/roadtrip-japan/"
+    },
+    {
+     "id": "grenzgang-roadtrip-japan-bochum-2027",
+     "titel": {
+      "ja": "ライブ・レポート「ロードトリップ・ジャパン」（ボーフム）",
+      "de": "Roadtrip Japan: Live-Reportage von David Groß (Bochum)",
+      "en": "Roadtrip Japan: live travel show by David Groß (Bochum)"
+     },
+     "start": "2027-03-09",
+     "ende": "2027-03-09",
+     "ort": "Bochum",
+     "url": "https://www.grenzgang.de/programm/roadtrip-japan/"
+    },
+    {
+     "id": "grenzgang-roadtrip-japan-muenster-2027",
+     "titel": {
+      "ja": "ライブ・レポート「ロードトリップ・ジャパン」（ミュンスター）",
+      "de": "Roadtrip Japan: Live-Reportage von David Groß (Münster)",
+      "en": "Roadtrip Japan: live travel show by David Groß (Münster)"
+     },
+     "start": "2027-03-10",
+     "ende": "2027-03-10",
+     "ort": "Münster",
+     "url": "https://www.grenzgang.de/programm/roadtrip-japan/"
+    },
+    {
+     "id": "grenzgang-roadtrip-japan-krefeld-2027",
+     "titel": {
+      "ja": "ライブ・レポート「ロードトリップ・ジャパン」（クレーフェルト）",
+      "de": "Roadtrip Japan: Live-Reportage von David Groß (Krefeld)",
+      "en": "Roadtrip Japan: live travel show by David Groß (Krefeld)"
+     },
+     "start": "2027-03-11",
+     "ende": "2027-03-11",
+     "ort": "Krefeld",
+     "url": "https://www.grenzgang.de/programm/roadtrip-japan/"
+    },
+    {
+     "id": "grenzgang-roadtrip-japan-bonn-2027",
+     "titel": {
+      "ja": "ライブ・レポート「ロードトリップ・ジャパン」（ボン）",
+      "de": "Roadtrip Japan: Live-Reportage von David Groß (Bonn)",
+      "en": "Roadtrip Japan: live travel show by David Groß (Bonn)"
+     },
+     "start": "2027-03-12",
+     "ende": "2027-03-12",
+     "ort": "Bonn",
+     "url": "https://www.grenzgang.de/programm/roadtrip-japan/"
+    },
+    {
+     "id": "grenzgang-roadtrip-japan-kerpen-2027",
+     "titel": {
+      "ja": "ライブ・レポート「ロードトリップ・ジャパン」（ケルペン）",
+      "de": "Roadtrip Japan: Live-Reportage von David Groß (Kerpen)",
+      "en": "Roadtrip Japan: live travel show by David Groß (Kerpen)"
+     },
+     "start": "2027-03-13",
+     "ende": "2027-03-13",
+     "ort": "Kerpen",
+     "url": "https://www.grenzgang.de/programm/roadtrip-japan/"
+    },
+    {
+     "id": "grenzgang-roadtrip-japan-koeln-2027",
+     "titel": {
+      "ja": "ライブ・レポート「ロードトリップ・ジャパン」（ケルン）",
+      "de": "Roadtrip Japan: Live-Reportage von David Groß (Köln)",
+      "en": "Roadtrip Japan: live travel show by David Groß (Köln)"
+     },
+     "start": "2027-03-14",
+     "ende": "2027-03-14",
+     "ort": "Köln",
+     "url": "https://www.grenzgang.de/programm/roadtrip-japan/"
+    },
+    {
+     "id": "bolch-multivision-japan-heidelberg-2027",
+     "titel": {
+      "ja": "マルチビジョン・ショー「日本」（ハイデルベルク）",
+      "de": "WunderWelten im Augustinum: Japan mit Oliver Bolch (Heidelberg)",
+      "en": "WunderWelten at the Augustinum: Japan with Oliver Bolch (Heidelberg)"
+     },
+     "start": "2027-01-31",
+     "ende": "2027-01-31",
+     "ort": "Heidelberg",
+     "url": "https://www.guidle.com/de/veranstaltungen/deutschland/heidelberg/wunderwelten-im-augustinum-japan-live-reportage-von-und-mit-oliver-bolch_Ag7PaMm"
+    },
+    {
+     "id": "sachiko-furuhata-leipzig-2027-01",
+     "titel": {
+      "ja": "古畑祥子 ピアノ・リサイタル「ショパン・ピアノ」（ライプツィヒ）",
+      "de": "Sachiko Furuhata: Klavierabend Chopin Piano (Leipzig)",
+      "en": "Sachiko Furuhata: piano recital Chopin Piano (Leipzig)"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-16",
+     "ort": "Leipzig",
+     "url": "https://www.gewandhausorchester.de/veranstaltung/chopin-piano-10552/"
+    },
+    {
+     "id": "sachiko-furuhata-leipzig-2027-05",
+     "titel": {
+      "ja": "古畑祥子 ピアノ・リサイタル「ショパン・ピアノ」（ライプツィヒ）",
+      "de": "Sachiko Furuhata: Klavierabend Chopin Piano (Leipzig)",
+      "en": "Sachiko Furuhata: piano recital Chopin Piano (Leipzig)"
+     },
+     "start": "2027-05-01",
+     "ende": "2027-05-01",
+     "ort": "Leipzig",
+     "url": "https://www.gewandhausorchester.de/veranstaltung/chopin-piano-10387/"
+    },
+    {
+     "id": "mvhs-japan-europaeische-musik-2027",
+     "titel": {
+      "ja": "レクチャー・コンサート「日本とヨーロッパ音楽」（ミュンヘン市民大学）",
+      "de": "Zwischen Tradition und westlichem Einfluss: Japan und die europäische Musik",
+      "en": "Between tradition and Western influence: Japan and European music"
+     },
+     "start": "2027-02-06",
+     "ende": "2027-02-06",
+     "ort": "München",
+     "url": "https://www.mvhs.de/kurse/muenchen-unsere-stadt/zwischen-tradition-und-westlichem-einfluss-japan-und-die-europaeische-musik/konzert-mit-vortrag-460-C-X125101"
+    },
+    {
+     "id": "mvhs-was-sie-ueber-japan-wissen-wollten-2027",
+     "titel": {
+      "ja": "講演「日本についてずっと知りたかったこと」（ミュンヘン市民大学）",
+      "de": "Was Sie schon immer über Japan wissen wollten (Vortrag)",
+      "en": "What you always wanted to know about Japan (talk)"
+     },
+     "start": "2027-02-01",
+     "ende": "2027-02-01",
+     "ort": "München",
+     "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/mvhs-unterwegs/vortraege/asien-neuseeland/was-sie-schon-immer-ueber-japan-wissen-wollten-460-C-X183620"
+    },
+    {
+     "id": "mfk-manga-workshop-2027-01",
+     "titel": {
+      "ja": "マンガ・ワークショップ（ミュンヘン五大陸博物館）",
+      "de": "Manga-Workshop im Museum Fünf Kontinente",
+      "en": "Manga workshop at the Museum Fünf Kontinente"
+     },
+     "start": "2027-01-16",
+     "ende": "2027-01-16",
+     "ort": "München",
+     "url": "https://www.museum-fuenf-kontinente.de/programm/kalender/2027/januar/manga-workshop-jugendliche-erwachsene"
+    },
+    {
+     "id": "mfk-marzipan-tanpopo-2027-01",
+     "titel": {
+      "ja": "日本の甘い芸術：洋菓子店タンポポのマジパン教室",
+      "de": "Süße Kunst aus Japan: Marzipan-Workshop mit der Konditorei Tanpopo",
+      "en": "Sweet art from Japan: marzipan workshop with Konditorei Tanpopo"
+     },
+     "start": "2027-01-24",
+     "ende": "2027-01-24",
+     "ort": "München",
+     "url": "https://www.museum-fuenf-kontinente.de/programm/kalender/2027/januar/suesse-kunst-japan-marzipan-workshop-konditorei-tanpopo"
+    },
+    {
+     "id": "mfk-keshigomu-hanga-2027-02",
+     "titel": {
+      "ja": "消しゴム版画ワークショップ（ミュンヘン五大陸博物館）",
+      "de": "Keshigomu Hanga: japanischer Radiergummi-Druck",
+      "en": "Keshigomu hanga: Japanese eraser printing"
+     },
+     "start": "2027-02-06",
+     "ende": "2027-02-07",
+     "ort": "München",
+     "url": "https://www.museum-fuenf-kontinente.de/programm/kalender/2027/februar/keshigomu-hanga-japanischer-radiergummi-druck-erwachsene"
+    },
+    {
+     "id": "mfk-sakura-krepppapier-2027-03",
+     "titel": {
+      "ja": "クレープ紙で作る桜の枝（ミュンヘン五大陸博物館）",
+      "de": "Sakura aus Krepppapier: Papierblumen-Workshop",
+      "en": "Sakura from crepe paper: paper flower workshop"
+     },
+     "start": "2027-03-21",
+     "ende": "2027-03-21",
+     "ort": "München",
+     "url": "https://www.museum-fuenf-kontinente.de/programm/kalender/2027/maerz/papierblumen-workshop-sakura-kirschbluete-krepppapier"
+    },
+    {
+     "id": "mkg-teezeremonie-hamburg-2027",
+     "titel": {
+      "ja": "ハンブルク美術工芸博物館の茶会（茶室・Shōseian）",
+      "de": "Japanische Teezeremonie im MK&G Hamburg",
+      "en": "Japanese tea ceremony at the MK&G Hamburg"
+     },
+     "start": "2027-01-17",
+     "ende": "2027-03-21",
+     "ort": "Hamburg",
+     "url": "https://www.mkg-hamburg.de/en/events/japanische-teezeremonie-36"
+    },
+    {
+     "id": "marske-japan-multivision-itzehoe-2027",
+     "titel": {
+      "ja": "マルチビジョン・ショー「日本 日出ずる国へ」（イツェホー）",
+      "de": "Japan: Im Land der aufgehenden Sonne, Multivisionsshow von Roland Marske (Itzehoe)",
+      "en": "Japan: Im Land der aufgehenden Sonne, multivision show by Roland Marske (Itzehoe)"
+     },
+     "start": "2027-02-28",
+     "ende": "2027-02-28",
+     "ort": "Itzehoe",
+     "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/japan-2/"
+    },
+    {
+     "id": "mok-japan-workshops-koeln-2027",
+     "titel": {
+      "ja": "ケルン東洋美術館の日本ワークショップ：襤褸、書道、生け花",
+      "de": "Japan-Workshops im Museum für Ostasiatische Kunst: Boro, Shodō, Ikebana",
+      "en": "Japan workshops at the Museum für Ostasiatische Kunst: boro, shodō, ikebana"
+     },
+     "start": "2027-01-07",
+     "ende": "2027-02-13",
+     "ort": "Köln",
+     "url": "https://www.museum-fuer-ostasiatische-kunst.de/Programm"
+    }
+   ]
+  },
   {
    "zeit": "2026-12-23T00:52",
    "wer": "Claude",
