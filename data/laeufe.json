@@ -1,0 +1,23 @@
+{
+ "about": "Welcher Lauf wann begonnen und beendet wurde. Pflege nur über scripts/lauf.py.",
+ "laeufe": [
+  {
+   "datum": "2026-12-23",
+   "art": "nach",
+   "start": "a964afa",
+   "begonnen": "2026-12-23T05:21+01:00",
+   "status": "fertig",
+   "beendet": "2026-12-23T05:38+01:00",
+   "webaufrufe": 100
+  },
+  {
+   "datum": "2026-12-22",
+   "art": "haupt",
+   "start": "e6edf1a",
+   "begonnen": "2026-12-22T13:33+01:00",
+   "status": "fertig",
+   "beendet": "2026-12-22T13:56+01:00",
+   "webaufrufe": 100
+  }
+ ]
+}

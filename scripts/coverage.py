@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Coverage check for the KOYOMI weekly agent.
+"""Coverage check for the KOYOMI agent. Which source, item and event is due is decided here and only here.
 
 Makes sure nothing slips through: every source in data/sources.json was checked
 within its cadence, every item in data/watchlist.json is resolved, and a run log
@@ -19,7 +19,9 @@ import sys
 from datetime import date, timedelta
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CADENCE_DAYS = {"weekly": 6, "biweekly": 13, "monthly": 27}   # Läufe am 2. und 16., Abstand 14 bis 17 Tage
+CADENCE_DAYS = {"weekly": 6, "biweekly": 13, "monthly": 27}
+MONTHLY_DAY = {1: 2, 2: 9, 3: 16, 4: 23}  # monatliche Quellen: vier Gruppen, je Gruppe ein fester Tag im Monat, ab dem sie fällig sind
+MONTHLY_MIN_GAP = 10                      # kurz vor ihrem Tag geprüft: erst im Monat darauf wieder
 SOURCE_STATUS = {"new_found", "no_new", "unreachable", "moved"}
 KINDS = {"festival", "convention", "konferenz", "messe", "messeauftritt", "markt",
          "reihe", "natur", "artist", "social", "sonstiges"}
@@ -49,6 +51,38 @@ def is_near(ev, today):
     """Event is running or starts within NEAR_DAYS."""
     start, end = parse(ev.get("start")), parse(ev.get("end"))
     return bool(start and end and end >= today and start <= today + timedelta(days=NEAR_DAYS))
+
+
+def source_due(s, today):
+    """True if the source has to be checked. Monthly sources wait for the day of their group, so they do not all fall due at once."""
+    lc = parse(s.get("last_checked"))
+    if not lc:
+        return True
+    day = MONTHLY_DAY.get(s.get("gruppe")) if s.get("cadence") == "monthly" else None
+    if not day:
+        return (today - lc).days > CADENCE_DAYS.get(s.get("cadence"), 6)
+    slot = today.replace(day=day)
+    if slot > today:
+        slot = (today.replace(day=1) - timedelta(days=1)).replace(day=day)
+    return (slot - lc).days > MONTHLY_MIN_GAP
+
+
+def watch_last(it, events, radar):
+    """Checking the event or radar entry at its source counts for the watchlist item too."""
+    kind, _, ref = str(it.get("status") or "").partition(":")
+    linked = events.get(ref) if kind == "event" else radar.get(ref) if kind == "radar" else None
+    dates = [d for d in (parse(it.get("last_checked")), parse((linked or {}).get("last_checked"))) if d]
+    return max(dates) if dates else None
+
+
+def watch_limit(it, events, today):
+    kind, _, ref = str(it.get("status") or "").partition(":")
+    ev = events.get(ref) if kind == "event" else None
+    if ev and is_near(ev, today):
+        return NEAR_CHECK_DAYS
+    if it.get("kind") in SLOW_KINDS or (ev and ev.get("date_status") == "confirmed"):
+        return WATCH_DAYS_SLOW            # bestätigter späterer Termin: läuft über die monatliche Terminprüfung mit
+    return WATCH_DAYS
 
 
 def main():
@@ -91,9 +125,9 @@ def main():
             errors.append(f"source {sid}: last_checked not YYYY-MM-DD")
         if a.schema_only:
             continue
-        lc = parse(s.get("last_checked"))
-        limit = CADENCE_DAYS.get(s.get("cadence"), 6)
-        if not lc or (today - lc).days > limit:
+        if s.get("cadence") == "monthly" and s.get("gruppe") not in MONTHLY_DAY:
+            errors.append(f"source {sid}: monthly sources need gruppe 1, 2, 3 or 4")
+        if source_due(s, today):
             gaps.append(f"source due: {sid} ({s.get('cadence')}, last {s.get('last_checked')}) {s.get('name')}")
         if st == "unreachable" and s.get("unreachable_since"):
             us = parse(s["unreachable_since"])
@@ -139,15 +173,10 @@ def main():
                 gaps.append(f"watch {iid}: {ref} moved to events, set status event:{ref}")
             else:
                 errors.append(f"watch {iid}: radar '{ref}' not found")
-        lc = parse(it.get("last_checked"))
-        if kind == "event" and ref in events and is_near(events[ref], today):
-            limit = NEAR_CHECK_DAYS
-        elif it.get("kind") in SLOW_KINDS:
-            limit = WATCH_DAYS_SLOW
-        else:
-            limit = WATCH_DAYS
+        lc = watch_last(it, events, radar)
+        limit = watch_limit(it, events, today)
         if status != "open" and (not lc or (today - lc).days > limit):
-            gaps.append(f"watch stale: {iid} (last {it.get('last_checked')})")
+            gaps.append(f"watch stale: {iid} (last {lc})")
 
     # ---- events: due for re-checking (work list only, does not block)
     due_events = []
@@ -179,8 +208,7 @@ def main():
             if DASHES.search(txt):
                 notes.append("run log contains dash characters (allowed in the log, but avoid them)")
 
-    checked = sum(1 for s in sources if parse(s.get("last_checked")) and
-                  (today - parse(s["last_checked"])).days <= CADENCE_DAYS.get(s.get("cadence"), 6))
+    checked = sum(1 for s in sources if not source_due(s, today))
     for e in errors:
         print("ERROR", e)
     for g in gaps:

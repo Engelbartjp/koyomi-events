@@ -1,0 +1,40 @@
+# Meldet Ausfälle der Kalender-Läufe als Issue an Gerd (GitHub schickt dazu eine Mail) und schließt es, sobald alles wieder läuft.
+name: waechter
+on:
+  schedule:
+    - cron: "37 9 * * *"   # täglich nach den Läufen (Berlin ca. 10:37 im Winter, 11:37 im Sommer)
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: waechter
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prüfen und melden
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITEL: "Kalender: Update prüfen"
+        run: |
+          set +e
+          python3 scripts/waechter.py > bericht.txt; rc=$?
+          set -e
+          cat bericht.txt
+          nr=$(gh issue list --state open --search "in:title \"$TITEL\"" --json number,title --jq "[.[] | select(.title == \"$TITEL\")][0].number // empty")
+          if [ "$rc" = 1 ] && [ -s bericht.txt ]; then
+            if [ -z "$nr" ]; then
+              gh issue create --title "$TITEL" --assignee "$GITHUB_REPOSITORY_OWNER" --body-file bericht.txt
+            elif ! gh issue view "$nr" --json body,comments --jq '[.body, .comments[].body] | last' | diff -qwB - bericht.txt > /dev/null; then
+              gh issue comment "$nr" --body-file bericht.txt
+            fi
+          elif [ "$rc" = 0 ] && [ -n "$nr" ]; then
+            gh issue close "$nr" --comment "Alles läuft wieder."
+          elif [ "$rc" != 0 ]; then
+            echo "Der Wächter selbst ist gescheitert."; exit 1
+          fi

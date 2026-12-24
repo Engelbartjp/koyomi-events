@@ -5,15 +5,13 @@ Daten und Pipeline für den zweisprachigen (JA/DE) Japan-Veranstaltungskalender 
 ## Wie es zusammenspielt
 
 ```
-Montag früh: geplante Aufgabe (Claude)
-   │  arbeitet Quellenregister und Stammliste ab, pflegt data/events.json,
-   │  wählt 3 Highlights, prüft mit validate.py und coverage.py, schreibt data/runs/
+2. und 16.: Hauptlauf   3. bis 7. und 17. bis 21.: Folgeläufe, bis nichts mehr fällig ist   9. und 23.: Nachlauf
+   │  geplante Aufgaben (Claude, Cloud), je höchstens 100 Webaufrufe, Anleitung in AGENT.md
+   │  scripts/lauf.py: Start und Arbeitsliste, Zwischenspeichern, Prüfung, Push, Bericht an Gerd
    ▼
-GitHub: data/events.json  ──(push auf main)──►  raw.githubusercontent.com
-                                                     │  (öffentlich, ohne Deployment)
-                                                     ▼
-Cloudflare Pages: engelbart.digital/events/index.html lädt die Daten live
-                  (Fallback: eingebettete Kopie, falls GitHub nicht erreichbar)
+GitHub: data/events.json  ──►  calendar.craftkai.com/deutschland/ und engelbart.digital/events lesen live
+   ▲
+   │  täglich: Wächter (GitHub Actions) meldet Ausfälle als Issue
 ```
 
 ## Ordner
@@ -24,16 +22,21 @@ Cloudflare Pages: engelbart.digital/events/index.html lädt die Daten live
 | `data/archive/` | Abgelaufene Events, vom Agenten verschoben |
 | `data/sources.json` | Quellenregister: jede Quelle mit Rhythmus und Datum der letzten Prüfung |
 | `data/watchlist.json` | Stammliste: wiederkehrende Events, Messeauftritte, Künstler, Social-Konten; immer aufgelöst, Prüfung gestaffelt |
-| `data/runs/` | Protokoll jedes Laufs (Abdeckung, Suchanfragen, Kandidaten, Verworfenes, Offenes) |
+| `data/offen.json` | Offen-Liste: alles Ungeklärte, Pflege über `scripts/offen.py` |
+| `data/laeufe.json` | Welcher Lauf begonnen und beendet wurde |
+| `data/runs/` | Protokoll jedes Laufs (Abdeckung, Suchanfragen, Kandidaten, Verworfenes) |
 | `scripts/validate.py` | Prüft Schema, Daten, Highlight-Regeln, verbotene Gedankenstriche |
 | `scripts/check_map.py` | Prüft, ob jedes kommende Event eine Position auf der Karte (Reiter 地図) hat |
-| `scripts/coverage.py` | Prüft, ob alle Quellen im Rhythmus geprüft und alle Stammlisten-Einträge aufgelöst sind; blockiert sonst die Veröffentlichung |
+| `scripts/coverage.py` | Prüft, ob alle Quellen im Rhythmus geprüft und alle Stammlisten-Einträge aufgelöst sind, und enthält die Regeln, was wann fällig ist |
+| `scripts/lauf.py` | Steuert einen Lauf: `start`, `liste`, `sichern`, `fertig`, `bericht` |
+| `scripts/offen.py` | Pflegt die Offen-Liste |
+| `scripts/waechter.py` | Wächter, läuft täglich über `.github/workflows/waechter.yml` |
 | `scripts/page.template.html` | Vorlage der Seite |
 | `scripts/regions.json` | Grenzen, Flüsse und Ortsteile der Regionalkarten (Hamburg, München, Düsseldorf, Rhein-Main, Dresden/Leipzig) |
 | `scripts/geo/build_regions.py` | Erzeugt `regions.json` aus offenen Geodaten (Quellen und Lizenzen stehen im Skript) |
 | `scripts/build_page.py` | Baut `site/events/index.html` (nur bei Änderungen am Layout nötig) |
 | `site/events/index.html` | Fertige Seite zum Hochladen nach Cloudflare |
-| `AGENT.md` | Anleitung für den wöchentlichen Agenten |
+| `AGENT.md` | Anleitung für alle Läufe |
 
 ## Einmalige Einrichtung
 

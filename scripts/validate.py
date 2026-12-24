@@ -212,14 +212,14 @@ def redaktion_und_protokoll():
     """Eingriffe der Redaktion angewendet und jede Änderung dokumentiert? (scripts/redaktion.py, scripts/protokoll.py)"""
     import pathlib, subprocess, sys as _s
     q = pathlib.Path(__file__).resolve().parent; bad = 0
-    for f in ("redaktion.py", "protokoll.py", "liste.py"):
-        r = subprocess.run([_s.executable, str(q / f), "--pruefen"], capture_output=True, text=True)
+    for f in (["redaktion.py", "--pruefen"], ["protokoll.py", "--pruefen"], ["liste.py", "--pruefen"], ["offen.py", "pruefen"]):
+        r = subprocess.run([_s.executable, str(q / f[0]), f[1]], capture_output=True, text=True)
         if r.returncode: print(r.stdout.strip() or r.stderr.strip()); bad += 1
     return bad
 
 
 if __name__ == "__main__":
     if len(sys.argv) == 1 and redaktion_und_protokoll():
-        print("FAILED: Redaktion, Protokoll oder Terminliste")
+        print("FAILED: Redaktion, Protokoll, Terminliste oder Offen-Liste")
         sys.exit(1)
     sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else "data/events.json"))

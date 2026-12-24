@@ -1,17 +1,58 @@
-# KOYOMI 暦: Anleitung für den zweiwöchentlichen Agenten
+# KOYOMI 暦: Anleitung für Hauptlauf, Folgeläufe und Nachlauf
 
 Du pflegst den Japan-Veranstaltungskalender für **calendar.craftkai.com/deutschland/** (gemeinsame Vorlage mit dem
 Japan-Kalender in `Engelbartjp/kogei-koyomi`, Ordner `shared/`) und **engelbart.digital/events**.
 Beide Seiten lesen `data/events.json` live aus diesem Repository. Jede Änderung, die Du
 auf `main` pushst, ist ohne neues Deployment sofort online.
 
-Lauf: am 2. und 16. jedes Monats früh (Europe/Berlin). "Diese Woche" = laufende Kalenderwoche, Montag bis Sonntag.
-Wo unten "jede Woche" steht, gilt: in jedem Lauf.
+"Diese Woche" = laufende Kalenderwoche, Montag bis Sonntag. Wo unten "jede Woche" steht, gilt: in jeder Runde.
 
-**Reihenfolge bei knappem Webkontingent:** 1. Termine der nächsten 4 Wochen nachprüfen, 2. offene Quellen aus dem
-letzten Protokoll, 3. fällige Quellen und Neues, 4. Empfehlungen für vier Wochen, 5. prüfen, veröffentlichen, Bericht.
+## So läuft eine Runde (seit 24.12.2026)
 
-## Redaktion, Protokoll und Straßenkarte (seit 23.12.2026, gilt für jeden Lauf und jeden Nachlauf)
+| Lauf | Wann (früh, Europe/Berlin) | Aufgabe |
+|---|---|---|
+| Hauptlauf | 2. und 16. | nahe Termine prüfen, Empfehlungen für vier Wochen, Neues suchen |
+| Folgelauf | 3. bis 7. und 17. bis 21. | macht dort weiter, wo der letzte Lauf aufgehört hat, bis nichts mehr fällig ist. Holt einen ausgefallenen Hauptlauf nach |
+| Nachlauf | 9. und 23. | Absagen und Verschiebungen naher Termine, Rest der Offen-Liste, fällige Quellen |
+
+Jeder Lauf hat höchstens **100 Webaufrufe** (Suchen und Seitenabrufe zusammen, Teilagenten eingerechnet). Diese Grenze geht jeder anderen Zahl
+in dieser Datei vor. Kein Lauf muss alles schaffen, der nächste setzt an derselben Stelle fort. Wichtig ist nur, dass der Stand stimmt.
+
+**Ein Lauf hat immer dieselbe Form:**
+
+1. `python3 scripts/lauf.py start --art haupt|folge|nach`. Das Skript holt den aktuellen Stand, prüft den Schreibzugriff, trägt den Lauf ein und
+   sagt den **MODUS**: `ENDE` heißt aufhören, ohne Webaufrufe, ohne Commit, ohne Nachricht. Einzige Ausnahme: Gibt es offene Eingaben in der
+   Kalender-Redaktion, startest Du noch einmal mit `--trotzdem` und übernimmst nur diese. `HAUPTLAUF NACHHOLEN` heißt: Du machst jetzt den
+   Hauptlauf. Danach folgt die Arbeitsliste in der Reihenfolge, in der Du sie abarbeitest.
+2. Eingaben aus der Kalender-Redaktion übernehmen (Abschnitt unten).
+3. Arbeitsliste abarbeiten: nahe Termine, dann Offen-Liste (höchstens 30 Aufrufe je Lauf), dann Quellen, Stammliste, spätere Termine.
+   Hauptlauf: nach den nahen Terminen die Empfehlungen setzen. Folgelauf und Nachlauf ändern Empfehlungen nur bei Absage oder Verschiebung.
+4. **Nach je etwa 25 Webaufrufen speichern:** Ergebnisse in die Dateien schreiben, dann `python3 scripts/lauf.py sichern "<ein Satz für Gerd>"`.
+   Das Skript führt alle Prüfungen aus, committet, pusht und wiederholt bei Netzfehlern. Bricht der Lauf danach ab, ist höchstens das letzte Viertel weg.
+5. Spätestens bei 90 Webaufrufen aufhören zu suchen, Protokoll `data/runs/<heute>.md` fertigstellen.
+6. `python3 scripts/lauf.py fertig "<ein Satz für Gerd>" --webaufrufe <Zahl>` und die Nachricht an Gerd aus dem ausgegebenen **BERICHT** schreiben.
+
+**Was als geprüft gilt:** `last_checked` nur setzen, wenn Du die Quelle oder den Termin in diesem Lauf wirklich gelesen hast. Was Du nicht schaffst, bleibt
+einfach fällig und steht im nächsten Lauf von selbst wieder auf der Liste. Es muss nirgends notiert werden.
+
+**Welche Adressen Du direkt abrufen kannst:** alle, die im Auftrag der geplanten Aufgabe unter ADRESSEN stehen, und alle aus einem Suchtreffer oder von einer
+zuvor abgerufenen Seite. Andere werden im unbeaufsichtigten Lauf abgelehnt (`PROVENANCE_REQUIRED`) und kosten trotzdem einen Aufruf: erst suchen, dann abrufen.
+Dieselbe Adresse nach einer Ablehnung nicht noch einmal versuchen, sondern nach der Seite suchen. Sperren (robots) nicht umgehen.
+
+## Offen-Liste
+
+`data/offen.json` ist der **einzige** Ort für ungeklärte Punkte (Kandidat ohne Beleg, fehlende Angabe, nicht erledigte Suche). Pflege nur mit `scripts/offen.py`:
+
+```
+python3 scripts/offen.py neu "Titel mit Ort und Datum" --notiz "Was fehlt" --url <URL> --art kandidat --prio 2 --bis <Tag des Termins>
+python3 scripts/offen.py versuch <id> "Was diesmal nicht ging"      # Wiedervorlage nach 3, 7, 14, 28 Tagen
+python3 scripts/offen.py erledigt <id> "aufgenommen als <event-id>" # oder: verworfen weil ..., bestätigt
+```
+
+Ein Punkt verschwindet nur über `erledigt` oder wenn sein Tag `--bis` vorbei ist; `validate.py` prüft das. Neue Kandidaten kommen nie nur ins Protokoll.
+`--art frage` nur, wenn allein Gerd es klären kann: Das steht dann in jedem Bericht. Keine Namen von Einsendern, keine Gründe aus der Redaktion.
+
+## Redaktion, Protokoll und Straßenkarte (seit 23.12.2026, gilt für jeden Lauf)
 
 Gerd arbeitet in der privaten Seite **Kalender-Redaktion** (Artefakt `b7302dbb-fd7a-4d6a-967b-4789a8267579`). Seine Eingriffe haben Vorrang vor allem, was ein Lauf findet.
 
@@ -26,32 +67,17 @@ Gerd arbeitet in der privaten Seite **Kalender-Redaktion** (Artefakt `b7302dbb-f
 3. Findest Du später etwas, das einer Korrektur widerspricht, überschreibe sie nicht, sondern stelle eine Rückfrage.
 4. Das Repository ist öffentlich: Gründe und Hinweise aus den Eingaben nie in Dateien, Protokolle oder Commit-Texte schreiben.
 
-**Vor jedem Commit, in dieser Reihenfolge**
-
-```
-python3 scripts/redaktion.py
-python3 scripts/orte.py                 # Koordinaten für neue Adressen (Straßenkarte)
-python3 scripts/protokoll.py --wer Agent --grund "<ein Satz für Gerd>"
-python3 scripts/liste.py                # Gesamtliste mit Quelle, data/alle_termine.csv
-python3 scripts/validate.py
-```
+**Speichern immer über `scripts/lauf.py sichern` oder `fertig`.** Das Skript führt vor jedem Commit in fester Reihenfolge aus: `redaktion.py`, `orte.py`,
+`protokoll.py --wer Agent`, `liste.py`, `validate.py`, `check_map.py`. Endet eines nicht mit OK, wird nichts veröffentlicht. `meta` setzt es selbst.
 
 `data/alle_termine.csv` enthält jeden Termin, der je im Kalender stand, mit Quelle. Nichts daraus löschen, nicht von Hand ändern. Keine Namen oder Adressen von Einsendern. Besucher melden Termine über `calendar.craftkai.com/melden/` per E-Mail an Gerd; erst wenn er sie in der Redaktion einreicht, sind sie für einen Lauf bestimmt.
 
-`validate.py` endet nur mit OK, wenn alle Eingriffe angewendet und alle Änderungen im Protokoll stehen. `data/aenderungen.json` und `AENDERUNGEN.md` nie von Hand ändern. Bei Eingaben von Gerd `--wer Gerd` in einem eigenen Commit.
+`validate.py` endet nur mit OK, wenn alle Eingriffe angewendet und alle Änderungen im Protokoll stehen. `data/aenderungen.json` und `AENDERUNGEN.md` nie von Hand ändern. Eingaben von Gerd zuerst und allein speichern: `python3 scripts/lauf.py sichern "..." --wer Gerd`.
 
 **Nach dem Push**
 
 1. Je Eingabe `mcp__claude-artifacts__db_write`, `op` `update`, `path` `eingaben/<id>`, mit `ifVersion` aus Schritt 1: `{"status": "online" | "rueckfrage" | "abgelehnt", "antwort": "<ein Satz, Du-Anrede>"}`. Erst auf `online` setzen, wenn der Push geklappt hat.
 2. `python3 scripts/redaktion_export.py /tmp/redaktion`, dann mit `mcp__claude-artifacts__publish_files` (`mode` `patch`, `base_version` aus `get_artifact`) nur `termine_de.json`, `protokoll_de.json` und `liste_de.json` erneuern. `index.html` nicht ändern.
-
-## Nachlauf
-
-Der Hauptlauf ist am 2. und 16., der Nachlauf am 9. und 23.. Beide haben je höchstens 100 Webaufrufe.
-
-- **Hauptlauf:** nahe Termine prüfen, Neues suchen, Empfehlungen für vier Wochen setzen, Bericht an Gerd. Er nennt auch, was der Nachlauf davor neu aufgenommen hat.
-- **Nachlauf:** zuerst `## Offen` aus dem letzten Protokoll, dann Termine der nächsten 14 Tage auf Absagen, vorläufige Termine, fällige Quellen und Stammliste, Regionen mit wenigen Terminen. Empfehlungen nur bei Absage oder Verschiebung ändern. Nachricht an Gerd nur bei Absagen, Verschiebungen, Fehlern oder wenn er entscheiden muss.
-- Jeder Lauf schreibt sein eigenes Protokoll und übernimmt Ungeklärtes in dessen `## Offen`. `meta.next_update` ist immer der nächste Hauptlauf.
 
 ## Der Anspruch
 
@@ -64,12 +90,11 @@ Künstlerin in einer kleinen Galerie.
 
 **Es darf nichts durchrutschen.** Daraus folgen drei Regeln:
 
-1. **Vollständigkeit vor Tempo.** Nimm Dir die Zeit, die es braucht. Ein Lauf von
-   mehreren Stunden ist in Ordnung. Brich keine Recherche ab, weil schon "genug" gefunden ist.
+1. **Vollständigkeit über die Runde.** Ein einzelner Lauf ist begrenzt, die Runde aus Hauptlauf und Folgeläufen nicht.
+   Brich keine Recherche ab, weil schon "genug" gefunden ist, sondern überlasse den Rest dem nächsten Lauf.
 2. **Nachweisbar statt gefühlt.** Jede Quelle aus `data/sources.json` wird in ihrem
    Rhythmus geprüft, jeder Eintrag der Stammliste `data/watchlist.json` wird aufgelöst, und
-   jeder Lauf schreibt ein Protokoll nach `data/runs/`. `scripts/coverage.py` prüft das und
-   blockiert die Veröffentlichung, solange Lücken bestehen.
+   jeder Lauf schreibt ein Protokoll nach `data/runs/`. `scripts/coverage.py` zeigt, was noch fehlt.
 3. **Geprüft statt geraten.** Nichts erfinden. Jeder Eintrag ist an einer offiziellen Stelle
    belegt (siehe Abschnitt Verifikation).
 
@@ -78,12 +103,16 @@ Künstlerin in einer kleinen Galerie.
 | Datei | Zweck |
 |---|---|
 | `data/events.json` | Kalenderdaten (Events, Highlights, Radar, Dauerorte). Die Seite liest sie live. |
-| `data/sources.json` | Quellenregister mit Rhythmus (`weekly`, `biweekly`, `monthly`), `last_checked`, `last_status`. |
+| `data/sources.json` | Quellenregister mit Rhythmus, `last_checked`, `last_status`. `biweekly`: alle 14 Tage. `monthly` mit `gruppe` 1 bis 4: fällig ab dem 2., 9., 16. oder 23. des Monats. |
+| `data/offen.json` | Offen-Liste, nur über `scripts/offen.py` ändern. |
+| `data/laeufe.json` | Welcher Lauf begonnen und beendet wurde, nur über `scripts/lauf.py`. |
 | `data/watchlist.json` | Stammliste: wiederkehrende Events, Messeauftritte, Künstler, Social-Konten. Immer aufgelöst, Prüfung gestaffelt (Abschnitt 7). |
-| `data/runs/YYYY-MM-DD.md` | Protokoll jedes Laufs: Abdeckung, Suchanfragen, Kandidaten, Verworfenes, Offenes. |
+| `data/runs/YYYY-MM-DD.md` | Protokoll jedes Laufs: Abdeckung, Suchanfragen, Kandidaten, Verworfenes. |
 | `data/archive/<Jahr>.json` | Abgelaufene Events. |
 | `scripts/validate.py` | Prüft das Datenschema. Muss mit `OK` enden. |
-| `scripts/coverage.py` | Prüft Abdeckung (Quellen, Stammliste, Protokoll). Muss mit `OK` enden. |
+| `scripts/coverage.py` | Zeigt die Abdeckung (Quellen, Stammliste, Protokoll) und enthält die Regeln, was wann fällig ist. |
+| `scripts/lauf.py` | Start, Zwischenspeichern, Abschluss und Bericht eines Laufs. |
+| `scripts/waechter.py` | Läuft täglich auf GitHub und meldet Gerd ausgefallene oder abgebrochene Läufe. |
 
 ## Was aufgenommen wird
 
@@ -113,14 +142,11 @@ Im Zweifel: **aufnehmen** mit `japan: 1` und den Fall im Protokoll notieren.
 
 ### 0. Vorbereiten
 
-1. Repo holen. Lies vollständig: diese Datei, `data/sources.json`, `data/watchlist.json`,
-   `scripts/validate.py`, `scripts/coverage.py` und die **beiden letzten Protokolle** in
-   `data/runs/` (besonders deren Abschnitt `## Offen`: diese Kandidaten zuerst klären).
-2. `python3 scripts/coverage.py --due --today <heute>` zeigt, welche Quellen fällig sind
-   und welche Stammlisten-Einträge offen sind, dazu unter `EVENT` die Termine, die nachgeprüft werden müssen.
-   Das ist Deine Arbeitsliste.
-3. Lege das Protokoll `data/runs/<heute>.md` an (Vorlage unten) und führe es während des
-   Laufs fortlaufend.
+1. Repo vollständig klonen (ohne `--depth`). `python3 scripts/lauf.py start --art ...` ausführen und dem MODUS folgen.
+2. Lies diese Datei und das **letzte Protokoll** in `data/runs/`, besonders `## Verworfen` (nicht noch einmal prüfen).
+   Die Arbeitsliste kommt aus dem Skript, nicht aus den Protokollen. `python3 scripts/lauf.py liste` zeigt sie jederzeit neu.
+3. Lege das Protokoll `data/runs/<heute>.md` an (Vorlage unten) und führe es während des Laufs fortlaufend.
+   Gibt es das Protokoll von heute schon, hänge einen Abschnitt mit eigener Überschrift an.
 
 ### 1. Aufräumen
 
@@ -160,11 +186,8 @@ JSON-Datei mit Kandidaten und eine Liste der geprüften Quellen mit Status. Du f
 zusammen, entfernst Dubletten und schreibst die Daten. Ohne Teilagenten arbeitest Du die
 Blöcke nacheinander ab, vollständig.
 
-**Suchbudget:** Ein Lauf hat höchstens 200 Websuchen, geteilt über alle Teilagenten. Verteile
-es vorab fest (zum Beispiel A 40, B 15, C 25, D 40, E 20, F 25, G 20, H 15) und nenne jedem
-Teilagenten sein Kontingent. Kalender von Veranstaltern, Spielorten, Konsulaten und Portalen
-werden direkt abgerufen (WebFetch), nicht gesucht; Suchbegriffe mit ODER bündeln. Bleibt am
-Ende Budget übrig, geht es an den Block mit den meisten offenen Punkten.
+**Webaufrufe:** höchstens 100 je Lauf, alle Teilagenten eingerechnet; nenne jedem Teilagenten vorab sein Kontingent. Kalender von Veranstaltern,
+Spielorten, Konsulaten und Portalen werden direkt abgerufen, nicht gesucht. Suchbegriffe mit ODER bündeln, Seiten mit vielen Terminen bevorzugen.
 
 **Block A Berlin.** Höchste Priorität, jede Woche die volle Suchmatrix (alle vier
 Themenpakete). Kleine Formate ausdrücklich suchen: Läden, Studios, Bars, Galerien,
@@ -265,11 +288,11 @@ Instagram und Facebook sind für viele kleine Veranstalter die einzige Ankündig
   Kernbegriffen und Städten, allevents.in (bündelt Facebook-Veranstaltungen), Eventbrite (nur Übersichten),
   Meetup, rausgegangen, Linktree-Seiten von Veranstaltern.
 - **Eventbrite:** Nur die Übersichten abrufen (`eventbrite.de/d/...`), keine Einzelseiten (`/e/...`): Sie laden im
-  unbeaufsichtigten Lauf nicht und kosten Webaufrufe. Fehlende Angaben beim Veranstalter suchen, sonst unter `## Offen`.
+  unbeaufsichtigten Lauf nicht und kosten Webaufrufe. Fehlende Angaben beim Veranstalter suchen, sonst in die Offen-Liste.
 - Jedes Veranstalter-Konto, das Japan-Events ankündigt, trägst Du als `kind: social` in die
   Stammliste ein (Name, URL, Stadt). So wächst die Liste.
 - Ein Beitrag zählt nur als Beleg, wenn er vom **Konto des Veranstalters** stammt. Sonst
-  bestätigst Du das Event an anderer Stelle oder legst es unter `## Offen` ins Protokoll.
+  bestätigst Du das Event an anderer Stelle oder legst es in die Offen-Liste.
 - Schreibe im Bericht ehrlich, ob Social Media direkt gelesen oder nur über Suche erfasst wurde.
 
 ### 7. Stammliste auflösen
@@ -280,7 +303,9 @@ Jeder Eintrag in `data/watchlist.json` braucht immer einen gültigen `status`. W
 - **Naher Termin** (`event:<id>`, das in den nächsten 4 Wochen beginnt oder läuft): in jedem Lauf, egal welche Art.
   Hast Du das Event gerade an der Quelle geprüft, zählt das auch für den Stammlisten-Eintrag: `last_checked` bei beiden setzen.
 - **Künstler und Conventions** (`kind` `artist` und `convention`) ohne nahen Termin: alle vier Wochen.
+- **Bestätigter Termin im Kalender, der später liegt:** läuft über die monatliche Terminprüfung mit.
 - **Alles andere:** `last_checked` höchstens 14 Tage alt.
+- Eine Prüfung des verknüpften Termins oder Radar-Eintrags zählt automatisch auch für den Stammlisten-Eintrag.
 
 Der `status` ist einer von diesen:
 
@@ -288,7 +313,7 @@ Der `status` ist einer von diesen:
 - `radar:<id>`: erwartet, aber noch ohne Datum. Radar-Eintrag anlegen.
 - `none:<Begründung, Datum>`: geprüft, derzeit nichts in Deutschland (zum Beispiel ein
   Künstler ohne Deutschland-Termine, eine Messe ohne Japan-Auftritt, eine eingestellte Reihe).
-- `open` ist am Ende eines Laufs **nicht erlaubt**.
+- `open` nur, solange der Eintrag noch nie geprüft wurde.
 
 Ist die referenzierte Ausgabe vorbei, meldet `coverage.py` das: Dann die nächste Ausgabe
 suchen und als Event oder Radar eintragen. Neue wiederkehrende Formate, Messeauftritte,
@@ -307,8 +332,8 @@ Bevor ein Kandidat in `events` kommt:
 - **Unsicheres Datum:** `date_status` = `tentative`; nur Monat: `month`; grober Zeitraum:
   `season` mit `season_label`; gar kein Datum: Radar.
 - **Absagen, Verschiebungen, ausverkauft** prüfen. Ausverkauft: `"status": "sold_out"`.
-- Was Du nicht bestätigen kannst, kommt nicht in `events`, sondern mit Link und Grund unter
-  `## Offen` ins Protokoll. Der nächste Lauf klärt es zuerst.
+- Was Du nicht bestätigen kannst, kommt nicht in `events`, sondern mit Link und Grund in die
+  Offen-Liste (`scripts/offen.py neu`). Der nächste Lauf klärt es zuerst.
 - Was Du verwirfst, kommt mit Grund unter `## Verworfen` ins Protokoll (so prüft der
   nächste Lauf es nicht noch einmal).
 
@@ -352,38 +377,37 @@ Gelöschte Einträge bleiben mit `none:<Grund>` in der Stammliste und werden wei
 
 ### 11. Prüfen
 
-1. `python3 scripts/validate.py` muss mit `OK` enden.
-2. `python3 scripts/coverage.py --today <heute>` muss mit `OK` enden. Jede Zeile `GAP`
-   ist Arbeit, die noch fehlt: erledigen, nicht wegdiskutieren. Ist eine Quelle wirklich
-   nicht erreichbar, setze `last_status: unreachable` (das zählt als geprüft) und
-   schreibe es ins Protokoll.
-3. `python3 scripts/check_map.py --today <heute>` prüft die Karte (Reiter 地図). Jede Zeile
-   `GAP` heißt: die Stadt hat keine Koordinaten auf der Karte. Dann beim Event `lat` und
-   `lon` (Zahlen, WGS84, Stadtzentrum) ergänzen. `INFO`-Zeilen zu Ortsteilen
-   (Berlin, Hamburg, München, Düsseldorf): Ortsteil nachtragen, wenn der Ort bekannt ist.
-4. **Veröffentlicht wird nur, wenn `validate.py` und `check_map.py` mit `OK` enden.** Sonst nichts pushen: Die letzte gute
-   Fassung bleibt online, und Gerd bekommt im Bericht den Grund. Meldet nur `coverage.py` Lücken, weil das Webkontingent
-   verbraucht ist, veröffentlichst Du die geprüften Änderungen und listest die offenen Quellen unter `## Offen` auf.
-   Der nächste Lauf beginnt damit.
+`scripts/lauf.py sichern` und `fertig` prüfen alles selbst. Meldet das Skript einen Fehler:
+
+- `validate.py`: Fehler in den Daten beheben, noch einmal aufrufen.
+- `check_map.py`, Zeile `GAP`: Die Stadt hat keine Koordinaten auf der Karte. Beim Event `lat` und `lon` (Zahlen, WGS84, Stadtzentrum) ergänzen.
+  `INFO`-Zeilen zu Ortsteilen (Berlin, Hamburg, München, Düsseldorf): Ortsteil nachtragen, wenn er bekannt ist.
+- `PUSH GESCHEITERT`: Nach den Wiederholungen des Skripts sofort Gerd melden (PushNotification mit Fehlermeldung). Bei `KONFLIKT` den Stand von
+  `origin/main` übernehmen, die eigenen Änderungen erneut eintragen und wieder speichern. Nie mit Gewalt pushen (`--force`).
+
+**Veröffentlicht wird nur, was die Prüfungen besteht.** Sonst bleibt die letzte gute Fassung online, und Gerd bekommt den Grund.
+`python3 scripts/coverage.py --today <heute>` zeigt, was noch fällig ist. Lücken verhindern die Veröffentlichung nicht, der nächste Lauf schließt sie.
 
 ### 12. Veröffentlichen
 
-`meta.updated` (ISO-Zeit mit +01:00/+02:00, echte Uhrzeit aus `TZ=Europe/Berlin date -Iseconds`, nie in der Zukunft), `meta.updated_by` = "biweekly agent",
-`meta.next_update` = nächster 2. oder 16.. Commit `KOYOMI KW <nr>: <kurze Zusammenfassung>`
-mit `data/events.json`, `data/sources.json`, `data/watchlist.json`, `data/runs/<heute>.md`
-und ggf. Archiv. Push auf `main`. Die Seite `site/events/index.html` nicht neu bauen.
+Das macht `scripts/lauf.py`. Von Hand nur, wenn das Skript selbst kaputt ist. Seiten (`site/`), Skripte und diese Datei ändert kein Lauf.
 
 ### 13. Bericht an Gerd
 
-Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche:
+Nach **jedem** Lauf mit Webaufrufen eine Nachricht per SendUserMessage, auch nach Folgelauf und Nachlauf. Gerd will genau wissen, was sich verändert hat.
+Grundlage ist allein die Ausgabe `BERICHT` von `lauf.py fertig`. Nichts dazuerfinden, nichts weglassen. Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben),
+keine Gedankenstriche, für das Handy:
 
-- die drei Highlights mit Datum und Ort,
-- neu aufgenommene Events (Business und Kultur getrennt), geänderte und abgesagte Termine,
-- **Abdeckung:** Quellen geprüft (x von y), davon unerreichbar, Suchanfragen, Kandidaten,
-  aufgenommen, verworfen, offen; Stammliste offen (muss 0 sein); Social Media direkt oder nur per Suche,
-- neue Quellen und Stammlisten-Einträge,
-- offene Fragen, bei denen Gerd helfen kann (zum Beispiel ein Instagram-Konto, das nur
-  mit Anmeldung lesbar ist).
+1. Eine Zeile: welcher Lauf, Datum, wie viele Termine neu, geändert, verschoben, abgesagt.
+2. **Abgesagt** und **Verschoben** zuerst, dann **Geändert**: jeder Termin mit altem und neuem Wert ("20 Uhr statt 19 Uhr"). Alle nennen.
+3. **Neu:** Titel, Datum, Ort als Link. Ab 15 neuen Terminen die 15 wichtigsten, dazu die Zahl der übrigen. Hauptlauf: Business und Kultur getrennt.
+4. **Entfernt** oder ausgeblendet, mit Grund. Radar neu und weg in einer Zeile.
+5. Nur Hauptlauf: Empfehlungen für die nächsten vier Wochen mit Datum und Ort.
+6. Eine Zeile Stand: geprüfte Quellen und Termine, was noch fällig ist, ob morgen ein Folgelauf weitermacht.
+7. Nur wenn vorhanden: Fragen an Gerd (Punkte mit `art` `frage`), Fehler, ausgefallene oder abgebrochene Läufe.
+
+Gab es keine Änderung an den Terminen, genügen zwei Zeilen: dass nichts verändert wurde und was geprüft ist. Am Ende der Link
+https://calendar.craftkai.com/deutschland/ . Alle Änderungen stehen dauerhaft in `AENDERUNGEN.md`. Im MODUS `ENDE` keine Nachricht.
 
 ## Kandidatenformat (für Teilagenten)
 
@@ -405,7 +429,7 @@ Kurz, Deutsch, Du-Anrede (Du, Dir, Dein großgeschrieben), keine Gedankenstriche
 # KOYOMI Lauf YYYY-MM-DD (KW nn)
 
 ## Abdeckung
-Quellen fällig: n, geprüft: n, unerreichbar: n (Liste). Stammliste: n Einträge, offen 0.
+Webaufrufe: n von 100, davon gescheitert: n (Grund). Quellen geprüft: n, unerreichbar: n (Liste).
 Teilagenten: ja/nein. Social Media: direkt/nur Suche.
 
 ## Suchanfragen
@@ -416,9 +440,6 @@ Je Kandidat eine Zeile: Titel, Datum, Stadt, Ergebnis (aufgenommen als <id> / ak
 
 ## Verworfen
 Titel, Link, Grund.
-
-## Offen
-Titel, Link, was fehlt. Der nächste Lauf klärt das zuerst.
 
 ## Neue Quellen und Stammlisten-Einträge
 ```
