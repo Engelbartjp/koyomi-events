@@ -1,6 +1,42 @@
 {
- "stand": "90a8bee7df21cb74241ae000385bdcd001556113",
+ "stand": "ae2f6400b8c5fb92817e5d716223e8fe3a92643f",
  "eintraege": [
+  {
+   "zeit": "2026-12-26T23:31",
+   "wer": "Gerd",
+   "grund": "YŌKOSO! Berlin: Einlass, Beginn und Programm ergänzt",
+   "geaendert": [
+    {
+     "id": "yokoso-franzoesischer-dom-2026",
+     "titel": {
+      "ja": "YŌKOSO! 日本の音楽とアートの夕べ",
+      "de": "YŌKOSO! Events: Japanischer Musik & Kunst Abend",
+      "en": "YŌKOSO! Japanese music and art evening"
+     },
+     "start": "2026-12-28",
+     "ende": "2026-12-28",
+     "ort": "Berlin",
+     "url": "https://www.japanevents.shop/details-registrierung/yokoso-events-japanischer-musik-kunst-abend",
+     "details": [
+      {
+       "feld": "Uhrzeit",
+       "alt": "19 Uhr",
+       "neu": "19:30 Uhr, Einlass 19 Uhr"
+      },
+      {
+       "feld": "Quelle",
+       "alt": "https://franzoesischer-dom.berlin/de/konzerte-events",
+       "neu": "https://www.japanevents.shop/details-registrierung/yokoso-events-japanischer-musik-kunst-abend"
+      },
+      {
+       "feld": "Titel",
+       "alt": "YŌKOSO! Weihnachtlich japanischer Kunst- und Konzertabend",
+       "neu": "YŌKOSO! Events: Japanischer Musik & Kunst Abend"
+      }
+     ]
+    }
+   ]
+  },
   {
    "zeit": "2026-12-23T05:38",
    "wer": "Agent",

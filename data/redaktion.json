@@ -1,5 +1,29 @@
 {
  "ausgeblendet": {},
- "korrekturen": {},
+ "korrekturen": {
+  "yokoso-franzoesischer-dom-2026": {
+   "title": {
+    "ja": "YŌKOSO! 日本の音楽とアートの夕べ",
+    "de": "YŌKOSO! Events: Japanischer Musik & Kunst Abend",
+    "en": "YŌKOSO! Japanese music and art evening"
+   },
+   "time": {
+    "ja": "19:30〜（開場19:00）",
+    "de": "19:30 Uhr, Einlass 19 Uhr",
+    "en": "19:30, doors 19:00"
+   },
+   "summary": {
+    "ja": "ジャンダルメンマルクトのフランス大聖堂で開かれる、クリスマスらしい日本の音楽とアートの夕べ。屋久島から来独する書家Kimika Babaのライブ書道も。",
+    "de": "Weihnachtlicher Abend mit japanischer Musik im Französischen Dom am Gendarmenmarkt, dazu eine Live-Performance der Kalligrafie-Künstlerin Kimika Baba von der Insel Yakushima.",
+    "en": "A festive evening of Japanese music at the Französischer Dom on Gendarmenmarkt, with a live performance by calligraphy artist Kimika Baba from the island of Yakushima."
+   },
+   "url": "https://www.japanevents.shop/details-registrierung/yokoso-events-japanischer-musik-kunst-abend",
+   "source": "japanevents.shop",
+   "sources": [
+    "https://franzoesischer-dom.berlin/de/konzerte-events",
+    "https://www.visitberlin.de/de/event/yokoso-japanischer-konzertabend-0"
+   ]
+  }
+ },
  "tipps": {}
 }

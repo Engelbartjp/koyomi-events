@@ -2,6 +2,12 @@
 
 Automatisch erzeugt von scripts/protokoll.py, neueste zuerst. Nicht von Hand ändern.
 
+## 2026-12-26 23:31 · Gerd
+
+YŌKOSO! Berlin: Einlass, Beginn und Programm ergänzt
+
+- **Geändert:** YŌKOSO! Events: Japanischer Musik & Kunst Abend (2026-12-28, Berlin); Uhrzeit: 19 Uhr → 19:30 Uhr, Einlass 19 Uhr; Quelle: https://franzoesischer-dom.berlin/de/konzerte-events → https://www.japanevents.shop/details-registrierung/yokoso-events-japanischer-musik-kunst-abend; Titel: YŌKOSO! Weihnachtlich japanischer Kunst- und Konzertabend → YŌKOSO! Events: Japanischer Musik & Kunst Abend
+
 ## 2026-12-23 05:38 · Agent
 
 Nachlauf: 20 neue Termine, vor allem in München, Leipzig, Hamburg und Nordrhein-Westfalen, dazu Ergänzungen bei fünf Terminen
