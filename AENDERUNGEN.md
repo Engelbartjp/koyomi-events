@@ -2,6 +2,12 @@
 
 Automatisch erzeugt von scripts/protokoll.py, neueste zuerst. Nicht von Hand ändern.
 
+## 2026-12-26 23:40 · Gerd
+
+YŌKOSO! Berlin: Preis ergänzt
+
+- **Geändert:** YŌKOSO! Events: Japanischer Musik & Kunst Abend (2026-12-28, Berlin); Preis: leer → 69 €
+
 ## 2026-12-26 23:31 · Gerd
 
 YŌKOSO! Berlin: Einlass, Beginn und Programm ergänzt

@@ -22,7 +22,12 @@
    "sources": [
     "https://franzoesischer-dom.berlin/de/konzerte-events",
     "https://www.visitberlin.de/de/event/yokoso-japanischer-konzertabend-0"
-   ]
+   ],
+   "price": {
+    "ja": "69ユーロ",
+    "de": "69 €",
+    "en": "€69"
+   }
   }
  },
  "tipps": {}

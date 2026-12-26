@@ -2,7 +2,7 @@
   "meta": {
     "name": "KOYOMI 暦",
     "schema_version": 1,
-    "updated": "2026-12-26T23:31:06+01:00",
+    "updated": "2026-12-26T23:40:58+01:00",
     "updated_by": "biweekly agent",
     "next_update": "2027-01-02",
     "note": {
@@ -9086,7 +9086,12 @@
         "https://franzoesischer-dom.berlin/de/konzerte-events",
         "https://www.visitberlin.de/de/event/yokoso-japanischer-konzertabend-0"
       ],
-      "last_checked": "2026-12-26"
+      "last_checked": "2026-12-26",
+      "price": {
+        "ja": "69ユーロ",
+        "de": "69 €",
+        "en": "€69"
+      }
     },
     {
       "id": "japanmarkt-berlin-2027-02-07",

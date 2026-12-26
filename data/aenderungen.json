@@ -1,6 +1,32 @@
 {
- "stand": "ae2f6400b8c5fb92817e5d716223e8fe3a92643f",
+ "stand": "088ba4e86cf4d54f96a3837c617d0c8aeb93d851",
  "eintraege": [
+  {
+   "zeit": "2026-12-26T23:40",
+   "wer": "Gerd",
+   "grund": "YŌKOSO! Berlin: Preis ergänzt",
+   "geaendert": [
+    {
+     "id": "yokoso-franzoesischer-dom-2026",
+     "titel": {
+      "ja": "YŌKOSO! 日本の音楽とアートの夕べ",
+      "de": "YŌKOSO! Events: Japanischer Musik & Kunst Abend",
+      "en": "YŌKOSO! Japanese music and art evening"
+     },
+     "start": "2026-12-28",
+     "ende": "2026-12-28",
+     "ort": "Berlin",
+     "url": "https://www.japanevents.shop/details-registrierung/yokoso-events-japanischer-musik-kunst-abend",
+     "details": [
+      {
+       "feld": "Preis",
+       "alt": "",
+       "neu": "69 €"
+      }
+     ]
+    }
+   ]
+  },
   {
    "zeit": "2026-12-26T23:31",
    "wer": "Gerd",
